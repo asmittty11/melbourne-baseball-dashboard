@@ -52,16 +52,16 @@ def table(columns,records,widths):
 
 
 heading("MELBOURNE vs WERRIBEE | ADVANCE SCOUTING")
-para("<b>Saturday 28 November 2026 | Melbourne HOME | Surrey Park Arthur Field | PRELIMINARY</b>")
-para("<b>Official November 24 ladder snapshot:</b> Werribee 15th, 1-9-0, 40 RF, 110 RA, -70 differential (ten completed games); Melbourne 9th, 5-6-1, 67 RF, 89 RA, -22 differential (twelve games). Melbourne sits one place outside the top-eight playoff cutoff.")
-para("<b>November 24 player box:</b> Newly supplied and included once as Werribee batch nine. The listed Doncaster matchup is consistent with the prior fixture, but the official final was not independently verified. Players total four Werribee runs and 12 pitcher runs allowed in five recorded innings (both pitchers entered with zero earned). The existing ten-game official ladder remains unchanged.")
-para("<b>Player source coverage:</b> Nine supplied GameDay-style player batches: eight undated and one for November 24. Their hitter rows total 17 runs, while the separately dated official ten-game ladder lists 40 RF; incomplete/mismatched game coverage remains. Pitching rows total 63.1 IP, 111 R and 86 ER, including important scorer discrepancies. Do not assume all league games are included.")
+para("<b>Saturday 28 November 2026 | Melbourne HOME | Surrey Park Arthur Field | RAINED OUT (REPORTED) | ARCHIVED SCOUTING REFERENCE</b>")
+para("<b>Official November 29 ladder snapshot:</b> Werribee 15th, 1-10-0, 44 RF, 122 RA and -78 run differential after eleven completed official games. Melbourne is now 8th, 5-6-1, 67 RF, 89 RA and -22 run differential after twelve completed games. November 28 Melbourne-Werribee was rained out; no game or player lines were added and Melbourne moved to eighth without a thirteenth game.")
+para("<b>November 24 player box:</b> Nine user-supplied Werribee player batches include one dated November 24, whose rows show four Werribee batter runs and twelve pitcher runs allowed in five innings (zero ER recorded). Its specific official final remains unverified; do not infer a November 28 game from this box or merge it with the November 29 eleven-game league snapshot.")
+para("<b>Player source coverage:</b> Nine incomplete GameDay-style player-stat batches (eight earlier undated and one November 24) total 17 recorded batter runs and 63.1 IP, 111 runs allowed and 86 ER on the pitching side. The separately dated official 11-game November 29 ladder gives Werribee 44 RF and 122 RA. The November 28 Melbourne rainout contributed no player box, win/loss/draw, or run totals. Historical scoring discrepancies remain unresolved.")
 heading("TEAM TENDENCIES & MATCHUP")
-para("The retained official ten-game standings show Werribee averaging 4.00 runs scored and 11.00 allowed, with −70 RD; Melbourne 5.58 scored and 7.42 allowed. The batting and pitching rows below include nine supplied batches and are not reconciled to this dated official snapshot.")
+para("Official eleven-game November 29 standings: Werribee 4.00 runs scored and 11.09 allowed per game (-78 differential). Melbourne has 5.58 scored and 7.42 allowed per completed game. The nine supplied Werribee player batches remain incomplete and should never be treated as its full official eleven-game season.")
 para("<b>Available batting sample:</b> Nine supplied batches: 275 PA, 238 AB, 60 hits, nine doubles, four home runs, 24 walks, 57 strikeouts and two recorded stolen bases; AVG .252, estimated OBP .337, SLG .340, OPS .677. November 24 contributed six hits, four runs, one double, five walks and no home runs. Previous hit-component inconsistencies are retained and flagged.")
 para("<b>Available pitching sample:</b> Nine batches: 63.1 recorded IP, 116 H, 59 BB, 52 SO and 111 R, including 86 ER and calculated source ERA 12.22. The latest two pitchers combined for 5.0 IP, 8 H, 7 BB, 7 SO and 12 R with zero ER listed; prior Trent Pantalleresco batch D shows 14 R / 16 ER. Both scoring discrepancies require verification.")
 para("<b>Matchup priority:</b> Manuel Jackson remains a coaching-approved THREAT and added two singles on Nov24 (now nine hits, 20 PA, 1.893 OPS in the supplied sample). Cooper Bishop-Worn added a single, double and two RBI; Parks Halasz singled and walked. Tevz Gantar allowed six H, five BB and nine R in three innings per source (zero ER entered). Verify scoring and current pitcher availability before final plans.")
-heading("BATTING | 9 SUPPLIED GAME BATCHES / 10 OFFICIAL / OPS - HIGH TO LOW")
+heading("BATTING | 9 SUPPLIED GAME BATCHES / 11 OFFICIAL / OPS - HIGH TO LOW")
 bat=apply_advance_batting_pa_cutoff(source["batting"])
 batteam=next(x for x in bat if x.get("Team Total"))
 def opsval(r):
@@ -77,7 +77,7 @@ para("* Batting AVG and scouting qualification: minimum 10 PA. Only AVG gets a q
 para("Source exceptions remain: Jimmy Bent's older hit-versus-single/double breakdown, older PA/sacrifice-bunt mismatches for Cooper Bishop-Worn and Tevz Gantar, and new November 24 Jimmy Bent 0 AB/1 SO. Do not silently adjust missing or contradictory data; team batting read remains WEAK and official standings remain separate.")
 heading("PITCHING | IDENTIFIED APPEARANCES")
 pit=source["pitching"]
-pitqualified,pitnonqualified=sort_pitchers_by_era_qualification(pit,min_outs=10)
+pitqualified,pitnonqualified=sort_pitchers_by_era_qualification(pit,min_outs=11)
 pitteam=next(x for x in pit if x.get("Team Total"))
 pitcols=["Player","Throws","IP","H","R","ER","BB","HBP","SO","ERA","WHIP","K/9","BB/9","Scouting Read"]
 def pitcherdisplay(r): return dict(r,Player=("Tevz Gantar" if r["Player"]=="Tevž Gantar" else r["Player"]))
@@ -86,7 +86,7 @@ table(pitcols,[pitcherdisplay(r) for r in pitqualified]+([pitteam] if not pitnon
 if pitnonqualified:
     para("<b>NON-QUALIFIED PITCHERS | ERA</b>")
     table(pitcols,[pitcherdisplay(r) for r in pitnonqualified]+[pitteam],[125,35,35]+[35]*6+[42]*4+[85])
-para("* ERA qualification: 10 recorded outs (3.1 IP), one out per ten official team games. Only ERA receives a qualification asterisk. IP is displayed in baseball innings-and-outs notation. PITCHING classifications: STRONG red, CAUTION yellow, ATTACK green, LIMITED gray; unverified handedness blank.")
+para("* ERA qualification: 11 recorded outs (3.2 IP), one out per eleven official Werribee games. ERA alone carries a qualification asterisk, and qualified/non-qualified pitchers remain separated by ERA. Existing player scouting classifications are retained; unknown throwing handedness stays blank.")
 para("Werribee team pitching read remains VERY WEAK, but the source ERA does not represent a verified full season. Earlier Trent Pantalleresco 14 R/16 ER and November 24 12 combined R/0 ER must be checked against official scoring; all source values are kept as supplied.")
 heading("COACHING & LINEUP USAGE")
 notes=[
@@ -95,8 +95,8 @@ notes=[
 "3. Tevz Gantar has international and Swedish top-division pitching experience. On November 24 he recorded 3.0 IP, six H, five BB, two SO and nine R with zero ER entered. That earned-run line requires verification; check bullpen rest and usage.",
 "4. Cooper Bishop-Worn's November 24 pitching line is 2.0 IP, two H, five SO, two BB, three R and zero ER as supplied. These pitchers allowed seven BB in five source innings; emphasize plate discipline, without guessing pitch mix.",
 "5. Nine supplied player batches include nine to twelve named players per game; November 24 has eleven including an all-zero line. This is not evidence of a verified roster cap. Recheck game-to-game lineup and fielding assignment.",
-"6. Werribee's previous official ten-game ladder stands at 1–9–0 with −70 RD. The November 24 batting/pitching figures are added without presuming that the official result or updated league ladder is confirmed.",
-"7. Melbourne's saved ladder included its 9–8 road win at Malvern. Confirm current Melbourne and Werribee pitcher availability from club scorebooks before November 28."
+"6. The November 29 Werribee official standings now show eleven completed games, 1-10-0, 44 RF and 122 RA (-78 RD). Nine player-stat batches are still incomplete; historical scoring inconsistencies remain flagged.",
+"7. Melbourne's scheduled November 28 home game with Werribee was rained out, not recorded as a 0-0 tie or completed game. Melbourne rose to 8th in the November 29 ladder without playing and remains 5-6-1.",
 ]
 for n in notes: para(n)
 heading("HIGHER-LEVEL PLAYING EXPERIENCE | VERIFIED SOURCES")
@@ -104,13 +104,13 @@ para("<b>Manuel (Manny) Jackson (L/R):</b> Norfolk State NCAA Division I catcher
 para("<b>Tevz Gantar (R/R):</b> Slovenian national-team pitcher, 2026 Swedish Elitserien Pitcher of the Year with Karlskoga Bats; played in the Croatian league and European competition. Sources: Wyndham Star Weekly November 19, 2026; baseballjobsoverseas.com/players/tevz-gantar/.")
 para("<b>Cooper Bishop-Worn:</b> Werribee youth/Victorian representative experience, documented by Baseball Victoria. <b>Parks Halasz:</b> Baseball Victoria youth state representative and national youth championship experience. Do NOT label either as adult professional without verifying additional credentials.")
 heading("DATA QUALITY & NEXT UPDATE")
-para("Sources: eight undated user-supplied GameDay player batches plus the separately dated November 24 box, official ten-game ladder snapshot, Melbourne home fixture, and existing verified playing-experience profiles. Latest source provides four Werribee runs and twelve pitcher runs allowed but no independently confirmed final result; dates and opponents for earlier batches remain unknown.")
-para("Before final distribution: verify the November 24 official result and any newer league ladder; obtain remaining older Werribee player-game boxes; check Jimmy Bent's zero AB/one SO on Nov24, new 12 R/0 ER pitcher split, old Trent 14 R/16 ER, and earlier batting decomposition/sacrifice-bunt inconsistencies. Missing handedness remains unknown.")
+para("Sources: nine partial supplied Werribee GameDay player-stat batches, November 29 full-league official ladder, user-confirmed November 28 Melbourne rainout, and verified player experience references. This is the archived pregame scouting report and remains useful for a possible rescheduled fixture, but has no November 28 box or outcome.")
+para("Before any renewed scouting distribution: verify whether the November 28 Melbourne rainout will be rescheduled and reconcile earlier Werribee boxes with official games. The November 24 source final is not independently verified; Jimmy Bent 0 AB/1 SO, that source's 12 R/0 ER, and old Trent Pantalleresco 14 R/16 ER remain flagged. Do not fabricate play or player lines.")
 SimpleDocTemplate(str(pdf),pagesize=landscape(A4),leftMargin=24,rightMargin=24,topMargin=25,bottomMargin=24).build(story)
 lines=["MELBOURNE vs WERRIBEE | PRELIMINARY | 28 NOV 2026",
-       "Werribee 15th 1-9-0, 40 RF/110 RA/-70 (10 official); Melbourne 9th 5-6-1, 67 RF/89 RA/-22 (12 official).",
-       "9 supplied Werribee statistical batches: eight undated plus Nov24 player box. Official ten-game ladder remains separately dated; latest result unverified.",
-       "", "BATTING | 9 SUPPLIED GAME BATCHES / 10 OFFICIAL / OPS - HIGH TO LOW", " | ".join(batcols)]
+       "Werribee 15th 1-10-0, 44 RF/122 RA/-78 (11 official); Melbourne 8th 5-6-1, 67 RF/89 RA/-22 (12 official), Nov28 game rained out.",
+       "9 supplied Werribee statistical game batches vs eleven completed official Werribee games; no Nov28 Melbourne matchup stats after rainout.",
+       "", "BATTING | 9 SUPPLIED GAME BATCHES / 11 OFFICIAL / OPS - HIGH TO LOW", " | ".join(batcols)]
 for r in batrows: lines.append(" | ".join(str(r.get(k,"") or "") for k in batcols))
 lines += ["","PITCHING","QUALIFIED PITCHERS | ERA"," | ".join(pitcols)]
 for r in pitqualified: lines.append(" | ".join(str(pitcherdisplay(r).get(k,"") or "") for k in pitcols))
@@ -118,6 +118,6 @@ if pitnonqualified:
     lines += ["","NON-QUALIFIED PITCHERS | ERA"," | ".join(pitcols)]
     for r in pitnonqualified: lines.append(" | ".join(str(pitcherdisplay(r).get(k,"") or "") for k in pitcols))
 lines.append(" | ".join(str(pitteam.get(k,"") or "") for k in pitcols))
-lines += ["","COACHING & LINEUP USAGE"] + notes + ["","EXPERIENCE","Manuel Jackson: NCAA D1/MLB Draft League/Pioneer League. Tevz Gantar: Slovenia/Swedish Elitserien. Details in PDF.","","DATA QUALITY","Nov24 4 batting R/12 pitcher R and zero earned are box-score source entries, not independent official final; Jimmy Bent zero AB/one SO, older Trent 14 R/16 ER and batting errors flagged."]
+lines += ["","COACHING & LINEUP USAGE"] + notes + ["","EXPERIENCE","Manuel Jackson: NCAA D1/MLB Draft League/Pioneer League. Tevz Gantar: Slovenia/Swedish Elitserien. Details in PDF.","","DATA QUALITY","Nov28 Melbourne-Werribee game rained out; no score or player-game batch. Nine incomplete source batches vs eleven official Werribee games; Nov24 box opponent/final still unverified and historical scorer anomalies preserved."]
 txt.write_text("\n".join(lines)+"\n",encoding="utf-8")
 print("Generated",pdf,"and",txt)
