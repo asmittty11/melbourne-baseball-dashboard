@@ -4,17 +4,17 @@
     "match": "2026-11-28",
     "homeAway": "Melbourne home",
     "venue": "Surrey Park Arthur Field",
-    "status": "PRELIMINARY",
-    "asOf": "2026-11-25",
-    "officialGames": 10,
-    "record": "1–9–0",
+    "status": "PRELIMINARY - RAINOUT (NOV 28)",
+    "asOf": "2026-11-29",
+    "officialGames": 11,
+    "record": "1–10–0",
     "position": "15th",
-    "runsFor": 40,
-    "runsAgainst": 110,
-    "runDifferential": -70,
+    "runsFor": 44,
+    "runsAgainst": 122,
+    "runDifferential": -78,
     "melbourneOfficialGames": 12,
     "melbourneRecord": "5–6–1",
-    "melbournePosition": "9th",
+    "melbournePosition": "8th",
     "melbourneRunsFor": 67,
     "melbourneRunsAgainst": 89,
     "melbourneRunDifferential": -22,
@@ -72,9 +72,9 @@
       }
     ],
     "qualifierAVG": "10 PA minimum for opponent batting (effective November 24, 2026; applies to scouting qualification and AVG asterisk)",
-    "qualifierERA": "10 outs (1 out per 10 official games)",
+    "qualifierERA": "11 outs (one per 11 official Werribee games)",
     "battingMethod": "(H+BB+HBP)/(AB+BB+HBP+SF) OBP; SLG=total bases / AB; ISO=SLG-AVG",
-    "unverified": "Nov24 player box imported once, official final and updated ladder unverified. Prior official 10-game 1–9–0/40–110 record retained.",
+    "unverified": "Werribee official 11-game snapshot is 1–10–0, 44 RF/122 RA. Nine previously supplied player-stat batches remain incomplete and the November 24 official final unverified. The scheduled November 28 Melbourne game was rained out; no new stats.",
     "sourceBatches": "data/werribee_supplied_game_batches_nov28_2026.json",
     "handednessVerifiedSources": [
       {
@@ -142,7 +142,10 @@
     "battingMinPA": 10,
     "latestSuppliedGameDate": "2026-11-24",
     "latestGameBatting": "25 PA,18 AB,4 R,6 H,1 2B,5 BB,7 SO",
-    "latestGamePitching": "5.0 IP,8 H,7 BB,7 SO,12 R,0 ER, scorer verification needed"
+    "latestGamePitching": "5.0 IP,8 H,7 BB,7 SO,12 R,0 ER, scorer verification needed",
+    "officialLadderAsOf": "2026-11-29",
+    "matchStatus": "Nov28 rainout (user report); no game played",
+    "noNov28PlayerBatch": true
   },
   "batting": [
     {

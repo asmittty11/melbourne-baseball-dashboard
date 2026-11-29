@@ -9,9 +9,9 @@ A public-facing dashboard for exploring player performance, team tendencies, opp
 
 ## The Project at a Glance
 
-| Season snapshot | November 25, 2026 (official ladder November 24) |
+| Season snapshot | November 29, 2026 (official ladder November 29; player data through November 24) |
 | :--- | :--- |
-| **Melbourne official record** | **5–6–1**, 9th place, 67 runs for / 89 against (−22) |
+| **Melbourne official record** | **5–6–1**, **8th place**, 67 runs for / 89 against (−22); November 28 rained out |
 | **Official Melbourne games** | 12 |
 | **Melbourne player-stat batches** | 12 (all 12 completed official games, through November 24 Malvern win) |
 | **Official ladder coverage** | 16 teams, dated snapshot with top-eight playoff cutoff |
@@ -29,7 +29,7 @@ The **live website** is the best place to explore the project. This repository d
 | Section | Purpose |
 | :--- | :--- |
 | **Overview** | Official standings, season results, top-eight playoff cutoff and direct links into the analysis |
-| **Melbourne Players** | Sortable cumulative batting and pitching, advanced rates and independent TEAM TOTAL rows |
+| **Melbourne Season Stats** | Sortable cumulative batting and pitching, advanced rates and independent TEAM TOTAL rows |
 | **Visual Insights** | Responsive, source-derived season W–L–D and run balance, uploaded-league batting/pitching benchmarks, and qualified Melbourne player OPS/ERA leaderboards |
 | **Opponent Batting** | Filterable hitter performance and color-coded scouting assessments |
 | **Opponent Pitching** | Pitcher usage, ERA, WHIP, strikeout/walk rates and scouting assessments |
@@ -43,6 +43,8 @@ All interactive data remains on the site; the README is an orientation page, not
 ## Where the Data Come From
 
 Game-level player statistics are compiled from supplied GameDay scoring records; official league standings are maintained as separately dated snapshots. The central structured source is **[`data/league_stats.json`](data/league_stats.json)**, with report PDFs in [`reports/`](reports/) and text versions in [`text_reports/`](text_reports/).
+
+As of November 29, Melbourne's November 28 Werribee game was rained out (per user report); Fitzroy's November 28 game has no posted result, so it is **provisionally treated as unplayed**, not a verified cancellation. Neither creates a new Melbourne or Fitzroy player-stat game. Melbourne moved to eighth without playing. [November 29 status update](text_reports/Melbourne_Ladder_Update_2026-11-29.md).
 
 The dashboard is **not** a live GameDay synchronization or an authoritative replacement for the VSBL's official records. Player-level game coverage often trails the official ladder until the game's box scores are published. Missing or unverified statistics remain blank or explicitly flagged, rather than treated as zero.
 
@@ -78,7 +80,8 @@ The normal sequence is:
 
 - [Dashboard website](index.html)
 - [Structured season/scouting data](data/league_stats.json)
-- [Current November 24 league ladder snapshot](data/official_ladder_20261124.json)
+- [Current November 29 league ladder snapshot](data/official_ladder_20261129.json)
+- [Archived November 24 league ladder snapshot](data/official_ladder_20261124.json)
 - [November 24 Melbourne–Malvern player scorebook](data/melbourne_malvern_game12_20261124.json)
 - [12-player-game cumulative snapshot](data/melbourne_game12_snapshot.json)
 - [Latest weekly tendencies report](text_reports/Melbourne_Weekly_Season_Tendencies_2026-11-25.md)

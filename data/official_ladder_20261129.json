@@ -1,0 +1,218 @@
+{
+  "metadata": {
+    "asOf": "2026-11-29",
+    "source": "User-provided full 16-team official VSBL ladder screenshots, morning November 29, 2026",
+    "snapshotType": "dated snapshot (not live)",
+    "notes": "Melbourne vs Werribee November 28 reported rained out; Fitzroy November 28 no published result and is provisionally treated as unplayed pending confirmation. No 0–0 tie or extra official game has been added.",
+    "playoffCutoff": 8,
+    "gameStatus": {
+      "melbourneNov28": {
+        "date": "2026-11-28",
+        "opponent": "Werribee",
+        "status": "rained_out_user_report",
+        "counted": false,
+        "score": null
+      },
+      "fitzroyNov28": {
+        "date": "2026-11-28",
+        "status": "assumed_rainout_not_confirmed",
+        "counted": false,
+        "score": null
+      }
+    }
+  },
+  "teams": [
+    {
+      "Team": "Waverley",
+      "Position": 1,
+      "P": 9,
+      "W": 9,
+      "L": 0,
+      "D": 0,
+      "For": 95,
+      "Against": 14,
+      "RD": 81,
+      "WinPercent": 100
+    },
+    {
+      "Team": "Geelong",
+      "Position": 2,
+      "P": 12,
+      "W": 10,
+      "L": 1,
+      "D": 1,
+      "For": 92,
+      "Against": 23,
+      "RD": 69,
+      "WinPercent": 87.5
+    },
+    {
+      "Team": "Moorabbin",
+      "Position": 3,
+      "P": 11,
+      "W": 9,
+      "L": 1,
+      "D": 1,
+      "For": 85,
+      "Against": 39,
+      "RD": 46,
+      "WinPercent": 86.36
+    },
+    {
+      "Team": "Malvern",
+      "Position": 4,
+      "P": 12,
+      "W": 8,
+      "L": 4,
+      "D": 0,
+      "For": 81,
+      "Against": 49,
+      "RD": 32,
+      "WinPercent": 66.67
+    },
+    {
+      "Team": "Essendon",
+      "Position": 5,
+      "P": 11,
+      "W": 7,
+      "L": 4,
+      "D": 0,
+      "For": 74,
+      "Against": 49,
+      "RD": 25,
+      "WinPercent": 63.64
+    },
+    {
+      "Team": "Sunshine",
+      "Position": 6,
+      "P": 11,
+      "W": 7,
+      "L": 4,
+      "D": 0,
+      "For": 84,
+      "Against": 37,
+      "RD": 47,
+      "WinPercent": 63.64
+    },
+    {
+      "Team": "Newport Premier 1 First Nine",
+      "Position": 7,
+      "P": 12,
+      "W": 6,
+      "L": 5,
+      "D": 1,
+      "For": 54,
+      "Against": 61,
+      "RD": -7,
+      "WinPercent": 54.17
+    },
+    {
+      "Team": "Melbourne",
+      "Position": 8,
+      "P": 12,
+      "W": 5,
+      "L": 6,
+      "D": 1,
+      "For": 67,
+      "Against": 89,
+      "RD": -22,
+      "WinPercent": 45.83
+    },
+    {
+      "Team": "Cheltenham",
+      "Position": 9,
+      "P": 12,
+      "W": 5,
+      "L": 6,
+      "D": 1,
+      "For": 62,
+      "Against": 67,
+      "RD": -5,
+      "WinPercent": 45.83
+    },
+    {
+      "Team": "Sandringham",
+      "Position": 10,
+      "P": 11,
+      "W": 5,
+      "L": 6,
+      "D": 0,
+      "For": 60,
+      "Against": 79,
+      "RD": -19,
+      "WinPercent": 45.45
+    },
+    {
+      "Team": "Blackburn",
+      "Position": 11,
+      "P": 10,
+      "W": 3,
+      "L": 5,
+      "D": 2,
+      "For": 44,
+      "Against": 42,
+      "RD": 2,
+      "WinPercent": 40
+    },
+    {
+      "Team": "Fitzroy",
+      "Position": 12,
+      "P": 11,
+      "W": 4,
+      "L": 7,
+      "D": 0,
+      "For": 48,
+      "Against": 62,
+      "RD": -14,
+      "WinPercent": 36.36
+    },
+    {
+      "Team": "Doncaster",
+      "Position": 13,
+      "P": 13,
+      "W": 4,
+      "L": 8,
+      "D": 1,
+      "For": 63,
+      "Against": 83,
+      "RD": -20,
+      "WinPercent": 34.62
+    },
+    {
+      "Team": "Williamstown",
+      "Position": 14,
+      "P": 12,
+      "W": 3,
+      "L": 9,
+      "D": 0,
+      "For": 49,
+      "Against": 80,
+      "RD": -31,
+      "WinPercent": 25
+    },
+    {
+      "Team": "Werribee",
+      "Position": 15,
+      "P": 11,
+      "W": 1,
+      "L": 10,
+      "D": 0,
+      "For": 44,
+      "Against": 122,
+      "RD": -78,
+      "WinPercent": 9.09
+    },
+    {
+      "Team": "Upwey FTG",
+      "Position": 16,
+      "P": 10,
+      "W": 0,
+      "L": 10,
+      "D": 0,
+      "For": 13,
+      "Against": 119,
+      "RD": -106,
+      "WinPercent": 0
+    }
+  ]
+}

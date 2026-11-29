@@ -1,7 +1,7 @@
 {
   "metadata": {
     "season": "2026–27",
-    "lastCompiled": "2026-11-25",
+    "lastCompiled": "2026-11-29 (official ladder refresh; player statistics unchanged)",
     "sourcePolicy": "Values transcribed from uploaded PDFs; absent columns remain blank. Team totals are not combined across clubs or added to player ranking.",
     "opponentTeams": [
       {
@@ -13,20 +13,20 @@
         "RF": 13,
         "RA": 119,
         "RD": -106,
-        "CurrentLadderAsOf": "2026-11-24",
-        "Notes": " Official standings refreshed 2026-11-24; uploaded individual opponent stats remain on earlier coverage, and are not backfilled."
+        "CurrentLadderAsOf": "2026-11-29",
+        "Notes": " Official standings refreshed 2026-11-24; uploaded individual opponent stats remain on earlier coverage, and are not backfilled. Official November 29 ladder updated; separately dated player-game coverage is not expanded."
       },
       {
         "Team": "Doncaster",
-        "Games": 11,
-        "Record": "3–7–1",
+        "Games": 13,
+        "Record": "4–8–1",
         "Position": "13th",
         "Source": "Melbourne_vs_Doncaster_Advance_Scouting_Oct31_2026_Confirmed_Ladder.pdf",
-        "RF": 47,
-        "RA": 72,
-        "RD": -25,
-        "Notes": "Official ladder updated November 14; individual player statistics still from older five-game report. Official standings refreshed 2026-11-24; uploaded individual opponent stats remain on earlier coverage, and are not backfilled.",
-        "CurrentLadderAsOf": "2026-11-24"
+        "RF": 63,
+        "RA": 83,
+        "RD": -20,
+        "Notes": "Official ladder updated November 14; individual player statistics still from older five-game report. Official standings refreshed 2026-11-24; uploaded individual opponent stats remain on earlier coverage, and are not backfilled. Official November 29 ladder updated; separately dated player-game coverage is not expanded.",
+        "CurrentLadderAsOf": "2026-11-29"
       },
       {
         "Team": "Sandringham",
@@ -37,8 +37,8 @@
         "RF": 60,
         "RA": 79,
         "RD": -19,
-        "Notes": "Official ladder updated from November 14 screenshot; uploaded individual player data still from earlier scouting report. Official standings refreshed 2026-11-24; uploaded individual opponent stats remain on earlier coverage, and are not backfilled.",
-        "CurrentLadderAsOf": "2026-11-24"
+        "Notes": "Official ladder updated from November 14 screenshot; uploaded individual player data still from earlier scouting report. Official standings refreshed 2026-11-24; uploaded individual opponent stats remain on earlier coverage, and are not backfilled. Official November 29 ladder updated; separately dated player-game coverage is not expanded.",
+        "CurrentLadderAsOf": "2026-11-29"
       },
       {
         "Team": "Waverley",
@@ -46,59 +46,59 @@
         "Record": "9–0–0",
         "Position": "1st",
         "Source": "Melbourne_vs_Waverley_Advance_Scouting_Nov14_2026_Five_Game_Update.pdf",
-        "Notes": "Official ladder now six games; opponent player sample still represents earlier uploaded five-game scouting data, with incomplete pitching coverage. Nov 18 official standings refreshed; player sample remains older. Official standings refreshed 2026-11-24; uploaded individual opponent stats remain on earlier coverage, and are not backfilled.",
+        "Notes": "Official ladder now six games; opponent player sample still represents earlier uploaded five-game scouting data, with incomplete pitching coverage. Nov 18 official standings refreshed; player sample remains older. Official standings refreshed 2026-11-24; uploaded individual opponent stats remain on earlier coverage, and are not backfilled. Official November 29 ladder updated; separately dated player-game coverage is not expanded.",
         "RF": 95,
         "RA": 14,
         "RD": 81,
-        "CurrentLadderAsOf": "2026-11-24"
+        "CurrentLadderAsOf": "2026-11-29"
       },
       {
         "Team": "Moorabbin",
-        "Games": 9,
-        "Record": "7–1–1",
+        "Games": 11,
+        "Record": "9–1–1",
         "Position": "3rd",
         "Source": "User-supplied ladder and five game batches",
-        "Notes": "November 14 9–3 win reflected; six of seven game player batches transcribed; November 14 individual player stats pending. Nov 18 official standings refreshed; player sample remains older. Official standings refreshed 2026-11-24; uploaded individual opponent stats remain on earlier coverage, and are not backfilled.",
-        "RF": 71,
-        "RA": 36,
-        "RD": 35,
-        "CurrentLadderAsOf": "2026-11-24"
+        "Notes": "November 14 9–3 win reflected; six of seven game player batches transcribed; November 14 individual player stats pending. Nov 18 official standings refreshed; player sample remains older. Official standings refreshed 2026-11-24; uploaded individual opponent stats remain on earlier coverage, and are not backfilled. Official November 29 ladder updated; separately dated player-game coverage is not expanded.",
+        "RF": 85,
+        "RA": 39,
+        "RD": 46,
+        "CurrentLadderAsOf": "2026-11-29"
       },
       {
         "Team": "Sunshine",
         "Games": 11,
         "Record": "7–4–0",
-        "Position": "5th",
+        "Position": "6th",
         "RF": 84,
         "RA": 37,
         "RD": 47,
         "Source": "User-supplied November 16 2026 VSBL ladder & Sunshine GameDay player batches",
-        "Notes": "Official 6–3–0 after Nov 17 8–2 win at Upwey FTG; six usable player batches vs nine official. Three most recent individual boxes unavailable, including Nov 10 Essendon and Nov 17 Upwey. Official standings refreshed 2026-11-24; uploaded individual opponent stats remain on earlier coverage, and are not backfilled.",
-        "CurrentLadderAsOf": "2026-11-24"
+        "Notes": "Official 6–3–0 after Nov 17 8–2 win at Upwey FTG; six usable player batches vs nine official. Three most recent individual boxes unavailable, including Nov 10 Essendon and Nov 17 Upwey. Official standings refreshed 2026-11-24; uploaded individual opponent stats remain on earlier coverage, and are not backfilled. Official November 29 ladder updated; separately dated player-game coverage is not expanded.",
+        "CurrentLadderAsOf": "2026-11-29"
       },
       {
         "Team": "Malvern",
-        "Games": 11,
-        "Record": "8–3–0",
+        "Games": 12,
+        "Record": "8–4–0",
         "Position": "4th",
-        "RF": 79,
-        "RA": 46,
-        "RD": 33,
+        "RF": 81,
+        "RA": 49,
+        "RD": 32,
         "Source": "Nine user-supplied GameDay boxes, Nov 7 Werribee independently corroborated by Baseball Victoria, November 18 official ladder",
-        "Notes": "Nine Malvern player game batches include Nov 7 15–5 Werribee; batting R=70 matches official RF 70. Pitching R=28 conflicts with official RA 23 (+5); verify before publishing as official. Zaid Flynn STRONG per coaching override. Official standings refreshed 2026-11-24; uploaded individual opponent stats remain on earlier coverage, and are not backfilled.",
-        "CurrentLadderAsOf": "2026-11-24"
+        "Notes": "Nine Malvern player game batches include Nov 7 15–5 Werribee; batting R=70 matches official RF 70. Pitching R=28 conflicts with official RA 23 (+5); verify before publishing as official. Zaid Flynn STRONG per coaching override. Official standings refreshed 2026-11-24; uploaded individual opponent stats remain on earlier coverage, and are not backfilled. Official November 29 ladder updated; separately dated player-game coverage is not expanded.",
+        "CurrentLadderAsOf": "2026-11-29"
       },
       {
         "Team": "Werribee",
-        "Games": 10,
-        "Record": "1–9–0",
+        "Games": 11,
+        "Record": "1–10–0",
         "Position": "15th",
-        "RF": 40,
-        "RA": 110,
-        "RD": -70,
+        "RF": 44,
+        "RA": 122,
+        "RD": -78,
         "Source": "User-supplied earlier official ten-game VSBL ladder plus nine supplied GameDay player batches including Nov24",
-        "CurrentLadderAsOf": "2026-11-24",
-        "Notes": "Nov24 lines add 4 batting runs and 12 runs allowed in two pitcher lines (0 earned); official outcome unverified. Nine-batch sample R=17 batting, 111 pitching; source anomaly flags persist. Official 1–9–0 standing unchanged."
+        "CurrentLadderAsOf": "2026-11-29",
+        "Notes": "Official ladder November 29: 11 games, 1–10–0, 44 RF/122 RA. Nine previously supplied player-stat batches remain incomplete, with scoring anomalies. November 28 Melbourne game rained out and no extra Melbourne game is counted. November 24 Werribee box final still not independently verified."
       },
       {
         "Team": "Fitzroy",
@@ -108,13 +108,13 @@
         "RF": 48,
         "RA": 62,
         "RD": -14,
-        "CurrentLadderAsOf": "2026-11-24",
+        "CurrentLadderAsOf": "2026-11-29",
         "Source": "User-provided Nov24 official ladder plus 10 supplied player boxes",
-        "Notes": "Nov24 12-0 player rows added once; official 11-game 4–7–0/48–62 ladder already counted this result. 11 player batches have 49 batting R (+1 vs RF) and 60 pitching R (−2 vs RA), historical source mismatch. Nov28 game pending."
+        "Notes": "Official 11 games, 4–7–0, 48 RF/62 RA. The Nov24 12–0 game is already in official standings; 11 supplied player boxes have historical batting +1R and pitching −2R mismatches. No Nov28 result posted; provisionally assumed unplayed/rainout, not confirmed."
       }
     ],
     "melbourneGames": 12,
-    "melbournePosition": "9th",
+    "melbournePosition": "8th",
     "melbourneRecord": "5–6–1",
     "melbourneRF": 67,
     "melbourneRA": 89,
@@ -184,13 +184,14 @@
       "RD": 26,
       "ladderUpdated": "2026-11-18",
       "postgameResult": "Nov 17 Melbourne 0–0 Moorabbin (player box for Moorabbin not included in opponent sample)",
-      "currentOfficialGames": 9,
-      "currentRecord": "7–1–1",
-      "currentPosition": "3th",
-      "currentRunsFor": 71,
-      "currentRunsAgainst": 36,
-      "currentRunDifferential": 35,
-      "currentLadderAsOf": "2026-11-24"
+      "currentOfficialGames": 11,
+      "currentRecord": "9–1–1",
+      "currentPosition": "3rd",
+      "currentRunsFor": 85,
+      "currentRunsAgainst": 39,
+      "currentRunDifferential": 46,
+      "currentLadderAsOf": "2026-11-29",
+      "currentMissingNote": " Standings updated November 29 without new player-game statistics."
     },
     "moorMetadataUpdated": "Nov10 Moorabbin player stats included once; Nov14 9-3 win reflected in official seven-game ladder but box score pending.",
     "melbournePlayerGames": 12,
@@ -215,12 +216,12 @@
       "latestResult": "Nov 17 8–2 win at Upwey FTG included in official standings; individual stats not available",
       "currentOfficialGames": 11,
       "currentRecord": "7–4–0",
-      "currentPosition": "5th",
+      "currentPosition": "6th",
       "currentRunsFor": 84,
       "currentRunsAgainst": 37,
       "currentRunDifferential": 47,
-      "currentLadderAsOf": "2026-11-24",
-      "currentMissingNote": "Sunshine 11 official games now; only prior six usable player data batches. Melbourne Nov21 18–5 result is captured in official ladder, but Sunshine individual player lines for that game are NOT provided."
+      "currentLadderAsOf": "2026-11-29",
+      "currentMissingNote": "Sunshine 11 official games now; only prior six usable player data batches. Melbourne Nov21 18–5 result is captured in official ladder, but Sunshine individual player lines for that game are NOT provided. Standings updated November 29 without new player-game statistics."
     },
     "malvernPreliminary": {
       "match": "2026-11-24",
@@ -243,18 +244,18 @@
       "newVerifiedGame": "2026-11-07 vs Werribee 15–5",
       "pitchingRunConflict": 5,
       "zaidFlynnClass": "STRONG",
-      "currentOfficialGames": 11,
-      "currentRecord": "8–3–0",
+      "currentOfficialGames": 12,
+      "currentRecord": "8–4–0",
       "currentPosition": "4th",
-      "currentRunsFor": 79,
-      "currentRunsAgainst": 46,
-      "currentRunDifferential": 33,
-      "currentLadderAsOf": "2026-11-24",
-      "currentMissingNote": "Malvern 11 official games 8–3 after Melbourne 9–8 victory Nov24; Malvern player data sample remains nine previously supplied games; new matchup player box missing."
+      "currentRunsFor": 81,
+      "currentRunsAgainst": 49,
+      "currentRunDifferential": 32,
+      "currentLadderAsOf": "2026-11-29",
+      "currentMissingNote": "Malvern 11 official games 8–3 after Melbourne 9–8 victory Nov24; Malvern player data sample remains nine previously supplied games; new matchup player box missing. Standings updated November 29 without new player-game statistics."
     },
     "melbourneGame10Imported": true,
     "melbourneGame10Source": "data/melbourne_moorabbin_game10_20261117.json",
-    "officialLadderAsOf": "2026-11-24",
+    "officialLadderAsOf": "2026-11-29",
     "officialLadder": [
       {
         "Team": "Waverley",
@@ -271,42 +272,54 @@
       {
         "Team": "Geelong",
         "Position": 2,
-        "P": 11,
-        "W": 9,
+        "P": 12,
+        "W": 10,
         "L": 1,
         "D": 1,
-        "For": 89,
-        "Against": 21,
-        "RD": 68,
-        "WinPercent": 86.36
+        "For": 92,
+        "Against": 23,
+        "RD": 69,
+        "WinPercent": 87.5
       },
       {
         "Team": "Moorabbin",
         "Position": 3,
-        "P": 9,
-        "W": 7,
+        "P": 11,
+        "W": 9,
         "L": 1,
         "D": 1,
-        "For": 71,
-        "Against": 36,
-        "RD": 35,
-        "WinPercent": 83.33
+        "For": 85,
+        "Against": 39,
+        "RD": 46,
+        "WinPercent": 86.36
       },
       {
         "Team": "Malvern",
         "Position": 4,
-        "P": 11,
+        "P": 12,
         "W": 8,
-        "L": 3,
+        "L": 4,
         "D": 0,
-        "For": 79,
-        "Against": 46,
-        "RD": 33,
-        "WinPercent": 72.73
+        "For": 81,
+        "Against": 49,
+        "RD": 32,
+        "WinPercent": 66.67
+      },
+      {
+        "Team": "Essendon",
+        "Position": 5,
+        "P": 11,
+        "W": 7,
+        "L": 4,
+        "D": 0,
+        "For": 74,
+        "Against": 49,
+        "RD": 25,
+        "WinPercent": 63.64
       },
       {
         "Team": "Sunshine",
-        "Position": 5,
+        "Position": 6,
         "P": 11,
         "W": 7,
         "L": 4,
@@ -317,44 +330,20 @@
         "WinPercent": 63.64
       },
       {
-        "Team": "Essendon",
-        "Position": 6,
-        "P": 10,
-        "W": 6,
-        "L": 4,
-        "D": 0,
-        "For": 67,
-        "Against": 45,
-        "RD": 22,
-        "WinPercent": 60
-      },
-      {
         "Team": "Newport Premier 1 First Nine",
         "Position": 7,
-        "P": 11,
+        "P": 12,
         "W": 6,
-        "L": 4,
-        "D": 1,
-        "For": 51,
-        "Against": 54,
-        "RD": -3,
-        "WinPercent": 59.09
-      },
-      {
-        "Team": "Cheltenham",
-        "Position": 8,
-        "P": 11,
-        "W": 5,
         "L": 5,
         "D": 1,
-        "For": 62,
-        "Against": 60,
-        "RD": 2,
-        "WinPercent": 50
+        "For": 54,
+        "Against": 61,
+        "RD": -7,
+        "WinPercent": 54.17
       },
       {
         "Team": "Melbourne",
-        "Position": 9,
+        "Position": 8,
         "P": 12,
         "W": 5,
         "L": 6,
@@ -362,6 +351,18 @@
         "For": 67,
         "Against": 89,
         "RD": -22,
+        "WinPercent": 45.83
+      },
+      {
+        "Team": "Cheltenham",
+        "Position": 9,
+        "P": 12,
+        "W": 5,
+        "L": 6,
+        "D": 1,
+        "For": 62,
+        "Against": 67,
+        "RD": -5,
         "WinPercent": 45.83
       },
       {
@@ -403,14 +404,14 @@
       {
         "Team": "Doncaster",
         "Position": 13,
-        "P": 11,
-        "W": 3,
-        "L": 7,
+        "P": 13,
+        "W": 4,
+        "L": 8,
         "D": 1,
-        "For": 47,
-        "Against": 72,
-        "RD": -25,
-        "WinPercent": 31.82
+        "For": 63,
+        "Against": 83,
+        "RD": -20,
+        "WinPercent": 34.62
       },
       {
         "Team": "Williamstown",
@@ -427,14 +428,14 @@
       {
         "Team": "Werribee",
         "Position": 15,
-        "P": 10,
+        "P": 11,
         "W": 1,
-        "L": 9,
+        "L": 10,
         "D": 0,
-        "For": 40,
-        "Against": 110,
-        "RD": -70,
-        "WinPercent": 10
+        "For": 44,
+        "Against": 122,
+        "RD": -78,
+        "WinPercent": 9.09
       },
       {
         "Team": "Upwey FTG",
@@ -455,21 +456,24 @@
     "werribeePreliminary": {
       "match": "2026-11-28",
       "venue": "Surrey Park Arthur Field",
-      "record": "1–9–0",
+      "record": "1–10–0",
       "position": "15th",
-      "RF": 40,
-      "RA": 110,
-      "RD": -70,
-      "officialGames": 10,
+      "RF": 44,
+      "RA": 122,
+      "RD": -78,
+      "officialGames": 11,
       "playerGameBatches": 9,
       "sourcePath": "data/werribee_preliminary_nov28_2026.json",
-      "lastCompiled": "2026-11-25",
+      "lastCompiled": "2026-11-29 (ladder only; player boxes unchanged)",
       "status": "PRELIMINARY",
-      "pending": "Nov24 GameDay player rows added; official result still unverified. Earlier undated batches may omit official games. Source warnings: Jimmy Bent 0 AB/1 SO, new 12 R/0 ER and earlier Trent 14 R/16 ER.",
+      "pending": "Rained-out November 28 Melbourne game is not counted. Official Werribee 11 games differ from nine incomplete player-stat batches. November 24 supplied box result still unverified.",
       "scoutingOverride": "Manuel Jackson BATTING THREAT despite 17 PA; retain AVG asterisk and small sample caveat.",
       "pitchingTeamScoutingRead": "Very Weak",
       "sampleLineupDepthNote": "Nine supplied game batches: 9–12 named rows, latest 11 incl one all-zero row. Active roster unknown.",
-      "lastPlayerGameDate": "2026-11-24"
+      "lastPlayerGameDate": "2026-11-24",
+      "matchStatus": "Nov 28 rained out (user report)",
+      "officialLadderAsOf": "2026-11-29",
+      "noGameStatsAdded": true
     },
     "fitzroyPreliminary": {
       "match": "2026-12-01",
@@ -477,16 +481,33 @@
       "receivedBatches": 11,
       "officialGames": 11,
       "pending": [
-        "Nov28 game result and player lines (upcoming as of Nov27)"
+        "Fitzroy November 28 score not published; treated as rained out/unplayed provisionally until independently verified."
       ],
       "sourcePath": "data/fitzroy_preliminary_dec01_2026.json",
       "sourceCaveat": "Nov24 12-0 batting and 7 scoreless innings now included in individual data, already counted in official 11-game ladder; player batting R49 vs official RF48 (+1) and pitcher R60 vs official RA62 (-2) remain unresolved.",
-      "lastCompiled": "2026-11-27",
-      "sourceNewGame": "data/fitzroy_nov24_2026_player_batch.json"
+      "lastCompiled": "2026-11-29 (standings/status only; player stats unchanged)",
+      "sourceNewGame": "data/fitzroy_nov24_2026_player_batch.json",
+      "nov28Status": "unplayed_provisional_rainout_not_verified",
+      "officialLadderAsOf": "2026-11-29"
     },
     "melbourneGame12Imported": true,
     "melbourneGame12Source": "data/melbourne_malvern_game12_20261124.json",
-    "lastMelbourneWeeklyReport": "text_reports/Melbourne_Weekly_Season_Tendencies_2026-11-25.md"
+    "lastMelbourneWeeklyReport": "text_reports/Melbourne_Weekly_Season_Tendencies_2026-11-25.md",
+    "officialLadderSource": "data/official_ladder_20261129.json",
+    "melbourneNov28Status": {
+      "date": "2026-11-28",
+      "opponent": "Werribee",
+      "status": "rained_out",
+      "counted": false,
+      "note": "No score, tie, run total or player-game batch added. Eighth place results solely from updated other-team standings."
+    },
+    "fitzroyNov28Status": {
+      "date": "2026-11-28",
+      "status": "unplayed_assumed_rainout_provisional",
+      "confirmed": false,
+      "note": "No November 28 Fitzroy game result was available in provided November 29 ladder; no extra game or player stats presumed."
+    },
+    "latestLadderAddendum": "text_reports/Melbourne_Ladder_Update_2026-11-29.md"
   },
   "melbourne": {
     "batting": [
