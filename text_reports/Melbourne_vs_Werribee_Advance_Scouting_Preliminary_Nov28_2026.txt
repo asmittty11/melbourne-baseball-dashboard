@@ -1,8 +1,8 @@
 MELBOURNE vs WERRIBEE | PRELIMINARY | 28 NOV 2026
-Werribee 15th 1-9-0, 40 RF/110 RA/-70 (10 official); Melbourne 9th 5-6-1, 67 RF/89 RA/-22 (12 official).
-9 supplied Werribee statistical batches: eight undated plus Nov24 player box. Official ten-game ladder remains separately dated; latest result unverified.
+Werribee 15th 1-10-0, 44 RF/122 RA/-78 (11 official); Melbourne 8th 5-6-1, 67 RF/89 RA/-22 (12 official), Nov28 game rained out.
+9 supplied Werribee statistical game batches vs eleven completed official Werribee games; no Nov28 Melbourne matchup stats after rainout.
 
-BATTING | 9 SUPPLIED GAME BATCHES / 10 OFFICIAL / OPS - HIGH TO LOW
+BATTING | 9 SUPPLIED GAME BATCHES / 11 OFFICIAL / OPS - HIGH TO LOW
 Player | Bats | PA | AB | R | H | 1B | 2B | 3B | HR | RBI | BB | HBP | SO | SB | AVG | OBP | SLG | OPS | ISO | BB% | Scouting Read
 Manuel Jackson | L | 20 | 14 | 4 | 9 | 6 | 1 | 0 | 2 | 5 | 5 | 1 | 2 | 0 | .643 | .750 | 1.143 | 1.893 | .500 | 25.0% | THREAT
 Thomas Mckee |  | 8 | 5 | 0 | 2 | 2 | 0 | 0 | 0 | 0 | 3 | 0 | 1 | 0 | .400* | .625 | .400 | 1.025 | .000 | 37.5% | LIMITED
@@ -44,11 +44,11 @@ COACHING & LINEUP USAGE
 3. Tevz Gantar has international and Swedish top-division pitching experience. On November 24 he recorded 3.0 IP, six H, five BB, two SO and nine R with zero ER entered. That earned-run line requires verification; check bullpen rest and usage.
 4. Cooper Bishop-Worn's November 24 pitching line is 2.0 IP, two H, five SO, two BB, three R and zero ER as supplied. These pitchers allowed seven BB in five source innings; emphasize plate discipline, without guessing pitch mix.
 5. Nine supplied player batches include nine to twelve named players per game; November 24 has eleven including an all-zero line. This is not evidence of a verified roster cap. Recheck game-to-game lineup and fielding assignment.
-6. Werribee's previous official ten-game ladder stands at 1–9–0 with −70 RD. The November 24 batting/pitching figures are added without presuming that the official result or updated league ladder is confirmed.
-7. Melbourne's saved ladder included its 9–8 road win at Malvern. Confirm current Melbourne and Werribee pitcher availability from club scorebooks before November 28.
+6. The November 29 Werribee official standings now show eleven completed games, 1-10-0, 44 RF and 122 RA (-78 RD). Nine player-stat batches are still incomplete; historical scoring inconsistencies remain flagged.
+7. Melbourne's scheduled November 28 home game with Werribee was rained out, not recorded as a 0-0 tie or completed game. Melbourne rose to 8th in the November 29 ladder without playing and remains 5-6-1.
 
 EXPERIENCE
 Manuel Jackson: NCAA D1/MLB Draft League/Pioneer League. Tevz Gantar: Slovenia/Swedish Elitserien. Details in PDF.
 
 DATA QUALITY
-Nov24 4 batting R/12 pitcher R and zero earned are box-score source entries, not independent official final; Jimmy Bent zero AB/one SO, older Trent 14 R/16 ER and batting errors flagged.
+Nov28 Melbourne-Werribee game rained out; no score or player-game batch. Nine incomplete source batches vs eleven official Werribee games; Nov24 box opponent/final still unverified and historical scorer anomalies preserved.
