@@ -1,6 +1,6 @@
 MELBOURNE vs FITZROY | PRELIMINARY | 01 DEC 2026
-Fitzroy 12th 4-7-0; 11 official, 48 RF/62 RA/-14. Melbourne 9th 5-6-1; 12 official 67 RF/89 RA/-22.
-Eleven supplied Fitzroy player-stat batches; Nov24 12-0 newly added to player stats but already in official 11-game ladder. Nov28 pending.
+Fitzroy 12th 4-7-0; 11 official, 48 RF/62 RA/-14. Melbourne 8th 5-6-1; 12 official, 67 RF/89 RA/-22.
+Eleven supplied Fitzroy player-stat batches; Nov24 12-0 already counted once. Nov28 provisionally rained out/unplayed; result not officially confirmed.
 
 BATTING | 11 SUPPLIED GAME BATCHES / 11 OFFICIAL / OPS - HIGH TO LOW
 Player | Bats | PA | AB | R | H | 1B | 2B | 3B | HR | RBI | BB | HBP | SO | SB | AVG | OBP | SLG | OPS | ISO | BB% | Scouting Read
@@ -55,4 +55,4 @@ EXPERIENCE
 Kodai Hamaya former NPB / ABL LHP; Kazutomo Iguchi former NPB / 2016 Japan Series champion RHP. See PDF sources.
 
 DATA QUALITY
-Nov24 12-0 player game added once; sample batting R49 vs official RF48 and pitching R60 vs official RA62; historical scoring/PA issues unresolved. Nov28 pending.
+November 28 Fitzroy result absent; provisional rainout assumption, no new game or player box. Existing Nov24 box counted once and historical batting RF +1 / pitching RA -2 discrepancies remain open.
