@@ -191,6 +191,7 @@
     const mp = pitchers.find(function (r) { return r['Team Total']; });
     const official = d.metadata || {};
     const games = value(official.melbourneGames) || value(official.melbournePlayerGames);
+    const playerGames = value(official.melbournePlayerGames) || games;
     if (!mb || !mp || !games) {
       root.innerHTML = '<p class="muted">The Melbourne cumulative totals are not yet available for charts.</p>';
       return;
@@ -251,8 +252,8 @@
       paired('AVG', value(mb.AVG), pooledAvg, 3, true);
     const pitchingCompare = paired('ERA', value(mp.ERA), pooledEra, 2, false) +
       paired('WHIP', value(mp.WHIP), pooledWhip, 2, false);
-    const minPa = Math.ceil(2 * games);
-    const minOuts = Math.ceil(games);
+    const minPa = Math.ceil(2 * playerGames);
+    const minOuts = Math.ceil(playerGames);
     const hitterRows = peopleRows(batters, 'OPS', 6, {
       qualifies: function (r) { return value(r.PA) >= minPa; },
       sample: function (r) { return String(r.PA) + ' PA'; },
@@ -275,7 +276,7 @@
       card('Melbourne Pitching vs. League',
         'Team ERA & WHIP compared to league totals', pitchingCompare, false) +
       card('Qualified Melbourne Hitters - OPS',
-        'Top six by OPS; at least ' + minPa + ' PA (2 PA per Melbourne game). Includes qualified players only.', hitterRows, false) +
+        'Top six by OPS; at least ' + minPa + ' PA (2 PA per supplied Melbourne game). Includes qualified players only.', hitterRows, false) +
       card('Qualified Melbourne Pitchers - ERA',
         'Sorted by ERA; at least ' + minOuts + ' recorded outs (' + Math.floor(minOuts / 3) +
         '.' + (minOuts % 3) + ' IP).', pitcherRows, false) +
@@ -288,7 +289,9 @@
       note.textContent = 'Charts recalculate from the current uploaded data. League comparisons use ' +
         teamBat.length + ' uploaded team totals, including Melbourne, not all 16 VSBL teams. ' +
         'Historical OBP/OPS calculation limitations, incomplete opponent game coverage, provisional early-game pitching, ' +
-        'and small samples affect interpretation. No unsupported game-by-game trends are shown.';
+        'and small samples affect interpretation. Melbourne player batting/pitching and leaderboards include ' +
+        playerGames + ' supplied game-stat batches out of ' + games + ' completed official games; ' +
+        Math.max(0,games-playerGames) + ' completed game box score(s) still pending. Official runs and record include the latest result. No unsupported game-by-game trends are shown.';
     }
   }
 

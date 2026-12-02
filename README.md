@@ -9,11 +9,11 @@ A public-facing dashboard for exploring player performance, team tendencies, opp
 
 ## The Project at a Glance
 
-| Season snapshot | November 29, 2026 (official ladder November 29; player data through November 24) |
+| Season snapshot | December 2, 2026 (official ladder December 2; player data still through November 24) |
 | :--- | :--- |
-| **Melbourne official record** | **5–6–1**, **8th place**, 67 runs for / 89 against (−22); November 28 rained out |
-| **Official Melbourne games** | 12 |
-| **Melbourne player-stat batches** | 12 (all 12 completed official games, through November 24 Malvern win) |
+| **Melbourne official record** | **5–7–1**, **10th place**, 70 runs for / 99 against (−29); latest 3–10 loss vs Fitzroy included in standings |
+| **Official Melbourne games** | 13 |
+| **Melbourne player-stat batches** | 12 (through November 24 Malvern win; **Fitzroy loss box score pending**) |
 | **Official ladder coverage** | 16 teams, dated snapshot with top-eight playoff cutoff |
 | **Regular-season schedule** | Approximately 30 Melbourne games |
 | **Publishing approach** | Manual, source-checked game uploads and GitHub-hosted reports |
@@ -44,7 +44,7 @@ All interactive data remains on the site; the README is an orientation page, not
 
 Game-level player statistics are compiled from supplied GameDay scoring records; official league standings are maintained as separately dated snapshots. The central structured source is **[`data/league_stats.json`](data/league_stats.json)**, with report PDFs in [`reports/`](reports/) and text versions in [`text_reports/`](text_reports/).
 
-As of November 29, Melbourne's November 28 Werribee game was rained out (per user report); Fitzroy's November 28 game has no posted result, so it is **provisionally treated as unplayed**, not a verified cancellation. Neither creates a new Melbourne or Fitzroy player-stat game. Melbourne moved to eighth without playing. [November 29 status update](text_reports/Melbourne_Ladder_Update_2026-11-29.md).
+As of December 2, Melbourne is **5–7–1, tenth (13 official games)** after a 10–3 loss to Fitzroy. No player box has been provided for that game, so the batting/pitching tables and visual player qualifications remain based on **12 supplied game-stat batches**. The November 28 Werribee rainout still did not count as a game, and the separate Fitzroy November 28 fixture remains unconfirmed. [December 2 ladder/player-data update](text_reports/Melbourne_Ladder_Update_2026-12-02.md); [archived November 29 update](text_reports/Melbourne_Ladder_Update_2026-11-29.md).
 
 The dashboard is **not** a live GameDay synchronization or an authoritative replacement for the VSBL's official records. Player-level game coverage often trails the official ladder until the game's box scores are published. Missing or unverified statistics remain blank or explicitly flagged, rather than treated as zero.
 
@@ -80,7 +80,8 @@ The normal sequence is:
 
 - [Dashboard website](index.html)
 - [Structured season/scouting data](data/league_stats.json)
-- [Current November 29 league ladder snapshot](data/official_ladder_20261129.json)
+- [Current December 2 league ladder snapshot](data/official_ladder_20261202.json)
+- [Archived November 29 league ladder snapshot](data/official_ladder_20261129.json)
 - [Archived November 24 league ladder snapshot](data/official_ladder_20261124.json)
 - [November 24 Melbourne–Malvern player scorebook](data/melbourne_malvern_game12_20261124.json)
 - [12-player-game cumulative snapshot](data/melbourne_game12_snapshot.json)
