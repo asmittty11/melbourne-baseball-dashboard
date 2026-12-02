@@ -63,7 +63,7 @@ endobj
 endobj
 10 0 obj
 <<
-/Length 13406
+/Length 13418
 >>
 stream
 1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
@@ -127,7 +127,7 @@ Q
 q
 1 0 0 1 30 321.2756 cm
 q
-BT 1 0 0 1 0 3.7 Tm 12 TL /F2 8.3 Tf 0 0 0 rg (Primary matchup priority:) Tj /F1 8.3 Tf ( Enciondo, Croker, Stenhouse and Zanni are THREAT hitters. Barrett is the strongest identified pitching option; do not assume the starting pitcher.) Tj T* ET
+BT 1 0 0 1 0 3.7 Tm 12 TL /F2 8.3 Tf 0 0 0 rg (Primary matchup priority:) Tj /F1 8.3 Tf ( Enciondo, Croker, Stenhouse, Zanni and Moore are THREAT hitters. Barrett is the strongest identified pitching option; do not assume the starting pitcher.) Tj T* ET
 Q
 Q
 q
@@ -160,7 +160,7 @@ n 665 120 78 -20 re f*
 n 0 100 743 -20 re f*
 .878431 .894118 .901961 rg
 n 665 100 78 -20 re f*
-1 .901961 .607843 rg
+.984314 .815686 .815686 rg
 n 665 80 78 -20 re f*
 .917647 .941176 .952941 rg
 n 0 60 743 -20 re f*
@@ -351,7 +351,7 @@ BT 1 0 0 1 530 69 Tm (.429) Tj T* ET
 BT 1 0 0 1 565 69 Tm (.883) Tj T* ET
 BT 1 0 0 1 600 69 Tm (.000) Tj T* ET
 BT 1 0 0 1 635 69 Tm (8.6%) Tj T* ET
-BT 1 0 0 1 670 69 Tm (CAUTION) Tj T* ET
+BT 1 0 0 1 670 69 Tm (THREAT) Tj T* ET
 BT 1 0 0 1 5 49 Tm (Koji Campitelli) Tj T* ET
 BT 1 0 0 1 110 49 Tm  T* ET
 BT 1 0 0 1 135 49 Tm (45) Tj T* ET
@@ -1089,8 +1089,8 @@ xref
 0000001001 00000 n 
 0000001320 00000 n 
 0000001391 00000 n 
-0000014850 00000 n 
-0000032591 00000 n 
+0000014862 00000 n 
+0000032603 00000 n 
 trailer
 <<
 /ID 
@@ -1102,5 +1102,5 @@ trailer
 /Size 13
 >>
 startxref
-34653
+34665
 %%EOF
