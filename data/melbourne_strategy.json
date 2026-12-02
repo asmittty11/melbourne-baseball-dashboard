@@ -1,0 +1,202 @@
+{
+  "asOf": "2026-12-02",
+  "fixtureSource": "https://mccbaseball.org.au/calendar/fixtures-list/",
+  "resultSource": "User-supplied official ladder and historical Melbourne boxes/weekly reports; October scores from club fixture list; December 1 date is scheduled and result verified from ladder delta.",
+  "officialLadderSource": "data/official_ladder_20261202.json",
+  "gamePolicy": "Append one unique completed Melbourne game per fixture; update existing game when its player box arrives, never add another result. Rainouts excluded. Null or absent pitch counts are not zeros. Matched opponent pitches faced require opponent pitching totals from that exact game and opposing batter PA from Melbourne's same game. Pitchers' Pitches/TP(P) is total pitches; do not infer strike percentages from ambiguous fields. Day and venue come from club fixtures; no causal inference.",
+  "games": [
+    {
+      "date": "2026-10-03",
+      "opponent": "Newport Premier 1 First Nine",
+      "side": "Home",
+      "venue": "Surrey Park Arthur Field",
+      "rf": 3,
+      "ra": 4,
+      "day": "Saturday",
+      "playerBox": true,
+      "dateStatus": "Fixture date"
+    },
+    {
+      "date": "2026-10-10",
+      "opponent": "Essendon",
+      "side": "Away",
+      "venue": "Chris Lane Field",
+      "rf": 6,
+      "ra": 16,
+      "day": "Saturday",
+      "playerBox": true,
+      "dateStatus": "Fixture date"
+    },
+    {
+      "date": "2026-10-17",
+      "opponent": "Geelong",
+      "side": "Away",
+      "venue": "Geelong Baseball Center",
+      "rf": 1,
+      "ra": 11,
+      "day": "Saturday",
+      "playerBox": true,
+      "dateStatus": "Fixture date"
+    },
+    {
+      "date": "2026-10-24",
+      "opponent": "Williamstown",
+      "side": "Away",
+      "venue": "Wolves Baseball",
+      "rf": 8,
+      "ra": 4,
+      "day": "Saturday",
+      "playerBox": true,
+      "dateStatus": "Fixture date"
+    },
+    {
+      "date": "2026-10-27",
+      "opponent": "Cheltenham",
+      "side": "Home",
+      "venue": "Surrey Park Arthur Field",
+      "rf": 7,
+      "ra": 6,
+      "day": "Tuesday",
+      "playerBox": true,
+      "dateStatus": "Fixture date"
+    },
+    {
+      "date": "2026-10-31",
+      "opponent": "Doncaster",
+      "side": "Away",
+      "venue": "Deep Creek Reserve",
+      "rf": 1,
+      "ra": 11,
+      "day": "Saturday",
+      "playerBox": true,
+      "dateStatus": "Fixture date"
+    },
+    {
+      "date": "2026-11-07",
+      "opponent": "Upwey FTG",
+      "side": "Home",
+      "venue": "Surrey Park Arthur Field",
+      "rf": 21,
+      "ra": 4,
+      "day": "Saturday",
+      "playerBox": true,
+      "dateStatus": "Fixture date"
+    },
+    {
+      "date": "2026-11-10",
+      "opponent": "Sandringham",
+      "side": "Away",
+      "venue": "Tjilatjirrin Reserve",
+      "rf": 5,
+      "ra": 1,
+      "day": "Tuesday",
+      "playerBox": true,
+      "dateStatus": "Fixture date"
+    },
+    {
+      "date": "2026-11-14",
+      "opponent": "Waverley",
+      "side": "Away",
+      "venue": "Napier Park",
+      "rf": 1,
+      "ra": 6,
+      "day": "Saturday",
+      "playerBox": true,
+      "dateStatus": "Fixture date",
+      "pitchCount": 121,
+      "pitchOuts": 24,
+      "pitchSource": "data/melbourne_waverley_game9_20261114.json"
+    },
+    {
+      "date": "2026-11-17",
+      "opponent": "Moorabbin",
+      "side": "Away",
+      "venue": "A W Oliver Baseball Park",
+      "rf": 0,
+      "ra": 0,
+      "day": "Tuesday",
+      "playerBox": true,
+      "dateStatus": "Fixture date"
+    },
+    {
+      "date": "2026-11-21",
+      "opponent": "Sunshine",
+      "side": "Home",
+      "venue": "Surrey Park Arthur Field",
+      "rf": 5,
+      "ra": 18,
+      "day": "Saturday",
+      "playerBox": true,
+      "dateStatus": "Fixture date",
+      "pitchCount": 210,
+      "pitchOuts": 24,
+      "pitchSource": "data/melbourne_sunshine_game11_20261121.json"
+    },
+    {
+      "date": "2026-11-24",
+      "opponent": "Malvern",
+      "side": "Away",
+      "venue": "Sir Zelman Cowen Park",
+      "rf": 9,
+      "ra": 8,
+      "day": "Tuesday",
+      "playerBox": true,
+      "dateStatus": "Fixture date",
+      "pitchCount": 94,
+      "pitchOuts": 15,
+      "pitchSource": "data/melbourne_malvern_game12_20261124.json"
+    },
+    {
+      "date": "2026-12-01",
+      "opponent": "Fitzroy",
+      "side": "Home",
+      "venue": "Surrey Park Arthur Field",
+      "rf": 3,
+      "ra": 10,
+      "day": "Tuesday",
+      "playerBox": false,
+      "dateStatus": "Scheduled date; result verified by ladder delta; actual play date not independently confirmed"
+    }
+  ],
+  "opponentPitchSamples": [
+    {
+      "team": "Cheltenham",
+      "pitches": 1713,
+      "outs": 284,
+      "games": 12,
+      "note": "12 user-supplied TP(P) totals, 94.2 IP",
+      "source": "12 supplied Cheltenham raw player boxes; source totals in prior strategy analysis"
+    },
+    {
+      "team": "Malvern",
+      "pitches": 1126,
+      "outs": 189,
+      "games": 8,
+      "note": "One repeated 137-pitch, 7-IP line excluded pending reconciliation; original 9 batches 1263 pitches/70 IP",
+      "source": "data/malvern_preliminary_game_batches_nov24_2026.json"
+    },
+    {
+      "team": "Moorabbin",
+      "pitches": 93,
+      "outs": 15,
+      "games": 1,
+      "note": "November 10 retained box only",
+      "source": "data/moorabbin_preliminary_nov17_2026.json"
+    },
+    {
+      "team": "Fitzroy",
+      "pitches": 107,
+      "outs": 21,
+      "games": 1,
+      "note": "November 24 retained box only",
+      "source": "data/fitzroy_nov24_2026_player_batch.json"
+    }
+  ],
+  "benchmarkPolicy": "Selected opponent pitching samples only; no full-league pitch-count average. Normalize by recorded outs; separate unverified duplicate-sensitive raw Malvern comparison. Do not combine opposing batting PA from the same team's own offensive box with its pitch count.",
+  "strategyReview": {
+    "asOf": "2026-12-02",
+    "playerGames": 12,
+    "status": "Pending next Melbourne player-stat upload (Fitzroy 3–10 loss). Re-evaluate before including in next weekly report.",
+    "notesPath": "docs/melbourne_weekly_strategy_recommendations.md"
+  }
+}
