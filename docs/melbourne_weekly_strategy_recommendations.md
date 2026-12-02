@@ -10,6 +10,22 @@ Taylor Perrett (25.1 IP, 4.97 ERA, 1.46 WHIP, 1.78 BB/9, 6.60 K/BB): primary sta
 ## Team and schedule trends
 Official December 2 ladder 13 games, 5–7–1, 70 RF, 99 RA, −29 RD; player data 12 games through November 24. Home 2–3, 7.80 RF/G and 8.40 RA/G; away 3–4–1, 3.88 RF/G and 7.13 RA/G. Home excluding Upwey 1–3, 4.50 RF/G, 9.50 RA/G. Saturday 2–6 (5.75 RF/G, 9.25 RA/G); Tuesday 3–1–1 (4.80, 5.00). Current top-five opponents 1–3–1, 3.20 RF/G and 8.60 RA/G. Venue, opponent strength, game duration, rotation and availability confound these splits. Do not infer a venue or day effect without more matched player-game samples. The 21–4 Upwey win contributes 30% of team RF; without it 4.08 RF/G. Official league RF/G 5.54. Opponent pooled statistical sample excludes Melbourne; compare consistently estimated OBP/OPS and normalized pitching rates. Priority: improve run prevention and maximize productive PA, then investigate Saturday staffing/length/defensive issues. Add a rolling recent-game view as coverage grows.
 
+## Tuesday vs. Saturday pitcher usage — carry forward to next weekly report
+December 2 review; four identifiable Tuesday games (Oct 27 Cheltenham, Nov 10 Sandringham, Nov 17 Moorabbin, Nov 24 Malvern) and three recent completed Saturday games (Nov 7 Upwey, Nov 14 Waverley, Nov 21 Sunshine). Recalculate when the Fitzroy box arrives and as historical appearance logs are recovered.
+
+| Pitcher | Recent usage trend | Tuesday appearances (4 games) | Saturday appearances (3 games) |
+|---|---|---:|---:|
+| Taylor Perrett | Tuesday primary length option | 2 | 0 |
+| Angus Saggers | Primarily Saturday length option recently | 1 | 2 |
+| Joey White | Regular crossover pitcher | 2 | 2 |
+| Max Saggers | Regular Saturday pitcher with some Tuesday usage | 2 | 3 |
+| Charles Chislett | Regular Saturday pitcher with some Tuesday usage | 1 | 3 |
+| Simon Fitzmaurice | More recent Saturday usage | 1 | 2 |
+| Henry Mcintyre | Occasional Saturday relief | 0 | 1 |
+| Blake Mitchell | Limited Saturday relief | 0 | 1 |
+
+Early-season cumulative records identify Perrett and White as established multi-inning options; Perrett's recent Tuesday usage is not a season-long exclusive assignment. Perrett recorded 11.0 IP, 0 ER, 10 H, 1 BB and 14 SO across the Nov 10 and Nov 17 Tuesday games (Nov 10 fields provisional). He accounted for 11 of 17 recorded innings across the three most recent Tuesdays with boxes; the other pitchers recorded 6.0 IP and 8 ER. No Perrett appearance in the three recent Saturday boxes. Official results through Dec 2: Tuesday 3–1–1, 5.00 RA/G; Saturday 2–6, 9.25 RA/G. Investigate pitcher availability, rest, game duration, opponent strength and defensive support before attributing the difference to day of week. Determine whether Perrett appeared in the Fitzroy 3–10 loss once its box arrives; do not assume absence. Appearance counts are sample-only, not season totals; early October games are partly preserved as cumulative data, and historical Cheltenham/Sandringham innings require reconciliation. Include this table and updated interpretation within the next Weekly Tendencies Report alongside the saved offensive and pitching usage recommendations.
+
 ## Pitch-count coverage and targets
 Game ledger data/melbourne_strategy.json: Melbourne 425 pitches / 21.0 IP, three games (20.24/IP); selected opponent benchmark ~17.91/IP with duplicate-sensitive Malvern line excluded. Pitches faced per PA remains unavailable without same-game opposing pitcher totals and Melbourne PA. Never infer missing pitch counts or use own team's offensive PA as denominator for its pitching count. Preserve historical data issues. Proposed targets: RF/G 6+, RA/G <=6, AVG .280+, estimated OBP .375+, OPS .800+, BB% 12%+, SO% <18%, WHIP <1.80, BB/9 <4.50, H/9 <11.50, pitches/IP <=18. Targets are not forecasts.
 
