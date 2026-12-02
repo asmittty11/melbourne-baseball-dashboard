@@ -1,0 +1,68 @@
+MELBOURNE vs CHELTENHAM | ADVANCE SCOUTING
+Saturday 5 December 2026 | Melbourne AWAY | PRELIMINARY
+Official December 2 ladder snapshot: Cheltenham 11th (5-7-1, 13 official games, 64 RF, 72 RA, -8 RD); Melbourne 10th (5-7-1, 13 official games, 70 RF, 99 RA, -29 RD). Both 1.0 GB of final postseason spot.
+Source coverage: First three headed game batches replace earlier partial October report; nine additional supplied batches included exactly once. November 17 Fitzroy win already in official ladder, player box unavailable.
+Sample reconciliation: 58 batting runs and 71 pitching runs allowed versus 64 RF and 72 RA. Differences not allocated to players or treated as a confirmed missing-game score.
+
+TEAM TENDENCIES & MATCHUP
+Cheltenham averages 4.92 runs scored and 5.54 allowed per official game. Batting AVERAGE: .778 OPS vs pooled .795 (pooled OBP estimated). Pitching ABOVE AVERAGE: 5.04 ERA vs 6.37, 1.72 WHIP vs 1.79, 7.89 K/9 vs 8.83, 5.23 BB/9 vs 5.09.
+Batting: 430 PA, 377 AB, 113 H, 19 doubles, 7 HR, 35 BB, 82 SO, 10 SB. AVG .300, OBP .372, SLG .406, OPS .778, ISO .106, BB% 8.1%.
+Pitching: 94.2 IP, 108 H, 55 BB, 83 SO, 53 ER. ERA 5.04, WHIP 1.72, K/9 7.89, BB/9 5.23. Barrett leads run prevention.
+Primary matchup priority: Enciondo, Croker, Stenhouse and Zanni are THREAT hitters; Barrett is the strongest identified pitcher, with no confirmed starter.
+
+BATTING | 12 SUPPLIED GAME BATCHES / 13 OFFICIAL / OPS - HIGH TO LOW
+Player | Bats | PA | AB | R | H | 1B | 2B | 3B | HR | RBI | BB | HBP | SO | SB | AVG | OBP | SLG | OPS | ISO | BB% | Scouting Read
+Jack Enciondo |  | 47 | 44 | 7 | 17 | 9 | 7 | 0 | 1 | 10 | 1 | 2 | 7 | 0 | .386 | .426 | .614 | 1.039 | .227 | 2.1% | THREAT
+Oliver Kimura |  | 2 | 2 | 0 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | .500* | .500 | .500 | 1.000 | .000 | 0.0% | LIMITED
+Declan Croker |  | 26 | 25 | 5 | 11 | 10 | 1 | 0 | 0 | 3 | 0 | 1 | 1 | 0 | .440 | .462 | .480 | .942 | .040 | 0.0% | THREAT
+Brandon Stenhouse |  | 35 | 30 | 9 | 12 | 10 | 2 | 0 | 0 | 4 | 3 | 1 | 4 | 1 | .400 | .471 | .467 | .937 | .067 | 8.6% | THREAT
+Brandon Zanni |  | 34 | 31 | 2 | 9 | 4 | 3 | 0 | 2 | 7 | 3 | 0 | 6 | 0 | .290 | .353 | .581 | .934 | .290 | 8.8% | THREAT
+Dylan Trevorah |  | 5 | 4 | 0 | 1 | 0 | 1 | 0 | 0 | 1 | 1 | 0 | 0 | 0 | .250* | .400 | .500 | .900 | .250 | 20.0% | LIMITED
+Michael Moore |  | 35 | 28 | 2 | 12 | 12 | 0 | 0 | 0 | 3 | 3 | 0 | 3 | 2 | .429 | .455 | .429 | .883 | .000 | 8.6% | CAUTION
+Koji Campitelli |  | 45 | 37 | 8 | 11 | 8 | 2 | 0 | 1 | 1 | 7 | 1 | 4 | 0 | .297 | .422 | .432 | .855 | .135 | 15.6% | CAUTION
+Lachie Stevens |  | 22 | 21 | 5 | 6 | 5 | 0 | 0 | 1 | 3 | 1 | 0 | 3 | 1 | .286 | .318 | .429 | .747 | .143 | 4.5% | CAUTION
+Jack Dunn |  | 39 | 34 | 5 | 11 | 10 | 1 | 0 | 0 | 6 | 2 | 2 | 7 | 4 | .324 | .385 | .353 | .738 | .029 | 5.1% | CAUTION
+John-Paul Callil |  | 42 | 39 | 5 | 10 | 8 | 0 | 0 | 2 | 4 | 1 | 1 | 11 | 1 | .256 | .293 | .410 | .703 | .154 | 2.4% | CAUTION
+Satoru Arai |  | 49 | 41 | 6 | 10 | 8 | 2 | 0 | 0 | 5 | 7 | 0 | 14 | 0 | .244 | .354 | .293 | .647 | .049 | 14.3% | ATTACK
+Kane Davidson |  | 5 | 2 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 3 | 0 | 2 | 0 | .000* | .600 | .000 | .600 | .000 | 60.0% | LIMITED
+Rhys Fairweather |  | 9 | 7 | 0 | 1 | 1 | 0 | 0 | 0 | 0 | 2 | 0 | 4 | 0 | .143* | .333 | .143 | .476 | .000 | 22.2% | LIMITED
+Jarrod Hall |  | 4 | 3 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 3 | 0 | .000* | .250 | .000 | .250 | .000 | 0.0% | LIMITED
+Hayden Finney |  | 18 | 16 | 2 | 1 | 1 | 0 | 0 | 0 | 1 | 1 | 1 | 7 | 1 | .063 | .167 | .063 | .229 | .000 | 5.6% | ATTACK
+Graecian Heath |  | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 0 | .000* | .000 | .000 | .000 | .000 | 0.0% | LIMITED
+Jack Warner |  | 2 | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | .000* | .000 | .000 | .000 | .000 | 0.0% | LIMITED
+Rick Preston |  | 5 | 5 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 2 | 0 | .000* | .000 | .000 | .000 | .000 | 0.0% | LIMITED
+Sean Dunne |  | 5 | 5 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 3 | 0 | .000* | .000 | .000 | .000 | .000 | 0.0% | LIMITED
+TEAM TOTAL |  | 430 | 377 | 58 | 113 | 87 | 19 | 0 | 7 | 48 | 35 | 10 | 82 | 10 | .300 | .372 | .406 | .778 | .106 | 8.1% | AVERAGE
+* Batting qualification: 10 or more PA; all qualified and LIMITED combined, TEAM TOTAL last. Only AVG starred. THREAT red, CAUTION yellow, ATTACK green, LIMITED gray. Unknown handedness blank.
+
+PITCHING | IDENTIFIED APPEARANCES
+QUALIFIED PITCHERS | ERA
+Player | Throws | IP | H | R | ER | BB | HBP | SO | ERA | WHIP | K/9 | BB/9 | Scouting Read
+Max Barrett |  | 29.1 | 26 | 7 | 5 | 8 | 1 | 20 | 1.53 | 1.16 | 6.14 | 2.45 | STRONG
+Declan Croker |  | 20.1 | 22 | 14 | 10 | 11 | 3 | 15 | 4.43 | 1.62 | 6.64 | 4.87 | CAUTION
+Rhys Fairweather |  | 28.0 | 33 | 30 | 20 | 23 | 3 | 31 | 6.43 | 2.00 | 9.96 | 7.39 | ATTACK
+Satoru Arai |  | 17.0 | 27 | 20 | 18 | 13 | 5 | 17 | 9.53 | 2.35 | 9.00 | 6.88 | ATTACK
+NON-QUALIFIED PITCHERS | ERA
+None among supplied appearances.
+Player | Throws | IP | H | R | ER | BB | HBP | SO | ERA | WHIP | K/9 | BB/9 | Scouting Read
+TEAM TOTAL |  | 94.2 | 108 | 71 | 53 | 55 | 12 | 83 | 5.04 | 1.72 | 7.89 | 5.23 | ABOVE AVERAGE
+* Pitching qualification: 13 recorded outs (4.1 IP), one per official game. Only ERA starred. STRONG red, CAUTION yellow, ATTACK green, LIMITED gray. Unknown throwing hand blank.
+
+LINEUP & COACHING USAGE
+1. Arai appears as a batter in all 12 supplied games; Enciondo, Moore and Callil in 11 each. Not a confirmed lineup.
+2. Enciondo leads qualified hitters with 1.039 OPS (17 H, seven doubles, one HR, 10 RBI); Croker .440 AVG / .942 OPS. Avoid free bases ahead of them.
+3. Stenhouse .937 OPS; Zanni .934 OPS, two HR; Moore .429 AVG / .883 OPS; Campitelli .422 OBP. Respect contact and extra-base production.
+4. Barrett 1.53 ERA, 1.16 WHIP, 20 SO, eight BB in 29.1 IP. Hit quality strikes. Croker 4.43 ERA, 1.62 WHIP.
+5. Fairweather 6.43 ERA, 2.00 WHIP, 7.39 BB/9; Arai 9.53 ERA, 2.35 WHIP, 6.88 BB/9. ATTACK reads; work counts and use selective baserunning pressure.
+6. Seven HR, 19 doubles, 35 BB and 10 steals. Avoid free bases; confirm running tendencies and pitcher/catcher details.
+7. Confirm Saturday lineup, pitching availability and roles.
+
+HIGHER-LEVEL PLAYING EXPERIENCE | VERIFIED SOURCES
+Brandon Stenhouse: former Yankees/Angels minor-league pitcher, Melbourne Aces and Australian U18/U23 experience. https://cheltenhamrustlers.com.au/welcome-brandon-stenhouse-as-our-specialist-junior-pitching-coach-for-the-2024-25-season/
+Jack Dunn: Galveston College NJCAA Division I opportunity and Victorian/Australian youth representation. https://baseballvictoria.com.au/victorian-players-commencing-college/
+Rhys Fairweather: listed at Morningside University. https://baseballvictoria.com.au/victorian-college-players/
+Satoru Arai: club announcement identifies a starting pitcher from Yokohama; no verified professional or college level claimed. https://www.findglocal.com/AU/Cheltenham/703075193394369/Cheltenham-Rustlers-Baseball-Club
+
+DATA QUALITY & REQUIRED NEXT UPDATE
+12 supplied player-stat boxes (first three replacing earlier partial report, nine later boxes), 13 official. November 17 Fitzroy win already counted in official ladder; box absent. Batting 58 R vs official RF64; pitching 71 R vs official RA72. Do not infer missing-game score or add to ladder. Croker 44 singles corrected to 4; source PA discrepancies preserved.
+OBP uses H+BB+HBP over AB+BB+HBP+SF, not PA. IP .33/.66 converted to actual outs. All-zero rows without batting or pitching action omitted from player-stat appearances. Pooled league rates cover uploaded samples only. Fixture: https://mccbaseball.org.au/event/4793/
