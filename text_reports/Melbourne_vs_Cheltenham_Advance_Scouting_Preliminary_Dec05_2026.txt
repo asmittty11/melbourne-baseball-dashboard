@@ -5,7 +5,7 @@ Source coverage: First three headed game batches replace earlier partial October
 Sample reconciliation: 58 batting runs and 71 pitching runs allowed versus 64 RF and 72 RA. Differences not allocated to players or treated as a confirmed missing-game score.
 
 TEAM TENDENCIES & MATCHUP
-Cheltenham averages 4.92 runs scored and 5.54 allowed per official game. Batting ABOVE AVERAGE: .778 OPS vs pooled .795 (pooled OBP estimated). Pitching AVERAGE: 5.04 ERA vs 6.37, 1.72 WHIP vs 1.79, 7.89 K/9 vs 8.83, 5.23 BB/9 vs 5.09.
+Cheltenham averages 4.92 runs scored and 5.54 allowed per official game. Batting AVERAGE: .778 OPS vs pooled .795 (pooled OBP estimated). Pitching ABOVE AVERAGE: 5.04 ERA vs 6.37, 1.72 WHIP vs 1.79, 7.89 K/9 vs 8.83, 5.23 BB/9 vs 5.09.
 Batting: 430 PA, 377 AB, 113 H, 19 doubles, 7 HR, 35 BB, 82 SO, 10 SB. AVG .300, OBP .372, SLG .406, OPS .778, ISO .106, BB% 8.1%.
 Pitching: 94.2 IP, 108 H, 55 BB, 83 SO, 53 ER. ERA 5.04, WHIP 1.72, K/9 7.89, BB/9 5.23. Barrett leads run prevention.
 Primary matchup priority: Enciondo, Croker, Stenhouse, Zanni and Moore are THREAT hitters; Barrett is the strongest identified pitcher, with no confirmed starter.
@@ -32,7 +32,7 @@ Graecian Heath |  | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 0 | .000* | 
 Jack Warner |  | 2 | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | .000* | .000 | .000 | .000 | .000 | 0.0% | LIMITED
 Rick Preston |  | 5 | 5 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 2 | 0 | .000* | .000 | .000 | .000 | .000 | 0.0% | LIMITED
 Sean Dunne |  | 5 | 5 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 3 | 0 | .000* | .000 | .000 | .000 | .000 | 0.0% | LIMITED
-TEAM TOTAL |  | 430 | 377 | 58 | 113 | 87 | 19 | 0 | 7 | 48 | 35 | 10 | 82 | 10 | .300 | .372 | .406 | .778 | .106 | 8.1% | ABOVE AVERAGE
+TEAM TOTAL |  | 430 | 377 | 58 | 113 | 87 | 19 | 0 | 7 | 48 | 35 | 10 | 82 | 10 | .300 | .372 | .406 | .778 | .106 | 8.1% | AVERAGE
 * Batting qualification: 10 or more PA; all qualified and LIMITED combined, TEAM TOTAL last. Only AVG starred. THREAT red, CAUTION yellow, ATTACK green, LIMITED gray. Unknown handedness blank.
 
 PITCHING | IDENTIFIED APPEARANCES
@@ -45,7 +45,7 @@ Satoru Arai |  | 17.0 | 27 | 20 | 18 | 13 | 5 | 17 | 9.53 | 2.35 | 9.00 | 6.88 |
 NON-QUALIFIED PITCHERS | ERA
 None among supplied appearances.
 Player | Throws | IP | H | R | ER | BB | HBP | SO | ERA | WHIP | K/9 | BB/9 | Scouting Read
-TEAM TOTAL |  | 94.2 | 108 | 71 | 53 | 55 | 12 | 83 | 5.04 | 1.72 | 7.89 | 5.23 | AVERAGE
+TEAM TOTAL |  | 94.2 | 108 | 71 | 53 | 55 | 12 | 83 | 5.04 | 1.72 | 7.89 | 5.23 | ABOVE AVERAGE
 * Pitching qualification: 13 recorded outs (4.1 IP), one per official game. Only ERA starred. STRONG red, CAUTION yellow, ATTACK green, LIMITED gray. Unknown throwing hand blank.
 
 LINEUP & COACHING USAGE

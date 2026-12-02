@@ -591,8 +591,8 @@
       "sourcePath": "data/cheltenham_preliminary_dec05_2026.json",
       "lastCompiled": "2026-12-02",
       "missing": "November 17 win over Fitzroy, already counted in official ladder; individual box missing",
-      "battingTeamScoutingRead": "Above Average",
-      "pitchingTeamScoutingRead": "Average",
+      "battingTeamScoutingRead": "Average",
+      "pitchingTeamScoutingRead": "Above Average",
       "sourceCaveat": "12 supplied player-stat boxes (first three replacing earlier partial report, nine later boxes), 13 official. November 17 Fitzroy win already counted in official ladder; box absent. Batting 58 R vs official RF64; pitching 71 R vs official RA72. Do not infer missing-game score or add to ladder. Croker 44 singles corrected to 4; source PA discrepancies preserved."
     }
   },
@@ -2278,7 +2278,7 @@
         "Source": "Melbourne_vs_Sandringham_Advance_Scouting_Nov10_2026_Six_Game_Updated.pdf",
         "Games in source": "6",
         "Team Total": true,
-        "Scouting Read": "Average"
+        "Scouting Read": "Below Average"
       },
       {
         "Team": "Waverley",
@@ -6330,7 +6330,7 @@
         "OPS": ".778",
         "ISO": ".106",
         "BB%": "8.1%",
-        "Scouting Read": "Above Average",
+        "Scouting Read": "Average",
         "Team Total": true,
         "Source": "12 user-supplied GameDay game batches / 13 official; first three replace October partial report; November 17 Fitzroy box missing; source PA anomalies retained",
         "Games in source": "12"
@@ -6663,7 +6663,7 @@
         "Source": "Melbourne_vs_Sandringham_Advance_Scouting_Nov10_2026_Six_Game_Updated.pdf",
         "Games in source": "6",
         "Team Total": true,
-        "Scouting Read": "Below Average"
+        "Scouting Read": "Average"
       },
       {
         "Team": "Waverley",
@@ -7761,7 +7761,7 @@
         "K/9": "7.89",
         "BB/9": "5.23",
         "K/BB": "1.51",
-        "Scouting Read": "Average",
+        "Scouting Read": "Above Average",
         "Team Total": true,
         "Source": "12 user-supplied GameDay game batches / 13 official; first three replace October partial report; November 17 Fitzroy box missing; source PA anomalies retained",
         "Games in source": "12"
