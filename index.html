@@ -165,7 +165,48 @@ const ladderDiff=r=>{
   return Number.isFinite(diff)?(diff>0?'+':'')+diff:'—';
 };
 const ladderCell=(r,k)=>k==='PCT'?ladderPct(r):k==='GB'?ladderGB(r):k==='RD'?ladderDiff(r):r[k];
-$('#officialLadder').innerHTML='<table><thead><tr>'+keys.map(([k,label])=>'<th'+(k==='GB'?' title="Games Back from first place"':k==='PCT'?' title="Winning percentage; ties count as half a win"':'')+'>'+esc(label)+'</th>').join('')+'</tr></thead><tbody>'+d.metadata.officialLadder.map(r=>'<tr'+(r.Team==='Melbourne'?' class="melbourne-ladder-row"':'')+'>'+keys.map(([k])=>'<td>'+esc(ladderCell(r,k))+'</td>').join('')+'</tr>'+(Number(r.Position)===8?'<tr class="playoff-cutoff"><td colspan="'+keys.length+'">PLAYOFF CUTOFF — TOP 8 TEAMS</td></tr>':'')).join('')+'</tbody></table>';
+const ladderSort={key:'Position',desc:false,interacted:false};
+const ladderSortValue=(r,k)=>{
+  if(k==='Team')return String(r.Team??'');
+  if(k==='PCT')return Number(r.P)>0?(Number(r.W)+Number(r.D)/2)/Number(r.P):NaN;
+  if(k==='GB')return Number(r.Position)===1?0:(Number(firstPlace.W)-Number(r.W)+Number(r.L)-Number(firstPlace.L))/2;
+  if(k==='RD')return Number(r.For)-Number(r.Against);
+  return r[k]==null||r[k]===''?NaN:Number(r[k]);
+};
+const compareLadderRows=(a,b,k,descending)=>{
+  const x=ladderSortValue(a,k),y=ladderSortValue(b,k);
+  if(k!=='Team'){
+    if(!Number.isFinite(x))return Number.isFinite(y)?1:Number(a.Position)-Number(b.Position);
+    if(!Number.isFinite(y))return -1;
+  }
+  const cmp=k==='Team'?x.localeCompare(y):x-y;
+  return (descending?-1:1)*cmp||Number(a.Position)-Number(b.Position);
+};
+const ladderTarget=$('#officialLadder');
+ladderTarget.innerHTML='<table><thead><tr>'+keys.map(([k,label])=>'<th scope="col" tabindex="0" data-col="'+esc(k)+'" title="Sort by '+esc(label)+(k==='GB'?'; Games Back from first place':k==='PCT'?'; Winning percentage; ties count as half a win':'')+'">'+esc(label)+'</th>').join('')+'</tr></thead><tbody></tbody></table>';
+const ladderHeaders=ladderTarget.querySelectorAll('th[data-col]');
+function renderLadder(){
+  const sorted=d.metadata.officialLadder.slice().sort((a,b)=>compareLadderRows(a,b,ladderSort.key,ladderSort.desc));
+  ladderTarget.querySelector('tbody').innerHTML=sorted.map(r=>'<tr'+(r.Team==='Melbourne'?' class="melbourne-ladder-row"':'')+'>'+keys.map(([k])=>'<td>'+esc(ladderCell(r,k))+'</td>').join('')+'</tr>'+(ladderSort.key==='Position'&&Number(r.Position)===(ladderSort.desc?9:8)?'<tr class="playoff-cutoff"><td colspan="'+keys.length+'">PLAYOFF CUTOFF — TOP 8 TEAMS</td></tr>':'')).join('');
+  ladderHeaders.forEach((th,i)=>{
+    const active=th.dataset.col===ladderSort.key;
+    if(active)th.setAttribute('aria-sort',ladderSort.desc?'descending':'ascending');
+    else th.removeAttribute('aria-sort');
+    th.textContent=keys[i][1]+(active&&ladderSort.interacted?(ladderSort.desc?' ↓':' ↑'):'');
+  });
+}
+ladderHeaders.forEach(th=>{
+  const sortByHeader=()=>{
+    const k=th.dataset.col;
+    if(ladderSort.key===k)ladderSort.desc=!ladderSort.desc;
+    else{ladderSort.key=k;ladderSort.desc=!['Position','Team','L','GB','Against'].includes(k);}
+    ladderSort.interacted=true;
+    renderLadder();
+  };
+  th.addEventListener('click',sortByHeader);
+  th.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();sortByHeader();}});
+});
+renderLadder();
 }
 
 const melbBatCols=['Player','Bats','PA','AB','H','2B','3B','HR','BB','SO','AVG','OBP','SLG','OPS','ISO','BB%','SB'];const melbPitCols=['Player','IP','H','BB','SO','ER','ERA','WHIP','K/9','BB/9','K/BB'];
