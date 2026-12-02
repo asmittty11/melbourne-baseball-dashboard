@@ -145,8 +145,27 @@ if(typeof window.renderMelbourneVisuals==='function'){
 if(d.metadata){const m=d.metadata;const uploadedGames=Number(m.melbournePlayerGames??m.melbourneGames);if(Number.isInteger(uploadedGames)&&uploadedGames>0)$('#melbourneUploadedGames').textContent=uploadedGames+'-game';$('#melbRecord').textContent=m.melbourneRecord||'3–4–0';$('#melbRuns').textContent=(m.melbourneRF??47)+' / '+(m.melbourneRA??56);$('#melbPos').textContent=m.melbournePosition||'10th';$('#melbRD').textContent=Number(m.melbourneRD??-9).toLocaleString('en-US',{signDisplay:'always'}).replace('-','−');}
 
 if(Array.isArray(d.metadata?.officialLadder) && d.metadata.officialLadder.length){
-const keys=[['Position','POS'],['Team','TEAM'],['P','P'],['W','W'],['L','L'],['D','D'],['For','For'],['Against','Agst'],['WinPercent','% Won']];
-$('#officialLadder').innerHTML='<table><thead><tr>'+keys.map(([k,label])=>'<th>'+esc(label)+'</th>').join('')+'</tr></thead><tbody>'+d.metadata.officialLadder.map(r=>'<tr'+(r.Team==='Melbourne'?' class="melbourne-ladder-row"':'')+'>'+keys.map(([k])=>'<td>'+esc(k==='WinPercent'?Number(r[k]).toFixed(2):r[k])+'</td>').join('')+'</tr>'+(Number(r.Position)===8?'<tr class="playoff-cutoff"><td colspan="'+keys.length+'">PLAYOFF CUTOFF — TOP 8 TEAMS</td></tr>':'')).join('')+'</tbody></table>';
+const keys=[['Position','POS'],['Team','TEAM'],['P','GP'],['W','W'],['L','L'],['D','T'],['PCT','PCT'],['GB','GB'],['For','RS'],['Against','RA'],['RD','DIFF']];
+const firstPlace=d.metadata.officialLadder[0];
+const ladderPct=r=>{
+  const played=Number(r.P),wins=Number(r.W),ties=Number(r.D);
+  if(!Number.isFinite(played)||played<=0||!Number.isFinite(wins)||!Number.isFinite(ties))return '—';
+  const pct=(wins+ties/2)/played;
+  return pct.toFixed(3).replace(/^0(?=\.)/,'');
+};
+const ladderGB=r=>{
+  if(r===firstPlace||Number(r.Position)===1)return '—';
+  // Conventional baseball games back. Tied games count as half a win for PCT,
+  // but cancel out of the games-back W/L differential.
+  const gamesBack=(Number(firstPlace.W)-Number(r.W)+Number(r.L)-Number(firstPlace.L))/2;
+  return Number.isFinite(gamesBack)?gamesBack.toFixed(1):'—';
+};
+const ladderDiff=r=>{
+  const diff=Number(r.For)-Number(r.Against);
+  return Number.isFinite(diff)?(diff>0?'+':'')+diff:'—';
+};
+const ladderCell=(r,k)=>k==='PCT'?ladderPct(r):k==='GB'?ladderGB(r):k==='RD'?ladderDiff(r):r[k];
+$('#officialLadder').innerHTML='<table><thead><tr>'+keys.map(([k,label])=>'<th'+(k==='GB'?' title="Games Back from first place"':k==='PCT'?' title="Winning percentage; ties count as half a win"':'')+'>'+esc(label)+'</th>').join('')+'</tr></thead><tbody>'+d.metadata.officialLadder.map(r=>'<tr'+(r.Team==='Melbourne'?' class="melbourne-ladder-row"':'')+'>'+keys.map(([k])=>'<td>'+esc(ladderCell(r,k))+'</td>').join('')+'</tr>'+(Number(r.Position)===8?'<tr class="playoff-cutoff"><td colspan="'+keys.length+'">PLAYOFF CUTOFF — TOP 8 TEAMS</td></tr>':'')).join('')+'</tbody></table>';
 }
 
 const melbBatCols=['Player','Bats','PA','AB','H','2B','3B','HR','BB','SO','AVG','OBP','SLG','OPS','ISO','BB%','SB'];const melbPitCols=['Player','IP','H','BB','SO','ER','ERA','WHIP','K/9','BB/9','K/BB'];
