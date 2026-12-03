@@ -35,7 +35,7 @@ const kpi=(label,value,note="")=>'<div class="strategy-kpi"><span class="muted">
 const table=(head,rows,small=false)=>'<div class="scroll '+(small?'strategy-small-table':'')+'"><table><thead><tr>'+head.map(x=>'<th>'+esc(x)+'</th>').join('')+'</tr></thead><tbody>'+rows.map(r=>'<tr>'+r.map(x=>'<td>'+esc(x)+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>';
 const card=(title,body)=>'<div class="card"><h2>'+esc(title)+'</h2>'+body+'</div>';
 const n=x=>x==null||x===""?null:Number(String(x).replace(/[%*]/g,""));
-const compare=(rows)=>table(["Metric","Melbourne","Opponent Sample"],rows,true);
+const compare=(rows)=>table(["Metric","Melbourne","League"],rows,true);
 window.renderMelbourneStrategy=async function(d){
  const host=document.getElementById("melbourneStrategyContent");
  if(!host)return;
@@ -44,11 +44,11 @@ window.renderMelbourneStrategy=async function(d){
  if(!response.ok)throw Error("Strategy ledger unavailable");
  const l=await response.json(),m=calculate(d,l),a=m.mel,all=m.splits["All Logged Games"],pcRate=perIP(m.pcMel.pitches,m.pcMel.outs),oppRate=perIP(m.pcOther.pitches,m.pcOther.outs);
  if(!a)throw Error("Melbourne official ladder row unavailable");
- const batterRows=[["AVG",rate(m.mb.AVG),rate(m.ob.AVG)],["Estimated OBP",rate(m.mb.OBP),rate(m.ob.OBP)],["SLG",rate(m.mb.SLG),rate(m.ob.SLG)],["Estimated OPS",rate(m.mb.OPS),rate(m.ob.OPS)],["ISO",rate(m.mb.ISO),rate(m.ob.ISO)],["BB%",pct(m.mb["BB%"]),pct(m.ob["BB%"])],["SO%",pct(m.mb["SO%"]),pct(m.ob["SO%"])]];
+ const batterRows=[["AVG",rate(m.mb.AVG),rate(m.ob.AVG)],["OBP",rate(m.mb.OBP),rate(m.ob.OBP)],["SLG",rate(m.mb.SLG),rate(m.ob.SLG)],["OPS",rate(m.mb.OPS),rate(m.ob.OPS)],["ISO",rate(m.mb.ISO),rate(m.ob.ISO)],["BB%",pct(m.mb["BB%"]),pct(m.ob["BB%"])],["SO%",pct(m.mb["SO%"]),pct(m.ob["SO%"])]];
  const pitcherRows=["ERA","WHIP","H/9","BB/9","K/9","K/BB"].map(k=>[k,fmt(m.mp[k]),fmt(m.op[k])]);
  const pitchRows=m.pc.map(g=>[g.date,g.opponent,g.side,ip(g.pitchOuts),g.pitchCount,fmt(perIP(g.pitchCount,g.pitchOuts)),g.ra]);
  const pitchCompare=l.opponentPitchSamples.map(r=>[r.team,r.games,ip(r.outs),r.pitches,fmt(perIP(r.pitches,r.outs)),r.note]);
- const targetRows=[["Runs scored/game",fmt(a.For/a.P),"6.00+"],["Runs allowed/game",fmt(a.Against/a.P),"6.00 or fewer"],["AVG",rate(m.mb.AVG),".280+"],["Estimated OBP",rate(m.mb.OBP),".375+"],["Estimated OPS",rate(m.mb.OPS),".800+"],["BB%",pct(m.mb["BB%"]),"12%+"],["SO%",pct(m.mb["SO%"]),"Below 18%"],["WHIP",fmt(m.mp.WHIP),"Below 1.80"],["BB/9",fmt(m.mp["BB/9"]),"Below 4.50"],["H/9",fmt(m.mp["H/9"]),"Below 11.50"],["Pitches/IP (tracked games)",fmt(pcRate),"18.00 or fewer"]];
+ const targetRows=[["Runs scored/game",fmt(a.For/a.P),"6.00+"],["Runs allowed/game",fmt(a.Against/a.P),"6.00 or fewer"],["AVG",rate(m.mb.AVG),".280+"],["OBP",rate(m.mb.OBP),".375+"],["OPS",rate(m.mb.OPS),".800+"],["BB%",pct(m.mb["BB%"]),"12%+"],["SO%",pct(m.mb["SO%"]),"Below 18%"],["WHIP",fmt(m.mp.WHIP),"Below 1.80"],["BB/9",fmt(m.mp["BB/9"]),"Below 4.50"],["H/9",fmt(m.mp["H/9"]),"Below 11.50"],["Pitches/IP (tracked games)",fmt(pcRate),"18.00 or fewer"]];
  const battingNames=["Blake Mitchell","Oscar Hargreaves","Joshua Hendricks","Zak Skinner","Ben Aslett","Lennard Pietersz"];
  const role=["Table setter","Contact/on-base","Primary power","Emerging power/on-base","Secondary on-base/power","Secondary contact"];
  const bRows=battingNames.map((name,i)=>{const p=d.melbourne.batting.find(r=>r.Player===name);return p?[i+1,name,p.PA??"—",p.AVG??"—",p.OBP??"—",p.OPS??"—",role[i]]:[i+1,name,"—","—","—","—",role[i]]});
