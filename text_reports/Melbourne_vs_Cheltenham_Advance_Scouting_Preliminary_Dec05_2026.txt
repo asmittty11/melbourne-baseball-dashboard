@@ -48,12 +48,12 @@ Player | Throws | IP | H | R | ER | BB | HBP | SO | ERA | WHIP | K/9 | BB/9 | Sc
 TEAM TOTAL |  | 94.2 | 108 | 71 | 53 | 55 | 12 | 83 | 5.04 | 1.72 | 7.89 | 5.23 | ABOVE AVERAGE
 * Pitching qualification: 13 recorded outs (4.1 IP), one per official game. Only ERA starred. STRONG red, CAUTION yellow, ATTACK green, LIMITED gray. Unknown throwing hand blank.
 
-LINEUP & COACHING USAGE
+STRATEGY, LINEUP & COACHING USAGE
 1. Arai appears as a batter in all 12 supplied games; Enciondo, Moore and Callil in 11 each. Not a confirmed lineup.
 2. Enciondo leads qualified hitters with 1.039 OPS (17 H, seven doubles, one HR, 10 RBI); Croker .440 AVG / .942 OPS. Avoid free bases ahead of them.
 3. Stenhouse .937 OPS; Zanni .934 OPS, two HR; Moore .429 AVG / .883 OPS; Campitelli .422 OBP. Respect contact and extra-base production.
-4. Barrett 1.53 ERA, 1.16 WHIP, 20 SO, eight BB in 29.1 IP. Hit quality strikes. Croker 4.43 ERA, 1.62 WHIP.
-5. Fairweather 6.43 ERA, 2.00 WHIP, 7.39 BB/9; Arai 9.53 ERA, 2.35 WHIP, 6.88 BB/9. ATTACK reads; work counts and use selective baserunning pressure.
+4. Max Barrett (1.53 ERA, 1.16 WHIP, 2.45 BB/9; 20 SO, eight BB in 29.1 IP): emphasize selective aggression against hittable strikes rather than a strict take-until-first-strike approach if he pitches. Declan Croker: 4.43 ERA, 1.62 WHIP, 4.87 BB/9.
+5. Rhys Fairweather (6.43 ERA, 2.00 WHIP, 7.39 BB/9) and Satoru Arai (9.53 ERA, 2.35 WHIP, 6.88 BB/9) are ATTACK pitching reads. If either pitches, Melbourne's above-average walk rate (12.3% through 13 games) becomes a potentially significant advantage. Work counts and force them to establish command before expanding the strike zone. Use selective baserunning pressure when command and game context warrant.
 6. Seven HR, 19 doubles, 35 BB and 10 steals. Avoid free bases; confirm running tendencies and pitcher/catcher details.
 7. Confirm Saturday lineup, pitching availability and roles.
 
