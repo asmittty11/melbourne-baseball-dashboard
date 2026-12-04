@@ -38,6 +38,18 @@ COACHING & SOURCE NOTES
 Fitzroy (Dec 1): Melbourne 3-10 loss; 5 singles, 3 BB, 8 SO in 28 PA. Lennard Pietersz 2-for-3; Harvey Chinn 1-for-2, BB, RBI.
 Pitching: 6.0 IP, 13 H, 6 BB, 1 SO, 10 R/8 ER, 132 pitches (22.00/IP). Kurtis Smith: 1.0 scoreless IP, 1 H, 1 BB, 1 SO.
 Coaching: prioritize on-base opportunities ahead of Hendricks; Pietersz's multi-hit game and Hargreaves' season OBP merit attention. Limit walks and improve count leverage; no appearance order inferred.
+IDENTIFIABLE PITCHER USAGE TRENDS
+Pitcher | Recent Usage Trend
+Taylor Perrett | Tuesday primary length option
+Angus Saggers | Primarily Saturday length option recently
+Joey White | Regular crossover pitcher
+Max Saggers | Regular Saturday pitcher with some Tuesday usage
+Charles Chislett | Regular Saturday pitcher with some Tuesday usage
+Simon Fitzmaurice | More recent Saturday usage
+Henry Mcintyre | Occasional Saturday relief
+Blake Mitchell | Limited Saturday relief
+Observed recent usage patterns supplied for coaching purposes; not a confirmed rotation, availability or future assignment.
+
 AVG qualification: 26 PA; ERA qualification: 13 outs (4.1 IP). Only AVG and ERA starred. Unknown handedness and historical SB remain blank; SB total is a documented minimum.
 OBP=(H+BB)/(AB+BB); OPS uses unrounded OBP + SLG. Historical HBP/SF/CI incomplete; earlier Game 8 Perrett and sacrifice-bunt/PA anomalies retained.
 Official December 2 ladder already includes Fitzroy loss: 5-7-1, 10th, RF 70, RA 99, RD -29. No new result added; Werribee rainout excluded.
