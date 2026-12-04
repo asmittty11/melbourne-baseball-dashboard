@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-02",
+  "asOf": "2026-12-04",
   "fixtureSource": "https://mccbaseball.org.au/calendar/fixtures-list/",
   "resultSource": "User-supplied official ladder and historical Melbourne boxes/weekly reports; October scores from club fixture list; December 1 date is scheduled and result verified from ladder delta.",
   "officialLadderSource": "data/official_ladder_20261202.json",
@@ -154,8 +154,11 @@
       "rf": 3,
       "ra": 10,
       "day": "Tuesday",
-      "playerBox": false,
-      "dateStatus": "Scheduled date; result verified by ladder delta; actual play date not independently confirmed"
+      "playerBox": true,
+      "dateStatus": "Scheduled date; result verified by ladder delta; actual play date not independently confirmed",
+      "pitchCount": 132,
+      "pitchOuts": 18,
+      "pitchSource": "data/melbourne_fitzroy_game13_20261201.json"
     }
   ],
   "opponentPitchSamples": [
@@ -194,9 +197,9 @@
   ],
   "benchmarkPolicy": "Selected opponent pitching samples only; no full-league pitch-count average. Normalize by recorded outs; separate unverified duplicate-sensitive raw Malvern comparison. Do not combine opposing batting PA from the same team's own offensive box with its pitch count.",
   "strategyReview": {
-    "asOf": "2026-12-02",
-    "playerGames": 12,
-    "status": "Pending next Melbourne player-stat upload (Fitzroy 3–10 loss). Re-evaluate before including in next weekly report.",
+    "asOf": "2026-12-04",
+    "playerGames": 13,
+    "status": "Fitzroy Melbourne player box incorporated. Opponent matched pitching box unavailable.",
     "notesPath": "docs/melbourne_weekly_strategy_recommendations.md"
   }
 }
