@@ -3,7 +3,7 @@
 << /Type /Catalog /Pages 2 0 R >>
 endobj
 2 0 obj
-<< /Type /Pages /Kids [5 0 R 7 0 R] /Count 2 >>
+<< /Type /Pages /Kids [5 0 R 7 0 R 9 0 R] /Count 3 >>
 endobj
 3 0 obj
 << /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
@@ -335,7 +335,7 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 841.8898 595.2756] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 8 0 R >>
 endobj
 8 0 obj
-<< /Length 10629 >>
+<< /Length 10063 >>
 stream
 0.082353 0.219608 0.305882 rg BT /F2 17 Tf 1 0 0 1 186.7 538.2756 Tm (MELBOURNE BASEBALL CLUB | PITCHING & COACHING) Tj ET
 0.082353 0.219608 0.305882 rg BT /F2 12 Tf 1 0 0 1 40 513.2756 Tm (PITCHING | THIRTEEN SUPPLIED PLAYER GAMES | Innings displayed as full innings plus outs) Tj ET
@@ -490,24 +490,64 @@ stream
 0 0 0 rg BT /F1 8 Tf 1 0 0 1 40 143.2756 Tm (\225 Pitching staff allowed 10 R \(8 ER\) in 6.0 IP, throwing 132 pitches \(22.00/IP\). Limit walks and improve count leverage.) Tj ET
 0 0 0 rg BT /F1 8 Tf 1 0 0 1 40 126.2756 Tm (\225 Kurtis Smith recorded 1.0 scoreless IP \(1 H, 1 BB, 1 SO\). Do not infer appearance order or rest from a batting/pitching summary alone.) Tj ET
 0 0 0 rg BT /F1 8 Tf 1 0 0 1 40 109.2756 Tm (\225 Official 5\2267\2261 record, 10th place, RF 70, RA 99 remains unchanged: the Fitzroy loss was already included in the December 2 ladder. Werribee rainout excluded.) Tj ET
-0.082353 0.219608 0.305882 rg BT /F2 12 Tf 1 0 0 1 40 87.2756 Tm (SOURCE & LIMITATIONS) Tj ET
-0 0 0 rg BT /F1 8 Tf 1 0 0 1 40 69.2756 Tm (December 2 official 16-team ladder and user-supplied December 1 GameDay rows. Thirteen official games and thirteen Melbourne player boxes; 70 R reconcile to official RF. Historical OBP/OPS estimates,) Tj ET
-0 0 0 rg BT /F1 8 Tf 1 0 0 1 40 58.2756 Tm (sacrifice-bunt/PA discrepancies and Game 8 pitching remain provisional. Opponent Fitzroy box unavailable. Independent coaching analysis, not official VSBL certification.) Tj ET
+endstream
+endobj
+9 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 841.8898 595.2756] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 10 0 R >>
+endobj
+10 0 obj
+<< /Length 2773 >>
+stream
+0.082353 0.219608 0.305882 rg BT /F2 17 Tf 1 0 0 1 186.7 538.2756 Tm (MELBOURNE BASEBALL CLUB | PITCHING & COACHING) Tj ET
+0.082353 0.219608 0.305882 rg BT /F2 12 Tf 1 0 0 1 40 513.2756 Tm (IDENTIFIABLE PITCHER USAGE TRENDS) Tj ET
+0.082353 0.219608 0.305882 rg 40 478.2756 755 22 re f
+1 1 1 rg BT /F2 7.3 Tf 1 0 0 1 46 487.9756 Tm (Pitcher) Tj ET
+1 1 1 rg BT /F2 7.3 Tf 1 0 0 1 201 487.9756 Tm (Recent Usage Trend) Tj ET
+1 1 1 rg 40 456.2756 755 22 re f
+0 0 0 rg BT /F1 7.3 Tf 1 0 0 1 46 465.9756 Tm (Taylor Perrett) Tj ET
+0 0 0 rg BT /F1 7.3 Tf 1 0 0 1 201 465.9756 Tm (Tuesday primary length option) Tj ET
+0.94902 0.964706 0.972549 rg 40 434.2756 755 22 re f
+0 0 0 rg BT /F1 7.3 Tf 1 0 0 1 46 443.9756 Tm (Angus Saggers) Tj ET
+0 0 0 rg BT /F1 7.3 Tf 1 0 0 1 201 443.9756 Tm (Primarily Saturday length option recently) Tj ET
+1 1 1 rg 40 412.2756 755 22 re f
+0 0 0 rg BT /F1 7.3 Tf 1 0 0 1 46 421.9756 Tm (Joey White) Tj ET
+0 0 0 rg BT /F1 7.3 Tf 1 0 0 1 201 421.9756 Tm (Regular crossover pitcher) Tj ET
+0.94902 0.964706 0.972549 rg 40 390.2756 755 22 re f
+0 0 0 rg BT /F1 7.3 Tf 1 0 0 1 46 399.9756 Tm (Max Saggers) Tj ET
+0 0 0 rg BT /F1 7.3 Tf 1 0 0 1 201 399.9756 Tm (Regular Saturday pitcher with some Tuesday usage) Tj ET
+1 1 1 rg 40 368.2756 755 22 re f
+0 0 0 rg BT /F1 7.3 Tf 1 0 0 1 46 377.9756 Tm (Charles Chislett) Tj ET
+0 0 0 rg BT /F1 7.3 Tf 1 0 0 1 201 377.9756 Tm (Regular Saturday pitcher with some Tuesday usage) Tj ET
+0.94902 0.964706 0.972549 rg 40 346.2756 755 22 re f
+0 0 0 rg BT /F1 7.3 Tf 1 0 0 1 46 355.9756 Tm (Simon Fitzmaurice) Tj ET
+0 0 0 rg BT /F1 7.3 Tf 1 0 0 1 201 355.9756 Tm (More recent Saturday usage) Tj ET
+1 1 1 rg 40 324.2756 755 22 re f
+0 0 0 rg BT /F1 7.3 Tf 1 0 0 1 46 333.9756 Tm (Henry Mcintyre) Tj ET
+0 0 0 rg BT /F1 7.3 Tf 1 0 0 1 201 333.9756 Tm (Occasional Saturday relief) Tj ET
+0.94902 0.964706 0.972549 rg 40 302.2756 755 22 re f
+0 0 0 rg BT /F1 7.3 Tf 1 0 0 1 46 311.9756 Tm (Blake Mitchell) Tj ET
+0 0 0 rg BT /F1 7.3 Tf 1 0 0 1 201 311.9756 Tm (Limited Saturday relief) Tj ET
+0 0 0 rg BT /F1 8 Tf 1 0 0 1 40 286.2756 Tm (Observed recent usage patterns supplied for coaching purposes; not a confirmed rotation, availability or future assignment.) Tj ET
+0.082353 0.219608 0.305882 rg BT /F2 12 Tf 1 0 0 1 40 250.2756 Tm (SOURCE & LIMITATIONS) Tj ET
+0 0 0 rg BT /F1 8 Tf 1 0 0 1 40 232.2756 Tm (December 2 official 16-team ladder and user-supplied December 1 GameDay rows. Thirteen official games and thirteen Melbourne player boxes; 70 R reconcile to official RF. Historical OBP/OPS estimates,) Tj ET
+0 0 0 rg BT /F1 8 Tf 1 0 0 1 40 221.2756 Tm (sacrifice-bunt/PA discrepancies and Game 8 pitching remain provisional. Opponent Fitzroy box unavailable. Independent coaching analysis, not official VSBL certification.) Tj ET
 endstream
 endobj
 xref
-0 9
+0 11
 0000000000 65535 f 
 0000000009 00000 n 
 0000000058 00000 n 
-0000000121 00000 n 
-0000000218 00000 n 
-0000000320 00000 n 
-0000000466 00000 n 
-0000019324 00000 n 
-0000019470 00000 n 
+0000000127 00000 n 
+0000000224 00000 n 
+0000000326 00000 n 
+0000000472 00000 n 
+0000019330 00000 n 
+0000019476 00000 n 
+0000029591 00000 n 
+0000029738 00000 n 
 trailer
-<< /Size 9 /Root 1 0 R >>
+<< /Size 11 /Root 1 0 R >>
 startxref
-30151
+32563
 %%EOF
