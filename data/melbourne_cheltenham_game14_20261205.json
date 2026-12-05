@@ -3,11 +3,14 @@
     "date": "2026-12-05",
     "team": "Melbourne",
     "opponent": "Cheltenham",
-    "result": "13–0 away win",
+    "result": "13–0 home win",
     "officialGameNumber": 14,
     "source": "User-supplied GameDay rows and headers",
     "SBPolicy": "First SB(B) sacrifice bunts; second SB(B) stolen bases",
-    "note": "Provisional standings: December 2 official ladder plus December 5 Melbourne 13–0 Cheltenham result only; other results pending. Positions and GB provisional; equal PCT retains previous order."
+    "note": "Provisional standings: December 2 official ladder plus December 5 Melbourne 13–0 Cheltenham result only; other results pending. Positions and GB provisional; equal PCT retains previous order.",
+    "side": "Home",
+    "venue": "Surrey Park Arthur Field",
+    "venueSource": "https://websites.mygameday.app/comp_info.cgi?action=VENUE&venueid=27876960&client=0-12901-208419-662896-27305228"
   },
   "rows": [
     {

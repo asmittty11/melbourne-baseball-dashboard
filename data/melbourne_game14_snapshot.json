@@ -132,7 +132,7 @@
     "melbourneRA": 99,
     "melbourneRD": -16,
     "melbourneWinPct": 46.43,
-    "lastMelbourneGame": "2026-12-05 13–0 away win over Cheltenham; Melbourne player box imported",
+    "lastMelbourneGame": "2026-12-05 13–0 home win over Cheltenham; Melbourne player box imported",
     "melbournePitchingSourceCaveat": "Nov24 Malvern pitcher rows 5.0 IP/8 H/8 BB/3 SO/8 R/8 ER, matching 9–8 result; the previous Nov21 Sunshine 18 R/11 ER and old Game8 Perrett remain caveated. Dec1 Fitzroy: 6.0 IP, 13 H, 6 BB, 1 SO, 10 R/8 ER, 132 TP; reconciles to official score. Dec5: 7.0 IP, 1 H, 1 BB, 1 HBP, 4 SO, 0 R/ER, 85 TP.",
     "melbourneBattingSourceCaveat": "Nov24 Malvern 30 PA/21 AB/9 R/9 H/1 HR/6 BB/3 SO/1 SB imported. Zak Skinner 4 PA, 4 AB, 1 recorded sacrifice bunt is a source accounting conflict. Older Zak Skinner/Lennard PA/sac notes remain. Historical OBP/OPS estimates. Dec1 Fitzroy: 28 PA, 25 AB, 3 R, 5 H, 3 BB, 8 SO, 0 SB. Historical sacrifice-bunt and OBP/OPS caveats remain. Dec5: 45 PA, 38 AB, 13 R, 12 H, 4 doubles, 1 triple, 7 BB, 10 SO, no SB.",
     "melbourneStatPolicy": "14 completed games, 14 supplied boxes. AVG qualification 28 PA; ERA qualification 14 outs (4.2 IP). Only AVG and ERA starred.",
@@ -535,7 +535,7 @@
       "note": "No November 28 Fitzroy game result was available in provided November 29 ladder; no extra game or player stats presumed."
     },
     "latestLadderAddendum": "text_reports/Melbourne_Ladder_Update_2026-12-02.md",
-    "lastMelbourneGameWithPlayerStats": "2026-12-05 13–0 away win over Cheltenham",
+    "lastMelbourneGameWithPlayerStats": "2026-12-05 13–0 home win over Cheltenham",
     "melbourneGame13Status": {
       "opponent": "Fitzroy",
       "scheduledDate": "2026-12-01",
@@ -588,11 +588,13 @@
     "melbourneGame14Status": {
       "opponent": "Cheltenham",
       "date": "2026-12-05",
-      "result": "13–0 away win",
+      "result": "13–0 home win",
       "playerGameImported": true,
       "source": "data/melbourne_cheltenham_game14_20261205.json",
       "opponentPlayerBoxAvailable": false,
-      "standingsStatus": "Provisional; awaiting full ladder"
+      "standingsStatus": "Provisional; awaiting full ladder",
+      "side": "Home",
+      "venue": "Surrey Park Arthur Field"
     },
     "officialLadderStatus": "provisional_result_only"
   },

@@ -163,16 +163,17 @@
     {
       "date": "2026-12-05",
       "opponent": "Cheltenham",
-      "side": "Away",
-      "venue": "Cheltenham (venue not independently confirmed)",
+      "side": "Home",
+      "venue": "Surrey Park Arthur Field",
       "rf": 13,
       "ra": 0,
       "day": "Saturday",
       "playerBox": true,
-      "dateStatus": "User confirmed date and result",
+      "dateStatus": "User confirmed date, result and home venue",
       "pitchCount": 85,
       "pitchOuts": 21,
-      "pitchSource": "data/melbourne_cheltenham_game14_20261205.json"
+      "pitchSource": "data/melbourne_cheltenham_game14_20261205.json",
+      "venueSource": "https://websites.mygameday.app/comp_info.cgi?action=VENUE&venueid=27876960&client=0-12901-208419-662896-27305228"
     }
   ],
   "opponentPitchSamples": [
