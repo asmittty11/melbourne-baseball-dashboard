@@ -9,9 +9,9 @@ A public-facing dashboard for exploring player performance, team tendencies, opp
 
 ## The Project at a Glance
 
-| Season snapshot | December 5, 2026 (December 2 official ladder + December 5 result only; provisional) |
+| Season snapshot | December 5, 2026 (official full-league ladder) |
 | :--- | :--- |
-| **Melbourne official record** | **6–7–1**, **9th provisionally**, 83 runs for / 99 against (−16); 13–0 win vs Cheltenham included |
+| **Melbourne official record** | **6–7–1**, **9th place**, 83 runs for / 99 against (−16); 13–0 win vs Cheltenham included |
 | **Completed Melbourne games** | 14 |
 | **Melbourne player-stat batches** | 14 (all 14 completed games, including December 5 Cheltenham) |
 | **Official ladder coverage** | 16 teams, dated snapshot with top-eight playoff cutoff |
@@ -44,7 +44,7 @@ All interactive data remains on the site; the README is an orientation page, not
 
 Game-level player statistics are compiled from supplied GameDay scoring records; official league standings are maintained as separately dated snapshots. The central structured source is **[`data/league_stats.json`](data/league_stats.json)**, with report PDFs in [`reports/`](reports/) and text versions in [`text_reports/`](text_reports/).
 
-Melbourne defeated Cheltenham 13–0 on December 5 and now stands at **6–7–1 (14 completed games)** with **14 supplied player-stat batches**. Provisional standings: December 2 official ladder plus December 5 Melbourne 13–0 Cheltenham result only; other results pending. Positions and GB provisional; equal PCT retains previous order. Both clubs' December 1 Fitzroy matchup statistics have been supplied. The published Fitzroy opponent cumulative table and archived pregame report still reflect their earlier 11-batch sample; the newly supplied Fitzroy statistics are not yet reflected in that table. The November 28 Werribee rainout did not count as a game, and the separate Fitzroy November 28 fixture remains unconfirmed. [December 2 ladder/player-data update](text_reports/Melbourne_Ladder_Update_2026-12-02.md); [archived November 29 update](text_reports/Melbourne_Ladder_Update_2026-11-29.md).
+Melbourne defeated Cheltenham 13–0 on December 5 and now stands at **6–7–1 (14 completed games)** with **14 supplied player-stat batches**. The supplied December 5 official ladder confirms ninth place, 0.5 GB of Blackburn for the last playoff spot. Both clubs' December 1 Fitzroy matchup statistics have been supplied. The published Fitzroy opponent cumulative table and archived pregame report still reflect their earlier 11-batch sample; the newly supplied Fitzroy statistics are not yet reflected in that table. The November 28 Werribee rainout did not count as a game, and the separate Fitzroy November 28 fixture remains unconfirmed. [December 5 ladder/player-data update](text_reports/Melbourne_Ladder_Update_2026-12-05.md); [archived November 29 update](text_reports/Melbourne_Ladder_Update_2026-11-29.md).
 
 The dashboard is **not** a live GameDay synchronization or an authoritative replacement for the VSBL's official records. Player-level game coverage often trails the official ladder until the game's box scores are published. Missing or unverified statistics remain blank or explicitly flagged, rather than treated as zero.
 
@@ -80,7 +80,7 @@ The normal sequence is:
 
 - [Dashboard website](index.html)
 - [Structured season/scouting data](data/league_stats.json)
-- [Current December 2 league ladder snapshot](data/official_ladder_20261202.json)
+- [Current December 5 league ladder snapshot](data/official_ladder_20261205.json)
 - [Archived November 29 league ladder snapshot](data/official_ladder_20261129.json)
 - [Archived November 24 league ladder snapshot](data/official_ladder_20261124.json)
 - [November 24 Melbourne–Malvern player scorebook](data/melbourne_malvern_game12_20261124.json)
