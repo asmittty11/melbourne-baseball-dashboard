@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-04",
+  "asOf": "2026-12-05",
   "fixtureSource": "https://mccbaseball.org.au/calendar/fixtures-list/",
   "resultSource": "User-supplied official ladder and historical Melbourne boxes/weekly reports; October scores from club fixture list; December 1 date is scheduled and result verified from ladder delta.",
   "officialLadderSource": "data/official_ladder_20261202.json",
@@ -159,6 +159,20 @@
       "pitchCount": 132,
       "pitchOuts": 18,
       "pitchSource": "data/melbourne_fitzroy_game13_20261201.json"
+    },
+    {
+      "date": "2026-12-05",
+      "opponent": "Cheltenham",
+      "side": "Away",
+      "venue": "Cheltenham (venue not independently confirmed)",
+      "rf": 13,
+      "ra": 0,
+      "day": "Saturday",
+      "playerBox": true,
+      "dateStatus": "User confirmed date and result",
+      "pitchCount": 85,
+      "pitchOuts": 21,
+      "pitchSource": "data/melbourne_cheltenham_game14_20261205.json"
     }
   ],
   "opponentPitchSamples": [
@@ -197,9 +211,9 @@
   ],
   "benchmarkPolicy": "Selected opponent pitching samples only; no full-league pitch-count average. Normalize by recorded outs; separate unverified duplicate-sensitive raw Malvern comparison. Do not combine opposing batting PA from the same team's own offensive box with its pitch count.",
   "strategyReview": {
-    "asOf": "2026-12-04",
+    "asOf": "2026-12-05",
     "playerGames": 13,
-    "status": "Fitzroy Melbourne player box incorporated. Opponent matched pitching box unavailable.",
+    "status": "Game 14 incorporated; revisit Perrett Saturday outing and coaching recommendations for next weekly report",
     "notesPath": "docs/melbourne_weekly_strategy_recommendations.md"
   }
 }

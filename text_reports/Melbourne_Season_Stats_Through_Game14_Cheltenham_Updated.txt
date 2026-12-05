@@ -1,0 +1,43 @@
+MELBOURNE BASEBALL CLUB | SEASON STATISTICS
+14 supplied / 14 completed | 6–7–1 | RF 83 | RA 99 | RD -16 | Cheltenham W 13-0 (Dec 5)
+Provisional standings: December 2 official ladder plus December 5 Melbourne 13–0 Cheltenham result only; other results pending. Positions and GB provisional; equal PCT retains previous order.
+Provisional position 9th, 0.5 GB of final playoff spot.
+
+BATTING | 14 SUPPLIED / 14 COMPLETED | OPS - HIGH TO LOW
+Player | Bats | PA | AB | H | 2B | 3B | HR | BB | SO | AVG | OBP | SLG | OPS | ISO | BB% | SB
+Joshua Hendricks | R | 46 | 37 | 13 | 4 | 0 | 4 | 6 | 3 | .351 | .442 | .784 | 1.226 | .432 | 13.0% | 
+Zak Skinner |  | 21 | 15 | 5 | 1 | 0 | 1 | 5 | 2 | .333* | .500 | .600 | 1.100 | .267 | 23.8% | 2
+Oscar Hargreaves |  | 49 | 42 | 14 | 2 | 0 | 0 | 7 | 12 | .333 | .429 | .381 | .810 | .048 | 14.3% | 
+Lennard Pietersz |  | 32 | 29 | 10 | 1 | 0 | 0 | 2 | 6 | .345 | .387 | .379 | .766 | .034 | 6.3% | 1
+Blake Mitchell |  | 59 | 46 | 10 | 3 | 2 | 0 | 12 | 8 | .217 | .379 | .370 | .749 | .152 | 20.3% | 6
+Ben Aslett | L | 30 | 21 | 5 | 0 | 0 | 1 | 4 | 3 | .238 | .360 | .381 | .741 | .143 | 13.3% | 
+Joey White | R | 3 | 3 | 1 | 0 | 0 | 0 | 0 | 1 | .333* | .333 | .333 | .667 | .000 | 0.0% | 
+Lachlan Brennan |  | 27 | 24 | 6 | 2 | 0 | 0 | 3 | 9 | .250* | .333 | .333 | .667 | .083 | 11.1% | 
+Lochlann O'Connor |  | 52 | 46 | 10 | 2 | 0 | 1 | 5 | 15 | .217 | .294 | .326 | .620 | .109 | 9.6% | 
+Wade Mcconnon |  | 52 | 43 | 10 | 1 | 0 | 0 | 6 | 10 | .233 | .327 | .256 | .582 | .023 | 11.5% | 
+Harvey Chinn |  | 47 | 43 | 10 | 2 | 0 | 0 | 4 | 12 | .233 | .298 | .279 | .577 | .047 | 8.5% | 1
+William Kent |  | 46 | 40 | 7 | 1 | 1 | 0 | 5 | 13 | .175 | .267 | .250 | .517 | .075 | 10.9% | 
+Angus Saggers |  | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 1 | .000* | .000 | .000 | .000 | .000 | 0.0% | 
+Taylor Perrett | R | 2 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | .000* | .000 | .000 | .000 | .000 | 0.0% | 
+Zachary Dawes |  | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | .000* | .000 | .000 | .000 | .000 | 0.0% | 
+TEAM TOTAL |  | 468 | 392 | 101 | 19 | 3 | 7 | 59 | 95 | .258 | .355 | .375 | .730 | .117 | 12.6% | 10
+
+PITCHING | 14 SUPPLIED / 14 COMPLETED | ERA - LOW TO HIGH
+Player | IP | H | BB | SO | ER | ERA | WHIP | K/9 | BB/9 | K/BB
+Blake Mitchell | 0.2 | 1 | 0 | 1 | 0 | 0.00* | 1.50 | 13.50 | 0.00 | 0.00
+Kurtis Smith | 2.0 | 1 | 1 | 3 | 0 | 0.00* | 1.00 | 13.50 | 4.50 | 3.00
+Angus Saggers | 8.2 | 10 | 2 | 2 | 3 | 3.12 | 1.38 | 2.08 | 2.08 | 1.00
+Taylor Perrett | 30.1 | 32 | 5 | 35 | 14 | 4.15 | 1.22 | 10.38 | 1.48 | 7.00
+Joey White | 24.1 | 33 | 18 | 26 | 20 | 7.40 | 2.10 | 9.62 | 6.66 | 1.44
+Max Saggers | 9.2 | 23 | 5 | 7 | 13 | 12.10 | 2.90 | 6.52 | 4.66 | 1.40
+Charles Chislett | 12.0 | 19 | 18 | 5 | 20 | 15.00 | 3.08 | 3.75 | 13.50 | 0.28
+Simon Fitzmaurice | 6.1 | 15 | 3 | 5 | 11 | 15.63 | 2.84 | 7.11 | 4.26 | 1.67
+Christian Caminiti | 1.1 | 4 | 1 | 0 | 3 | 20.25* | 3.75 | 0.00 | 6.75 | 0.00
+Henry Mcintyre | 1.0 | 3 | 6 | 0 | 3 | 27.00* | 9.00 | 0.00 | 54.00 | 0.00
+TEAM TOTAL | 96.1 | 141 | 59 | 84 | 87 | 8.13 | 2.08 | 7.85 | 5.51 | 1.42
+
+COACHING & SOURCE NOTES
+Cheltenham (Dec 5): 45 PA, 38 AB, 12 H, four doubles, one triple, seven BB, 10 SO, 12 RBI. Hendricks 3-for-5, two doubles, four RBI; Chinn 2-for-5, double, three RBI and three R; Brennan 2-for-4, three R and BB; O'Connor 2-for-4, two RBI; Mitchell triple, BB and two R.
+Pitching: 7.0 IP, 1 H, 1 BB, 1 HBP, 4 SO, 0 R/ER, 85 pitches (12.14/IP). Perrett 5.0 hitless IP, 2 SO, 0 BB, 1 HBP, 59 pitches; Smith 1.0 hitless IP, 2 SO, 12 pitches; Angus Saggers 1.0 IP, 1 H, 1 BB, 14 pitches. Appearance order not inferred.
+Usage update: Perrett's five scoreless Saturday innings revise the earlier Tuesday-heavy trend. Smith has two scoreless innings across two games. Reassess Saturday rotation and offensive depth; availability, opponent quality and small samples still matter.
+AVG qualification 28 PA; ERA qualification 14 outs (4.2 IP). Only AVG and ERA starred. Unknown handedness and historical SB blank; SB totals documented minimum. OBP=(H+BB)/(AB+BB); OPS from unrounded OBP and SLG. Historical HBP/SF/CI, Game 8 and sacrifice-bunt/PA caveats retained. Werribee rainout excluded.

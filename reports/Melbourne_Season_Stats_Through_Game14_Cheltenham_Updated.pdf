@@ -1,0 +1,516 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R 4 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 842 595] /Resources << /Font << /F1 5 0 R /F2 6 0 R >> >> /Contents 7 0 R >>
+endobj
+4 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 842 595] /Resources << /Font << /F1 5 0 R /F2 6 0 R >> >> /Contents 8 0 R >>
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+6 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+7 0 obj
+<< /Length 18957 >>
+stream
+0.08 0.22 0.34 rg BT /F2 16 Tf 1 0 0 1 24 563 Tm (MELBOURNE BASEBALL CLUB | BATTING TENDENCIES) Tj ET
+0.08 0.17 0.23 rg BT /F1 9 Tf 1 0 0 1 24 539 Tm (14 supplied / 14 completed | 6-7-1 | RF 83 | RA 99 | RD -16 | Cheltenham W 13-0 \(Dec 5\)) Tj ET
+0.08 0.17 0.23 rg BT /F1 9 Tf 1 0 0 1 24 523 Tm (Provisional standings: December 2 official ladder plus December 5 Melbourne 13-0 Cheltenham result only; other results pending. Positions and GB) Tj ET
+0.08 0.17 0.23 rg BT /F1 9 Tf 1 0 0 1 24 511 Tm (provisional; equal PCT retains previous order. Melbourne 9th provisionally, 0.5 GB.) Tj ET
+0.08 0.22 0.34 rg BT /F2 16 Tf 1 0 0 1 24 492 Tm (BATTING | 14 SUPPLIED / 14 COMPLETED | OPS - HIGH TO LOW) Tj ET
+0.08 0.22 0.34 rg 24 450 794 18 re f
+1 1 1 rg BT /F2 8 Tf 1 0 0 1 28 456 Tm (Player) Tj ET
+1 1 1 rg BT /F2 8 Tf 1 0 0 1 236 456 Tm (Bats) Tj ET
+1 1 1 rg BT /F2 8 Tf 1 0 0 1 268 456 Tm (PA) Tj ET
+1 1 1 rg BT /F2 8 Tf 1 0 0 1 300 456 Tm (AB) Tj ET
+1 1 1 rg BT /F2 8 Tf 1 0 0 1 332 456 Tm (H) Tj ET
+1 1 1 rg BT /F2 8 Tf 1 0 0 1 362 456 Tm (2B) Tj ET
+1 1 1 rg BT /F2 8 Tf 1 0 0 1 391 456 Tm (3B) Tj ET
+1 1 1 rg BT /F2 8 Tf 1 0 0 1 420 456 Tm (HR) Tj ET
+1 1 1 rg BT /F2 8 Tf 1 0 0 1 449 456 Tm (BB) Tj ET
+1 1 1 rg BT /F2 8 Tf 1 0 0 1 481 456 Tm (SO) Tj ET
+1 1 1 rg BT /F2 8 Tf 1 0 0 1 513 456 Tm (AVG*) Tj ET
+1 1 1 rg BT /F2 8 Tf 1 0 0 1 560 456 Tm (OBP) Tj ET
+1 1 1 rg BT /F2 8 Tf 1 0 0 1 607 456 Tm (SLG) Tj ET
+1 1 1 rg BT /F2 8 Tf 1 0 0 1 654 456 Tm (OPS) Tj ET
+1 1 1 rg BT /F2 8 Tf 1 0 0 1 701 456 Tm (ISO) Tj ET
+1 1 1 rg BT /F2 8 Tf 1 0 0 1 745 456 Tm (BB%) Tj ET
+1 1 1 rg BT /F2 8 Tf 1 0 0 1 793 456 Tm (SB) Tj ET
+1 1 1 rg 24 432 794 18 re f
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 28 438 Tm (Joshua Hendricks) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 236 438 Tm (R) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 268 438 Tm (46) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 300 438 Tm (37) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 332 438 Tm (13) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 362 438 Tm (4) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 391 438 Tm (0) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 420 438 Tm (4) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 449 438 Tm (6) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 481 438 Tm (3) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 513 438 Tm (.351) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 560 438 Tm (.442) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 607 438 Tm (.784) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 654 438 Tm (1.226) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 701 438 Tm (.432) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 745 438 Tm (13.0%) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 793 438 Tm () Tj ET
+0.92 0.95 0.96 rg 24 414 794 18 re f
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 28 420 Tm (Zak Skinner) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 236 420 Tm () Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 268 420 Tm (21) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 300 420 Tm (15) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 332 420 Tm (5) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 362 420 Tm (1) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 391 420 Tm (0) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 420 420 Tm (1) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 449 420 Tm (5) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 481 420 Tm (2) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 513 420 Tm (.333*) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 560 420 Tm (.500) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 607 420 Tm (.600) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 654 420 Tm (1.100) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 701 420 Tm (.267) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 745 420 Tm (23.8%) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 793 420 Tm (2) Tj ET
+1 1 1 rg 24 396 794 18 re f
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 28 402 Tm (Oscar Hargreaves) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 236 402 Tm () Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 268 402 Tm (49) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 300 402 Tm (42) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 332 402 Tm (14) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 362 402 Tm (2) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 391 402 Tm (0) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 420 402 Tm (0) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 449 402 Tm (7) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 481 402 Tm (12) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 513 402 Tm (.333) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 560 402 Tm (.429) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 607 402 Tm (.381) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 654 402 Tm (.810) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 701 402 Tm (.048) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 745 402 Tm (14.3%) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 793 402 Tm () Tj ET
+0.92 0.95 0.96 rg 24 378 794 18 re f
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 28 384 Tm (Lennard Pietersz) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 236 384 Tm () Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 268 384 Tm (32) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 300 384 Tm (29) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 332 384 Tm (10) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 362 384 Tm (1) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 391 384 Tm (0) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 420 384 Tm (0) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 449 384 Tm (2) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 481 384 Tm (6) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 513 384 Tm (.345) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 560 384 Tm (.387) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 607 384 Tm (.379) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 654 384 Tm (.766) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 701 384 Tm (.034) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 745 384 Tm (6.3%) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 793 384 Tm (1) Tj ET
+1 1 1 rg 24 360 794 18 re f
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 28 366 Tm (Blake Mitchell) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 236 366 Tm () Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 268 366 Tm (59) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 300 366 Tm (46) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 332 366 Tm (10) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 362 366 Tm (3) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 391 366 Tm (2) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 420 366 Tm (0) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 449 366 Tm (12) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 481 366 Tm (8) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 513 366 Tm (.217) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 560 366 Tm (.379) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 607 366 Tm (.370) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 654 366 Tm (.749) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 701 366 Tm (.152) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 745 366 Tm (20.3%) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 793 366 Tm (6) Tj ET
+0.92 0.95 0.96 rg 24 342 794 18 re f
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 28 348 Tm (Ben Aslett) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 236 348 Tm (L) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 268 348 Tm (30) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 300 348 Tm (21) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 332 348 Tm (5) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 362 348 Tm (0) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 391 348 Tm (0) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 420 348 Tm (1) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 449 348 Tm (4) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 481 348 Tm (3) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 513 348 Tm (.238) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 560 348 Tm (.360) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 607 348 Tm (.381) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 654 348 Tm (.741) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 701 348 Tm (.143) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 745 348 Tm (13.3%) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 793 348 Tm () Tj ET
+1 1 1 rg 24 324 794 18 re f
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 28 330 Tm (Joey White) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 236 330 Tm (R) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 268 330 Tm (3) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 300 330 Tm (3) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 332 330 Tm (1) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 362 330 Tm (0) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 391 330 Tm (0) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 420 330 Tm (0) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 449 330 Tm (0) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 481 330 Tm (1) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 513 330 Tm (.333*) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 560 330 Tm (.333) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 607 330 Tm (.333) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 654 330 Tm (.667) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 701 330 Tm (.000) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 745 330 Tm (0.0%) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 793 330 Tm () Tj ET
+0.92 0.95 0.96 rg 24 306 794 18 re f
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 28 312 Tm (Lachlan Brennan) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 236 312 Tm () Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 268 312 Tm (27) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 300 312 Tm (24) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 332 312 Tm (6) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 362 312 Tm (2) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 391 312 Tm (0) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 420 312 Tm (0) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 449 312 Tm (3) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 481 312 Tm (9) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 513 312 Tm (.250*) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 560 312 Tm (.333) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 607 312 Tm (.333) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 654 312 Tm (.667) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 701 312 Tm (.083) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 745 312 Tm (11.1%) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 793 312 Tm () Tj ET
+1 1 1 rg 24 288 794 18 re f
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 28 294 Tm (Lochlann O'Connor) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 236 294 Tm () Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 268 294 Tm (52) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 300 294 Tm (46) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 332 294 Tm (10) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 362 294 Tm (2) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 391 294 Tm (0) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 420 294 Tm (1) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 449 294 Tm (5) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 481 294 Tm (15) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 513 294 Tm (.217) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 560 294 Tm (.294) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 607 294 Tm (.326) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 654 294 Tm (.620) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 701 294 Tm (.109) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 745 294 Tm (9.6%) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 793 294 Tm () Tj ET
+0.92 0.95 0.96 rg 24 270 794 18 re f
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 28 276 Tm (Wade Mcconnon) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 236 276 Tm () Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 268 276 Tm (52) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 300 276 Tm (43) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 332 276 Tm (10) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 362 276 Tm (1) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 391 276 Tm (0) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 420 276 Tm (0) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 449 276 Tm (6) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 481 276 Tm (10) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 513 276 Tm (.233) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 560 276 Tm (.327) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 607 276 Tm (.256) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 654 276 Tm (.582) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 701 276 Tm (.023) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 745 276 Tm (11.5%) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 793 276 Tm () Tj ET
+1 1 1 rg 24 252 794 18 re f
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 28 258 Tm (Harvey Chinn) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 236 258 Tm () Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 268 258 Tm (47) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 300 258 Tm (43) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 332 258 Tm (10) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 362 258 Tm (2) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 391 258 Tm (0) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 420 258 Tm (0) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 449 258 Tm (4) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 481 258 Tm (12) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 513 258 Tm (.233) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 560 258 Tm (.298) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 607 258 Tm (.279) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 654 258 Tm (.577) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 701 258 Tm (.047) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 745 258 Tm (8.5%) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 793 258 Tm (1) Tj ET
+0.92 0.95 0.96 rg 24 234 794 18 re f
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 28 240 Tm (William Kent) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 236 240 Tm () Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 268 240 Tm (46) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 300 240 Tm (40) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 332 240 Tm (7) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 362 240 Tm (1) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 391 240 Tm (1) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 420 240 Tm (0) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 449 240 Tm (5) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 481 240 Tm (13) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 513 240 Tm (.175) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 560 240 Tm (.267) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 607 240 Tm (.250) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 654 240 Tm (.517) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 701 240 Tm (.075) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 745 240 Tm (10.9%) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 793 240 Tm () Tj ET
+1 1 1 rg 24 216 794 18 re f
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 28 222 Tm (Angus Saggers) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 236 222 Tm () Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 268 222 Tm (1) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 300 222 Tm (1) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 332 222 Tm (0) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 362 222 Tm (0) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 391 222 Tm (0) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 420 222 Tm (0) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 449 222 Tm (0) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 481 222 Tm (1) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 513 222 Tm (.000*) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 560 222 Tm (.000) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 607 222 Tm (.000) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 654 222 Tm (.000) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 701 222 Tm (.000) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 745 222 Tm (0.0%) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 793 222 Tm () Tj ET
+0.92 0.95 0.96 rg 24 198 794 18 re f
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 28 204 Tm (Taylor Perrett) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 236 204 Tm (R) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 268 204 Tm (2) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 300 204 Tm (1) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 332 204 Tm (0) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 362 204 Tm (0) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 391 204 Tm (0) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 420 204 Tm (0) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 449 204 Tm (0) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 481 204 Tm (0) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 513 204 Tm (.000*) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 560 204 Tm (.000) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 607 204 Tm (.000) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 654 204 Tm (.000) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 701 204 Tm (.000) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 745 204 Tm (0.0%) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 793 204 Tm () Tj ET
+1 1 1 rg 24 180 794 18 re f
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 28 186 Tm (Zachary Dawes) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 236 186 Tm () Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 268 186 Tm (1) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 300 186 Tm (1) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 332 186 Tm (0) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 362 186 Tm (0) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 391 186 Tm (0) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 420 186 Tm (0) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 449 186 Tm (0) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 481 186 Tm (0) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 513 186 Tm (.000*) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 560 186 Tm (.000) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 607 186 Tm (.000) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 654 186 Tm (.000) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 701 186 Tm (.000) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 745 186 Tm (0.0%) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 793 186 Tm () Tj ET
+0.84 0.89 0.92 rg 24 162 794 18 re f
+0.08 0.17 0.23 rg BT /F2 8 Tf 1 0 0 1 28 168 Tm (TEAM TOTAL) Tj ET
+0.08 0.17 0.23 rg BT /F2 8 Tf 1 0 0 1 236 168 Tm () Tj ET
+0.08 0.17 0.23 rg BT /F2 8 Tf 1 0 0 1 268 168 Tm (468) Tj ET
+0.08 0.17 0.23 rg BT /F2 8 Tf 1 0 0 1 300 168 Tm (392) Tj ET
+0.08 0.17 0.23 rg BT /F2 8 Tf 1 0 0 1 332 168 Tm (101) Tj ET
+0.08 0.17 0.23 rg BT /F2 8 Tf 1 0 0 1 362 168 Tm (19) Tj ET
+0.08 0.17 0.23 rg BT /F2 8 Tf 1 0 0 1 391 168 Tm (3) Tj ET
+0.08 0.17 0.23 rg BT /F2 8 Tf 1 0 0 1 420 168 Tm (7) Tj ET
+0.08 0.17 0.23 rg BT /F2 8 Tf 1 0 0 1 449 168 Tm (59) Tj ET
+0.08 0.17 0.23 rg BT /F2 8 Tf 1 0 0 1 481 168 Tm (95) Tj ET
+0.08 0.17 0.23 rg BT /F2 8 Tf 1 0 0 1 513 168 Tm (.258) Tj ET
+0.08 0.17 0.23 rg BT /F2 8 Tf 1 0 0 1 560 168 Tm (.355) Tj ET
+0.08 0.17 0.23 rg BT /F2 8 Tf 1 0 0 1 607 168 Tm (.375) Tj ET
+0.08 0.17 0.23 rg BT /F2 8 Tf 1 0 0 1 654 168 Tm (.730) Tj ET
+0.08 0.17 0.23 rg BT /F2 8 Tf 1 0 0 1 701 168 Tm (.117) Tj ET
+0.08 0.17 0.23 rg BT /F2 8 Tf 1 0 0 1 745 168 Tm (12.6%) Tj ET
+0.08 0.17 0.23 rg BT /F2 8 Tf 1 0 0 1 793 168 Tm (10) Tj ET
+0.08 0.17 0.23 rg BT /F1 8.5 Tf 1 0 0 1 24 150 Tm (* AVG qualification: 28 PA. OBP/OPS estimates; documented SB minimums; unknown cells blank.) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 24 16 Tm (Melbourne Baseball Club | 2026-27 season | December 5, 2026) Tj ET
+endstream
+endobj
+8 0 obj
+<< /Length 10633 >>
+stream
+0.08 0.22 0.34 rg BT /F2 16 Tf 1 0 0 1 24 563 Tm (MELBOURNE BASEBALL CLUB | PITCHING TENDENCIES) Tj ET
+0.08 0.17 0.23 rg BT /F1 9 Tf 1 0 0 1 24 539 Tm (14 supplied / 14 completed | 6-7-1 | RF 83 | RA 99 | RD -16 | Cheltenham W 13-0 \(Dec 5\)) Tj ET
+0.08 0.22 0.34 rg BT /F2 16 Tf 1 0 0 1 24 520 Tm (PITCHING | 14 SUPPLIED / 14 COMPLETED | ERA - LOW TO HIGH) Tj ET
+0.08 0.22 0.34 rg 24 478 794 18 re f
+1 1 1 rg BT /F2 8 Tf 1 0 0 1 28 484 Tm (Player) Tj ET
+1 1 1 rg BT /F2 8 Tf 1 0 0 1 222 484 Tm (IP) Tj ET
+1 1 1 rg BT /F2 8 Tf 1 0 0 1 282 484 Tm (H) Tj ET
+1 1 1 rg BT /F2 8 Tf 1 0 0 1 337 484 Tm (BB) Tj ET
+1 1 1 rg BT /F2 8 Tf 1 0 0 1 392 484 Tm (SO) Tj ET
+1 1 1 rg BT /F2 8 Tf 1 0 0 1 447 484 Tm (ER) Tj ET
+1 1 1 rg BT /F2 8 Tf 1 0 0 1 502 484 Tm (ERA*) Tj ET
+1 1 1 rg BT /F2 8 Tf 1 0 0 1 567 484 Tm (WHIP) Tj ET
+1 1 1 rg BT /F2 8 Tf 1 0 0 1 632 484 Tm (K/9) Tj ET
+1 1 1 rg BT /F2 8 Tf 1 0 0 1 697 484 Tm (BB/9) Tj ET
+1 1 1 rg BT /F2 8 Tf 1 0 0 1 762 484 Tm (K/BB) Tj ET
+1 1 1 rg 24 460 794 18 re f
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 28 466 Tm (Blake Mitchell) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 222 466 Tm (0.2) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 282 466 Tm (1) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 337 466 Tm (0) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 392 466 Tm (1) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 447 466 Tm (0) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 502 466 Tm (0.00*) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 567 466 Tm (1.50) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 632 466 Tm (13.50) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 697 466 Tm (0.00) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 762 466 Tm (0.00) Tj ET
+0.92 0.95 0.96 rg 24 442 794 18 re f
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 28 448 Tm (Kurtis Smith) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 222 448 Tm (2.0) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 282 448 Tm (1) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 337 448 Tm (1) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 392 448 Tm (3) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 447 448 Tm (0) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 502 448 Tm (0.00*) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 567 448 Tm (1.00) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 632 448 Tm (13.50) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 697 448 Tm (4.50) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 762 448 Tm (3.00) Tj ET
+1 1 1 rg 24 424 794 18 re f
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 28 430 Tm (Angus Saggers) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 222 430 Tm (8.2) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 282 430 Tm (10) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 337 430 Tm (2) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 392 430 Tm (2) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 447 430 Tm (3) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 502 430 Tm (3.12) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 567 430 Tm (1.38) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 632 430 Tm (2.08) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 697 430 Tm (2.08) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 762 430 Tm (1.00) Tj ET
+0.92 0.95 0.96 rg 24 406 794 18 re f
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 28 412 Tm (Taylor Perrett) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 222 412 Tm (30.1) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 282 412 Tm (32) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 337 412 Tm (5) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 392 412 Tm (35) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 447 412 Tm (14) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 502 412 Tm (4.15) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 567 412 Tm (1.22) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 632 412 Tm (10.38) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 697 412 Tm (1.48) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 762 412 Tm (7.00) Tj ET
+1 1 1 rg 24 388 794 18 re f
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 28 394 Tm (Joey White) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 222 394 Tm (24.1) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 282 394 Tm (33) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 337 394 Tm (18) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 392 394 Tm (26) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 447 394 Tm (20) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 502 394 Tm (7.40) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 567 394 Tm (2.10) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 632 394 Tm (9.62) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 697 394 Tm (6.66) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 762 394 Tm (1.44) Tj ET
+0.92 0.95 0.96 rg 24 370 794 18 re f
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 28 376 Tm (Max Saggers) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 222 376 Tm (9.2) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 282 376 Tm (23) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 337 376 Tm (5) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 392 376 Tm (7) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 447 376 Tm (13) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 502 376 Tm (12.10) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 567 376 Tm (2.90) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 632 376 Tm (6.52) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 697 376 Tm (4.66) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 762 376 Tm (1.40) Tj ET
+1 1 1 rg 24 352 794 18 re f
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 28 358 Tm (Charles Chislett) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 222 358 Tm (12.0) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 282 358 Tm (19) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 337 358 Tm (18) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 392 358 Tm (5) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 447 358 Tm (20) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 502 358 Tm (15.00) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 567 358 Tm (3.08) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 632 358 Tm (3.75) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 697 358 Tm (13.50) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 762 358 Tm (0.28) Tj ET
+0.92 0.95 0.96 rg 24 334 794 18 re f
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 28 340 Tm (Simon Fitzmaurice) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 222 340 Tm (6.1) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 282 340 Tm (15) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 337 340 Tm (3) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 392 340 Tm (5) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 447 340 Tm (11) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 502 340 Tm (15.63) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 567 340 Tm (2.84) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 632 340 Tm (7.11) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 697 340 Tm (4.26) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 762 340 Tm (1.67) Tj ET
+1 1 1 rg 24 316 794 18 re f
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 28 322 Tm (Christian Caminiti) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 222 322 Tm (1.1) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 282 322 Tm (4) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 337 322 Tm (1) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 392 322 Tm (0) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 447 322 Tm (3) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 502 322 Tm (20.25*) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 567 322 Tm (3.75) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 632 322 Tm (0.00) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 697 322 Tm (6.75) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 762 322 Tm (0.00) Tj ET
+0.92 0.95 0.96 rg 24 298 794 18 re f
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 28 304 Tm (Henry Mcintyre) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 222 304 Tm (1.0) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 282 304 Tm (3) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 337 304 Tm (6) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 392 304 Tm (0) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 447 304 Tm (3) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 502 304 Tm (27.00*) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 567 304 Tm (9.00) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 632 304 Tm (0.00) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 697 304 Tm (54.00) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 762 304 Tm (0.00) Tj ET
+0.84 0.89 0.92 rg 24 280 794 18 re f
+0.08 0.17 0.23 rg BT /F2 8 Tf 1 0 0 1 28 286 Tm (TEAM TOTAL) Tj ET
+0.08 0.17 0.23 rg BT /F2 8 Tf 1 0 0 1 222 286 Tm (96.1) Tj ET
+0.08 0.17 0.23 rg BT /F2 8 Tf 1 0 0 1 282 286 Tm (141) Tj ET
+0.08 0.17 0.23 rg BT /F2 8 Tf 1 0 0 1 337 286 Tm (59) Tj ET
+0.08 0.17 0.23 rg BT /F2 8 Tf 1 0 0 1 392 286 Tm (84) Tj ET
+0.08 0.17 0.23 rg BT /F2 8 Tf 1 0 0 1 447 286 Tm (87) Tj ET
+0.08 0.17 0.23 rg BT /F2 8 Tf 1 0 0 1 502 286 Tm (8.13) Tj ET
+0.08 0.17 0.23 rg BT /F2 8 Tf 1 0 0 1 567 286 Tm (2.08) Tj ET
+0.08 0.17 0.23 rg BT /F2 8 Tf 1 0 0 1 632 286 Tm (7.85) Tj ET
+0.08 0.17 0.23 rg BT /F2 8 Tf 1 0 0 1 697 286 Tm (5.51) Tj ET
+0.08 0.17 0.23 rg BT /F2 8 Tf 1 0 0 1 762 286 Tm (1.42) Tj ET
+0.08 0.22 0.34 rg BT /F2 16 Tf 1 0 0 1 24 266 Tm (COACHING & SOURCE NOTES) Tj ET
+0.08 0.17 0.23 rg BT /F1 8.5 Tf 1 0 0 1 24 242 Tm (Cheltenham \(Dec 5\): 45 PA, 38 AB, 12 H, four doubles, one triple, seven BB, 10 SO, 12 RBI. Hendricks 3-for-5, two doubles, four RBI; Chinn 2-for-5, double,) Tj ET
+0.08 0.17 0.23 rg BT /F1 8.5 Tf 1 0 0 1 24 230 Tm (three RBI and three R; Brennan 2-for-4, three R and BB; O'Connor 2-for-4, two RBI; Mitchell triple, BB and two R.) Tj ET
+0.08 0.17 0.23 rg BT /F1 8.5 Tf 1 0 0 1 24 214 Tm (Pitching: 7.0 IP, 1 H, 1 BB, 1 HBP, 4 SO, 0 R/ER, 85 pitches \(12.14/IP\). Perrett 5.0 hitless IP, 2 SO, 0 BB, 1 HBP, 59 pitches; Smith 1.0 hitless IP, 2 SO,) Tj ET
+0.08 0.17 0.23 rg BT /F1 8.5 Tf 1 0 0 1 24 202 Tm (12 pitches; Angus Saggers 1.0 IP, 1 H, 1 BB, 14 pitches. Appearance order not inferred.) Tj ET
+0.08 0.17 0.23 rg BT /F1 8.5 Tf 1 0 0 1 24 186 Tm (Usage update: Perrett's five scoreless Saturday innings revise the earlier Tuesday-heavy trend. Smith has two scoreless innings across two games. Reassess) Tj ET
+0.08 0.17 0.23 rg BT /F1 8.5 Tf 1 0 0 1 24 174 Tm (Saturday rotation and offensive depth; availability, opponent quality and small samples still matter.) Tj ET
+0.08 0.17 0.23 rg BT /F1 8.5 Tf 1 0 0 1 24 158 Tm (AVG qualification 28 PA; ERA qualification 14 outs \(4.2 IP\). Only AVG and ERA starred. Unknown handedness and historical SB blank; SB totals documented) Tj ET
+0.08 0.17 0.23 rg BT /F1 8.5 Tf 1 0 0 1 24 146 Tm (minimum. OBP=\(H+BB\)/\(AB+BB\); OPS from unrounded OBP and SLG. Historical HBP/SF/CI, Game 8 and sacrifice-bunt/PA caveats retained. Werribee rainout) Tj ET
+0.08 0.17 0.23 rg BT /F1 8.5 Tf 1 0 0 1 24 134 Tm (excluded.) Tj ET
+0.08 0.17 0.23 rg BT /F1 8 Tf 1 0 0 1 24 16 Tm (Melbourne Baseball Club | 2026-27 season | December 5, 2026) Tj ET
+endstream
+endobj
+xref
+0 9
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000121 00000 n 
+0000000257 00000 n 
+0000000393 00000 n 
+0000000463 00000 n 
+0000000538 00000 n 
+0000019548 00000 n 
+trailer
+<< /Size 9 /Root 1 0 R >>
+startxref
+30234
+%%EOF
