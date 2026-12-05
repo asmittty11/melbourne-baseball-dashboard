@@ -5,7 +5,7 @@ Official December 5 ladder: Williamstown 14th (3-11-0, 14 games, 52 RF, 96 RA, -
 Through October-November, 13 supplied boxes now reconcile to 51 batting runs and 88 pitching runs allowed, matching the pre-December 5 official totals exactly. Against the December 5 ladder (52 RF, 96 RA), the remaining differences of 1 RF and 8 RA are entirely explained by the outstanding Sunshine box. Historical PA component inconsistencies remain.
 
 TEAM TENDENCIES & MATCHUP
-Williamstown scores 3.71 and allows 6.86 runs per official game. Batting BELOW AVERAGE: sample .227 AVG, .344 OBP, .284 SLG, .628 OPS; comparable OPS .622 vs pooled .772. Pitching AVERAGE: 6.29 ERA, 1.72 WHIP, 3.29 BB/9 vs pooled 6.34, 1.77, 4.85. Pooled 12-team uploaded sample, not complete league player stats.
+Williamstown scores 3.71 and allows 6.86 runs per official game. Batting WEAK: sample .227 AVG, .344 OBP, .284 SLG, .628 OPS; comparable OPS .622 vs pooled .772. Pitching AVERAGE: 6.29 ERA, 1.72 WHIP, 3.29 BB/9 vs pooled 6.34, 1.77, 4.85. Pooled 12-team uploaded sample, not complete league player stats.
 Batting in 13 usable boxes: 423 PA, 348 AB, 79 H, 17 doubles, 0 triples, 1 HR, 58 BB, 6 HBP, 117 SO and 10 recorded steals.
 Pitching in 13 usable boxes: 93.0 IP, 126 H, 34 BB, 74 SO, 65 ER, 1559 total pitches (16.76/IP).
 
@@ -30,7 +30,7 @@ Jason Mcdonald |  | 9 | 9 | 0 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 0 | .111* | 
 Christopher Woodney |  | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | .000* | .000 | .000 | .000 | .000 | 0.0% | LIMITED
 Oliver Bergin |  | 2 | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 2 | 0 | .000* | .000 | .000 | .000 | .000 | 0.0% | LIMITED
 Zack Hurstfield |  | 2 | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 2 | 0 | .000* | .000 | .000 | .000 | .000 | 0.0% | LIMITED
-TEAM TOTAL |  | 423 | 348 | 51 | 79 | 61 | 17 | 0 | 1 | 45 | 58 | 6 | 117 | 10 | .227 | .344 | .284 | .628 | .057 | 13.7% | Below Average
+TEAM TOTAL |  | 423 | 348 | 51 | 79 | 61 | 17 | 0 | 1 | 45 | 58 | 6 | 117 | 10 | .227 | .344 | .284 | .628 | .057 | 13.7% | WEAK
 * AVG qualification: 10 PA. All batters OPS high-to-low; team total last. Unknown handedness blank.
 
 PITCHING | IDENTIFIED APPEARANCES

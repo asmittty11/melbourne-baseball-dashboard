@@ -6,13 +6,13 @@ endobj
 << /Type /Pages /Kids [3 0 R 4 0 R 5 0 R] /Count 3 >>
 endobj
 3 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 1008 612] /Resources << /Font << /F1 6 0 R /F2 7 0 R >> >> /Contents 8 0 R >>
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 841.88977 595.27557] /Resources << /Font << /F1 6 0 R /F2 7 0 R >> >> /Contents 8 0 R >>
 endobj
 4 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 1008 612] /Resources << /Font << /F1 6 0 R /F2 7 0 R >> >> /Contents 9 0 R >>
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 841.88977 595.27557] /Resources << /Font << /F1 6 0 R /F2 7 0 R >> >> /Contents 9 0 R >>
 endobj
 5 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 1008 612] /Resources << /Font << /F1 6 0 R /F2 7 0 R >> >> /Contents 10 0 R >>
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 841.88977 595.27557] /Resources << /Font << /F1 6 0 R /F2 7 0 R >> >> /Contents 10 0 R >>
 endobj
 6 0 obj
 << /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
@@ -21,732 +21,1521 @@ endobj
 << /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
 endobj
 8 0 obj
-<< /Length 28096 >>
+<< /Length 39447 >>
 stream
-.08 .22 .34 rg BT /F2 18 Tf 1 0 0 1 20 586 Tm (MELBOURNE vs WILLIAMSTOWN | ADVANCE SCOUTING) Tj ET
-.08 .17 .23 rg BT /F1 10 Tf 1 0 0 1 20 562 Tm (Tuesday 8 December 2026 | Melbourne HOME | Surrey Park Arthur Field | PRELIMINARY) Tj ET
-.08 .17 .23 rg BT /F1 9 Tf 1 0 0 1 20 546 Tm (Official December 5 ladder: Williamstown 14th \(3-11-0, 14 games, 52 RF, 96 RA, -44 RD\); Melbourne 9th \(6-7-1, 14 games, 83 RF, 99 RA, -16 RD\), 0.5 GB) Tj ET
-.08 .17 .23 rg BT /F1 9 Tf 1 0 0 1 20 534 Tm (of Blackburn. Melbourne won the October 24 meeting 8-4.) Tj ET
-.08 .17 .23 rg BT /F1 9 Tf 1 0 0 1 20 518 Tm (Coverage: 13 usable supplied batches / 14 official. October 27 corrected; only December 5 Sunshine box missing. November 28 rainout excluded.) Tj ET
-.08 .22 .34 rg BT /F2 16 Tf 1 0 0 1 20 500 Tm (TEAM TENDENCIES & MATCHUP) Tj ET
-.08 .17 .23 rg BT /F1 9 Tf 1 0 0 1 20 476 Tm (Williamstown scores 3.71 and allows 6.86 runs per official game. Batting BELOW AVERAGE: sample .227 AVG, .344 OBP, .284 SLG, .628 OPS; comparable OPS) Tj ET
-.08 .17 .23 rg BT /F1 9 Tf 1 0 0 1 20 464 Tm (.622 vs pooled .772. Pitching AVERAGE: 6.29 ERA, 1.72 WHIP, 3.29 BB/9 vs pooled 6.34, 1.77, 4.85. Pooled 12-team uploaded sample, not complete league) Tj ET
-.08 .17 .23 rg BT /F1 9 Tf 1 0 0 1 20 452 Tm (player stats.) Tj ET
-.08 .17 .23 rg BT /F1 9 Tf 1 0 0 1 20 436 Tm (Batting in 13 usable boxes: 423 PA, 348 AB, 79 H, 17 doubles, 0 triples, 1 HR, 58 BB, 6 HBP, 117 SO and 10 recorded steals.) Tj ET
-.08 .17 .23 rg BT /F1 9 Tf 1 0 0 1 20 420 Tm (Pitching in 13 usable boxes: 93.0 IP, 126 H, 34 BB, 74 SO, 65 ER, 1559 total pitches \(16.76/IP\).) Tj ET
-.08 .17 .23 rg BT /F1 9 Tf 1 0 0 1 20 404 Tm (Primary matchup priority: attack hittable strikes, control free bases and verify Tuesday pitching availability. Corrected source reconciles all) Tj ET
-.08 .17 .23 rg BT /F1 9 Tf 1 0 0 1 20 392 Tm (earlier runs.) Tj ET
-.08 .22 .34 rg BT /F2 15 Tf 1 0 0 1 20 374 Tm (BATTING | 13 SUPPLIED GAME BATCHES / 14 OFFICIAL / OPS - HIGH TO LOW) Tj ET
-.08 .22 .34 rg 20 334 968 16 re f
-1 1 1 rg BT /F2 7.5 Tf 1 0 0 1 23 339 Tm (Player) Tj ET
-1 1 1 rg BT /F2 7.5 Tf 1 0 0 1 217 339 Tm (Bats) Tj ET
-1 1 1 rg BT /F2 7.5 Tf 1 0 0 1 247 339 Tm (PA) Tj ET
-1 1 1 rg BT /F2 7.5 Tf 1 0 0 1 278 339 Tm (AB) Tj ET
-1 1 1 rg BT /F2 7.5 Tf 1 0 0 1 309 339 Tm (R) Tj ET
-1 1 1 rg BT /F2 7.5 Tf 1 0 0 1 337 339 Tm (H) Tj ET
-1 1 1 rg BT /F2 7.5 Tf 1 0 0 1 367 339 Tm (1B) Tj ET
-1 1 1 rg BT /F2 7.5 Tf 1 0 0 1 396 339 Tm (2B) Tj ET
-1 1 1 rg BT /F2 7.5 Tf 1 0 0 1 425 339 Tm (3B) Tj ET
-1 1 1 rg BT /F2 7.5 Tf 1 0 0 1 454 339 Tm (HR) Tj ET
-1 1 1 rg BT /F2 7.5 Tf 1 0 0 1 483 339 Tm (RBI) Tj ET
-1 1 1 rg BT /F2 7.5 Tf 1 0 0 1 515 339 Tm (BB) Tj ET
-1 1 1 rg BT /F2 7.5 Tf 1 0 0 1 545 339 Tm (HBP) Tj ET
-1 1 1 rg BT /F2 7.5 Tf 1 0 0 1 577 339 Tm (SO) Tj ET
-1 1 1 rg BT /F2 7.5 Tf 1 0 0 1 607 339 Tm (SB) Tj ET
-1 1 1 rg BT /F2 7.5 Tf 1 0 0 1 636 339 Tm (AVG*) Tj ET
-1 1 1 rg BT /F2 7.5 Tf 1 0 0 1 678 339 Tm (OBP) Tj ET
-1 1 1 rg BT /F2 7.5 Tf 1 0 0 1 720 339 Tm (SLG) Tj ET
-1 1 1 rg BT /F2 7.5 Tf 1 0 0 1 762 339 Tm (OPS) Tj ET
-1 1 1 rg BT /F2 7.5 Tf 1 0 0 1 804 339 Tm (ISO) Tj ET
-1 1 1 rg BT /F2 7.5 Tf 1 0 0 1 844 339 Tm (BB%) Tj ET
-1 1 1 rg BT /F2 7.5 Tf 1 0 0 1 887 339 Tm (SCOUTING READ) Tj ET
-1 1 1 rg 20 318 968 16 re f
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 23 323 Tm (Mitchell Collins) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 217 323 Tm () Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 247 323 Tm (36) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 278 323 Tm (29) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 309 323 Tm (3) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 337 323 Tm (9) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 367 323 Tm (7) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 396 323 Tm (2) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 425 323 Tm (0) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 454 323 Tm (0) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 483 323 Tm (2) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 515 323 Tm (5) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 545 323 Tm (1) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 577 323 Tm (6) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 607 323 Tm (3) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 636 323 Tm (.310) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 678 323 Tm (.429) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 720 323 Tm (.379) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 762 323 Tm (.808) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 804 323 Tm (.069) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 844 323 Tm (13.9%) Tj ET
-1 .90 .63 rg 884 318 104 16 re f
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 887 323 Tm (CAUTION) Tj ET
-.92 .95 .96 rg 20 302 968 16 re f
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 23 307 Tm (Harper Rickard) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 217 307 Tm () Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 247 307 Tm (50) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 278 307 Tm (44) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 309 307 Tm (6) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 337 307 Tm (13) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 367 307 Tm (7) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 396 307 Tm (6) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 425 307 Tm (0) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 454 307 Tm (0) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 483 307 Tm (11) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 515 307 Tm (4) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 545 307 Tm (0) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 577 307 Tm (13) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 607 307 Tm (0) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 636 307 Tm (.295) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 678 307 Tm (.347) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 720 307 Tm (.432) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 762 307 Tm (.779) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 804 307 Tm (.136) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 844 307 Tm (8.0%) Tj ET
-1 .90 .63 rg 884 302 104 16 re f
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 887 307 Tm (CAUTION) Tj ET
-1 1 1 rg 20 286 968 16 re f
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 23 291 Tm (Joh Nakazawa) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 217 291 Tm () Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 247 291 Tm (33) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 278 291 Tm (23) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 309 291 Tm (5) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 337 291 Tm (6) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 367 291 Tm (4) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 396 291 Tm (2) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 425 291 Tm (0) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 454 291 Tm (0) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 483 291 Tm (5) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 515 291 Tm (7) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 545 291 Tm (0) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 577 291 Tm (3) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 607 291 Tm (0) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 636 291 Tm (.261) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 678 291 Tm (.406) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 720 291 Tm (.348) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 762 291 Tm (.754) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 804 291 Tm (.087) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 844 291 Tm (21.2%) Tj ET
-1 .90 .63 rg 884 286 104 16 re f
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 887 291 Tm (CAUTION) Tj ET
-.92 .95 .96 rg 20 270 968 16 re f
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 23 275 Tm (Hiroshi Narasaki) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 217 275 Tm () Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 247 275 Tm (47) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 278 275 Tm (37) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 309 275 Tm (8) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 337 275 Tm (10) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 367 275 Tm (8) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 396 275 Tm (2) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 425 275 Tm (0) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 454 275 Tm (0) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 483 275 Tm (3) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 515 275 Tm (7) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 545 275 Tm (2) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 577 275 Tm (12) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 607 275 Tm (2) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 636 275 Tm (.270) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 678 275 Tm (.404) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 720 275 Tm (.324) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 762 275 Tm (.729) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 804 275 Tm (.054) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 844 275 Tm (14.9%) Tj ET
-1 .90 .63 rg 884 270 104 16 re f
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 887 275 Tm (CAUTION) Tj ET
-1 1 1 rg 20 254 968 16 re f
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 23 259 Tm (Rudy Haruta) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 217 259 Tm () Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 247 259 Tm (25) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 278 259 Tm (15) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 309 259 Tm (4) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 337 259 Tm (3) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 367 259 Tm (3) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 396 259 Tm (0) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 425 259 Tm (0) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 454 259 Tm (0) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 483 259 Tm (1) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 515 259 Tm (9) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 545 259 Tm (0) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 577 259 Tm (6) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 607 259 Tm (0) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 636 259 Tm (.200) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 678 259 Tm (.500) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 720 259 Tm (.200) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 762 259 Tm (.700) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 804 259 Tm (.000) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 844 259 Tm (36.0%) Tj ET
-1 .90 .63 rg 884 254 104 16 re f
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 887 259 Tm (CAUTION) Tj ET
-.92 .95 .96 rg 20 238 968 16 re f
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 23 243 Tm (Daniel Hamilton) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 217 243 Tm () Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 247 243 Tm (28) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 278 243 Tm (25) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 309 243 Tm (3) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 337 243 Tm (7) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 367 243 Tm (6) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 396 243 Tm (1) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 425 243 Tm (0) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 454 243 Tm (0) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 483 243 Tm (5) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 515 243 Tm (3) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 545 243 Tm (0) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 577 243 Tm (12) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 607 243 Tm (0) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 636 243 Tm (.280) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 678 243 Tm (.357) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 720 243 Tm (.320) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 762 243 Tm (.677) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 804 243 Tm (.040) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 844 243 Tm (10.7%) Tj ET
-.78 .91 .83 rg 884 238 104 16 re f
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 887 243 Tm (ATTACK) Tj ET
-1 1 1 rg 20 222 968 16 re f
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 23 227 Tm (Daniel Chircop) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 217 227 Tm () Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 247 227 Tm (23) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 278 227 Tm (17) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 309 227 Tm (3) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 337 227 Tm (3) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 367 227 Tm (2) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 396 227 Tm (1) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 425 227 Tm (0) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 454 227 Tm (0) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 483 227 Tm (3) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 515 227 Tm (6) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 545 227 Tm (0) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 577 227 Tm (8) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 607 227 Tm (0) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 636 227 Tm (.176) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 678 227 Tm (.391) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 720 227 Tm (.235) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 762 227 Tm (.627) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 804 227 Tm (.059) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 844 227 Tm (26.1%) Tj ET
-.78 .91 .83 rg 884 222 104 16 re f
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 887 227 Tm (ATTACK) Tj ET
-.92 .95 .96 rg 20 206 968 16 re f
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 23 211 Tm (Samuel Reale) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 217 211 Tm () Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 247 211 Tm (39) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 278 211 Tm (35) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 309 211 Tm (5) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 337 211 Tm (7) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 367 211 Tm (4) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 396 211 Tm (2) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 425 211 Tm (0) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 454 211 Tm (1) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 483 211 Tm (7) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 515 211 Tm (3) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 545 211 Tm (0) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 577 211 Tm (12) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 607 211 Tm (0) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 636 211 Tm (.200) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 678 211 Tm (.263) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 720 211 Tm (.343) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 762 211 Tm (.606) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 804 211 Tm (.143) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 844 211 Tm (7.7%) Tj ET
-.78 .91 .83 rg 884 206 104 16 re f
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 887 211 Tm (ATTACK) Tj ET
-1 1 1 rg 20 190 968 16 re f
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 23 195 Tm (Dennis Neal) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 217 195 Tm () Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 247 195 Tm (37) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 278 195 Tm (34) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 309 195 Tm (3) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 337 195 Tm (9) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 367 195 Tm (8) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 396 195 Tm (1) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 425 195 Tm (0) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 454 195 Tm (0) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 483 195 Tm (2) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 515 195 Tm (2) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 545 195 Tm (0) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 577 195 Tm (12) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 607 195 Tm (0) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 636 195 Tm (.265) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 678 195 Tm (.306) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 720 195 Tm (.294) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 762 195 Tm (.600) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 804 195 Tm (.029) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 844 195 Tm (5.4%) Tj ET
-.78 .91 .83 rg 884 190 104 16 re f
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 887 195 Tm (ATTACK) Tj ET
-.92 .95 .96 rg 20 174 968 16 re f
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 23 179 Tm (Aoi Nakaza) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 217 179 Tm () Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 247 179 Tm (15) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 278 179 Tm (12) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 309 179 Tm (1) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 337 179 Tm (2) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 367 179 Tm (2) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 396 179 Tm (0) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 425 179 Tm (0) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 454 179 Tm (0) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 483 179 Tm (1) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 515 179 Tm (2) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 545 179 Tm (1) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 577 179 Tm (4) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 607 179 Tm (1) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 636 179 Tm (.167) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 678 179 Tm (.333) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 720 179 Tm (.167) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 762 179 Tm (.500) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 804 179 Tm (.000) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 844 179 Tm (13.3%) Tj ET
-.78 .91 .83 rg 884 174 104 16 re f
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 887 179 Tm (ATTACK) Tj ET
-1 1 1 rg 20 158 968 16 re f
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 23 163 Tm (Mitchell Zahariades) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 217 163 Tm () Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 247 163 Tm (31) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 278 163 Tm (25) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 309 163 Tm (4) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 337 163 Tm (4) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 367 163 Tm (4) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 396 163 Tm (0) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 425 163 Tm (0) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 454 163 Tm (0) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 483 163 Tm (3) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 515 163 Tm (3) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 545 163 Tm (2) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 577 163 Tm (7) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 607 163 Tm (3) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 636 163 Tm (.160) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 678 163 Tm (.300) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 720 163 Tm (.160) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 762 163 Tm (.460) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 804 163 Tm (.000) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 844 163 Tm (9.7%) Tj ET
-.78 .91 .83 rg 884 158 104 16 re f
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 887 163 Tm (ATTACK) Tj ET
-.92 .95 .96 rg 20 142 968 16 re f
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 23 147 Tm (Lucas Joel) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 217 147 Tm () Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 247 147 Tm (10) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 278 147 Tm (8) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 309 147 Tm (1) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 337 147 Tm (1) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 367 147 Tm (1) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 396 147 Tm (0) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 425 147 Tm (0) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 454 147 Tm (0) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 483 147 Tm (1) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 515 147 Tm (2) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 545 147 Tm (0) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 577 147 Tm (3) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 607 147 Tm (0) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 636 147 Tm (.125) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 678 147 Tm (.300) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 720 147 Tm (.125) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 762 147 Tm (.425) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 804 147 Tm (.000) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 844 147 Tm (20.0%) Tj ET
-.78 .91 .83 rg 884 142 104 16 re f
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 887 147 Tm (ATTACK) Tj ET
-1 1 1 rg 20 126 968 16 re f
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 23 131 Tm (Jai Diblasi) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 217 131 Tm () Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 247 131 Tm (22) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 278 131 Tm (21) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 309 131 Tm (4) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 337 131 Tm (4) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 367 131 Tm (4) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 396 131 Tm (0) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 425 131 Tm (0) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 454 131 Tm (0) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 483 131 Tm (1) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 515 131 Tm (1) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 545 131 Tm (0) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 577 131 Tm (9) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 607 131 Tm (1) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 636 131 Tm (.190) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 678 131 Tm (.227) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 720 131 Tm (.190) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 762 131 Tm (.418) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 804 131 Tm (.000) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 844 131 Tm (4.5%) Tj ET
-.78 .91 .83 rg 884 126 104 16 re f
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 887 131 Tm (ATTACK) Tj ET
-.92 .95 .96 rg 20 110 968 16 re f
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 23 115 Tm (Austin Caulfield) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 217 115 Tm () Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 247 115 Tm (3) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 278 115 Tm (2) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 309 115 Tm (0) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 337 115 Tm (0) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 367 115 Tm (0) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 396 115 Tm (0) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 425 115 Tm (0) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 454 115 Tm (0) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 483 115 Tm (0) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 515 115 Tm (1) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 545 115 Tm (0) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 577 115 Tm (2) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 607 115 Tm (0) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 636 115 Tm (.000*) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 678 115 Tm (.333) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 720 115 Tm (.000) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 762 115 Tm (.333) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 804 115 Tm (.000) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 844 115 Tm (33.3%) Tj ET
-.88 .90 .91 rg 884 110 104 16 re f
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 887 115 Tm (LIMITED) Tj ET
-1 1 1 rg 20 94 968 16 re f
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 23 99 Tm (Matthew Irwin) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 217 99 Tm () Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 247 99 Tm (10) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 278 99 Tm (7) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 309 99 Tm (1) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 337 99 Tm (0) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 367 99 Tm (0) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 396 99 Tm (0) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 425 99 Tm (0) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 454 99 Tm (0) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 483 99 Tm (0) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 515 99 Tm (3) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 545 99 Tm (0) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 577 99 Tm (3) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 607 99 Tm (0) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 636 99 Tm (.000) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 678 99 Tm (.300) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 720 99 Tm (.000) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 762 99 Tm (.300) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 804 99 Tm (.000) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 844 99 Tm (30.0%) Tj ET
-.78 .91 .83 rg 884 94 104 16 re f
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 887 99 Tm (ATTACK) Tj ET
-.92 .95 .96 rg 20 78 968 16 re f
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 23 83 Tm (Jason Mcdonald) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 217 83 Tm () Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 247 83 Tm (9) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 278 83 Tm (9) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 309 83 Tm (0) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 337 83 Tm (1) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 367 83 Tm (1) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 396 83 Tm (0) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 425 83 Tm (0) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 454 83 Tm (0) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 483 83 Tm (0) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 515 83 Tm (0) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 545 83 Tm (0) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 577 83 Tm (1) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 607 83 Tm (0) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 636 83 Tm (.111*) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 678 83 Tm (.111) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 720 83 Tm (.111) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 762 83 Tm (.222) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 804 83 Tm (.000) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 844 83 Tm (0.0%) Tj ET
-.88 .90 .91 rg 884 78 104 16 re f
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 887 83 Tm (LIMITED) Tj ET
-1 1 1 rg 20 62 968 16 re f
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 23 67 Tm (Christopher Woodney) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 217 67 Tm () Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 247 67 Tm (1) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 278 67 Tm (1) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 309 67 Tm (0) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 337 67 Tm (0) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 367 67 Tm (0) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 396 67 Tm (0) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 425 67 Tm (0) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 454 67 Tm (0) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 483 67 Tm (0) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 515 67 Tm (0) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 545 67 Tm (0) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 577 67 Tm (0) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 607 67 Tm (0) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 636 67 Tm (.000*) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 678 67 Tm (.000) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 720 67 Tm (.000) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 762 67 Tm (.000) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 804 67 Tm (.000) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 844 67 Tm (0.0%) Tj ET
-.88 .90 .91 rg 884 62 104 16 re f
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 887 67 Tm (LIMITED) Tj ET
-.92 .95 .96 rg 20 46 968 16 re f
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 23 51 Tm (Oliver Bergin) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 217 51 Tm () Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 247 51 Tm (2) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 278 51 Tm (2) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 309 51 Tm (0) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 337 51 Tm (0) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 367 51 Tm (0) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 396 51 Tm (0) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 425 51 Tm (0) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 454 51 Tm (0) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 483 51 Tm (0) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 515 51 Tm (0) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 545 51 Tm (0) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 577 51 Tm (2) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 607 51 Tm (0) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 636 51 Tm (.000*) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 678 51 Tm (.000) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 720 51 Tm (.000) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 762 51 Tm (.000) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 804 51 Tm (.000) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 844 51 Tm (0.0%) Tj ET
-.88 .90 .91 rg 884 46 104 16 re f
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 887 51 Tm (LIMITED) Tj ET
-.08 .17 .23 rg BT /F1 8 Tf 1 0 0 1 20 12 Tm (Melbourne Baseball Club | 2026-27 VSBL Premier 1 First Nine | December 8 preliminary | Page 1) Tj ET
+0.09020 0.21961 0.32941 rg BT /F2 15 Tf 1 0 0 1 30.000 554.276 Tm (MELBOURNE vs WILLIAMSTOWN | ADVANCE SCOUTING) Tj ET
+0 0 0 rg BT /F2 8.3 Tf 1 0 0 1 30.000 535.976 Tm (Tuesday) Tj ET
+0 0 0 rg BT /F2 8.3 Tf 1 0 0 1 63.673 535.976 Tm ( 8) Tj ET
+0 0 0 rg BT /F2 8.3 Tf 1 0 0 1 70.595 535.976 Tm ( December) Tj ET
+0 0 0 rg BT /F2 8.3 Tf 1 0 0 1 113.033 535.976 Tm ( 2026) Tj ET
+0 0 0 rg BT /F2 8.3 Tf 1 0 0 1 133.800 535.976 Tm ( |) Tj ET
+0 0 0 rg BT /F2 8.3 Tf 1 0 0 1 138.431 535.976 Tm ( Melbourne) Tj ET
+0 0 0 rg BT /F2 8.3 Tf 1 0 0 1 182.703 535.976 Tm ( HOME) Tj ET
+0 0 0 rg BT /F2 8.3 Tf 1 0 0 1 209.911 535.976 Tm ( |) Tj ET
+0 0 0 rg BT /F2 8.3 Tf 1 0 0 1 214.542 535.976 Tm ( Surrey) Tj ET
+0 0 0 rg BT /F2 8.3 Tf 1 0 0 1 243.144 535.976 Tm ( Park) Tj ET
+0 0 0 rg BT /F2 8.3 Tf 1 0 0 1 263.446 535.976 Tm ( Arthur) Tj ET
+0 0 0 rg BT /F2 8.3 Tf 1 0 0 1 291.110 535.976 Tm ( Field) Tj ET
+0 0 0 rg BT /F2 8.3 Tf 1 0 0 1 312.789 535.976 Tm ( |) Tj ET
+0 0 0 rg BT /F2 8.3 Tf 1 0 0 1 317.421 535.976 Tm ( PRELIMINARY) Tj ET
+0 0 0 rg BT /F2 8.3 Tf 1 0 0 1 30.000 517.976 Tm (Official) Tj ET
+0 0 0 rg BT /F2 8.3 Tf 1 0 0 1 58.137 517.976 Tm ( December) Tj ET
+0 0 0 rg BT /F2 8.3 Tf 1 0 0 1 100.575 517.976 Tm ( 5) Tj ET
+0 0 0 rg BT /F2 8.3 Tf 1 0 0 1 107.497 517.976 Tm ( ladder) Tj ET
+0 0 0 rg BT /F2 8.3 Tf 1 0 0 1 134.713 517.976 Tm ( snapshot:) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 176.678 517.976 Tm ( Williamstown) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 227.399 517.976 Tm ( 14th) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 245.858 517.976 Tm ( \(3-11-0,) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 277.224 517.976 Tm ( 14) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 288.761 517.976 Tm ( games,) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 318.284 517.976 Tm ( 52) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 329.821 517.976 Tm ( RF,) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 345.500 517.976 Tm ( 96) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 357.037 517.976 Tm ( RA,) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 373.180 517.976 Tm ( -44) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 387.481 517.976 Tm ( RD\);) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 406.845 517.976 Tm ( Melbourne) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 448.361 517.976 Tm ( 9th) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 462.206 517.976 Tm ( \(6-7-1,) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 488.957 517.976 Tm ( 14) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 500.494 517.976 Tm ( games,) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 530.017 517.976 Tm ( 83) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 541.554 517.976 Tm ( RF,) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 557.233 517.976 Tm ( 99) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 568.770 517.976 Tm ( RA,) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 584.913 517.976 Tm ( -16) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 599.214 517.976 Tm ( RD\),) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 618.578 517.976 Tm ( 0.5) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 632.422 517.976 Tm ( GB) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 646.723 517.976 Tm ( of) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 655.953 517.976 Tm ( Blackburn.) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 697.469 517.976 Tm ( Melbourne) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 738.986 517.976 Tm ( won) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 756.516 517.976 Tm ( the) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 770.360 517.976 Tm ( October) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 30.000 505.976 Tm (24) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 39.230 505.976 Tm ( meeting) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 71.060 505.976 Tm ( 8-4.) Tj ET
+0 0 0 rg BT /F2 8.3 Tf 1 0 0 1 30.000 487.976 Tm (Source) Tj ET
+0 0 0 rg BT /F2 8.3 Tf 1 0 0 1 58.137 487.976 Tm ( coverage:) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 99.654 487.976 Tm ( 13) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 111.191 487.976 Tm ( usable) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 137.950 487.976 Tm ( supplied) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 171.166 487.976 Tm ( game) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 194.232 487.976 Tm ( batches) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 225.606 487.976 Tm ( of) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 234.836 487.976 Tm ( 14) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 246.373 487.976 Tm ( official) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 272.202 487.976 Tm ( games.) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 301.725 487.976 Tm ( October) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 333.556 487.976 Tm ( 27) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 345.093 487.976 Tm ( Sunshine) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 382.003 487.976 Tm ( 0-9) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 396.304 487.976 Tm ( loss:) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 415.676 487.976 Tm ( corrected) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 452.578 487.976 Tm ( box) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 468.265 487.976 Tm ( replaces) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 501.938 487.976 Tm ( excluded) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 537.462 487.976 Tm ( batch) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 560.071 487.976 Tm ( E;) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 570.222 487.976 Tm ( source) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 597.438 487.976 Tm ( dashes) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 626.504 487.976 Tm ( treated) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 654.650 487.976 Tm ( as) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 665.722 487.976 Tm ( zero) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 684.173 487.976 Tm ( for) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 696.166 487.976 Tm ( counting) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 729.848 487.976 Tm ( stats.) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 751.992 487.976 Tm ( November) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 792.579 487.976 Tm ( 28) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 30.000 475.976 Tm (Waverley) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 64.586 475.976 Tm ( rainout) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 92.267 475.976 Tm ( excluded.) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 130.098 475.976 Tm ( December) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 170.685 475.976 Tm ( 5) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 177.607 475.976 Tm ( Sunshine) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 214.517 475.976 Tm ( 1-8) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 228.818 475.976 Tm ( loss) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 245.883 475.976 Tm ( is) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 254.183 475.976 Tm ( included) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 287.400 475.976 Tm ( in) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 296.164 475.976 Tm ( official) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 321.994 475.976 Tm ( standings;) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 362.133 475.976 Tm ( its) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 372.740 475.976 Tm ( individual) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 409.642 475.976 Tm ( box) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 425.329 475.976 Tm ( is) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 433.629 475.976 Tm ( the) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 447.473 475.976 Tm ( only) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 465.003 475.976 Tm ( outstanding) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 510.221 475.976 Tm ( game.) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 535.595 475.976 Tm ( Previously) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 576.182 475.976 Tm ( duplicated) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 616.320 475.976 Tm ( embedded) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 657.845 475.976 Tm ( batch) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 680.454 475.976 Tm ( L) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 687.377 475.976 Tm ( counted) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 719.215 475.976 Tm ( once.) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 741.825 475.976 Tm ( Other) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 764.890 475.976 Tm ( undated) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 30.000 463.976 Tm (batches) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 59.067 463.976 Tm ( remain) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 86.739 463.976 Tm ( undated.) Tj ET
+0 0 0 rg BT /F2 8.3 Tf 1 0 0 1 30.000 445.976 Tm (Sample) Tj ET
+0 0 0 rg BT /F2 8.3 Tf 1 0 0 1 59.523 445.976 Tm ( reconciliation:) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 118.561 445.976 Tm ( Through) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 151.778 445.976 Tm ( October-November,) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 226.959 445.976 Tm ( 13) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 238.496 445.976 Tm ( supplied) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 271.713 445.976 Tm ( boxes) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 296.164 445.976 Tm ( now) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 313.694 445.976 Tm ( reconcile) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 349.210 445.976 Tm ( to) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 358.439 445.976 Tm ( 51) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 369.976 445.976 Tm ( batting) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 397.200 445.976 Tm ( runs) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 415.651 445.976 Tm ( and) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 431.803 445.976 Tm ( 88) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 443.340 445.976 Tm ( pitching) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 474.249 445.976 Tm ( runs) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 492.700 445.976 Tm ( allowed,) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 525.452 445.976 Tm ( matching) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 561.432 445.976 Tm ( the) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 575.277 445.976 Tm ( pre-December) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 630.621 445.976 Tm ( 5) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 637.543 445.976 Tm ( official) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 663.373 445.976 Tm ( totals) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 685.517 445.976 Tm ( exactly.) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 715.962 445.976 Tm ( Against) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 745.950 445.976 Tm ( the) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 759.794 445.976 Tm ( December) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 800.381 445.976 Tm ( 5) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 30.000 433.976 Tm (ladder) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 53.066 433.976 Tm ( \(52) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 67.367 433.976 Tm ( RF,) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 83.045 433.976 Tm ( 96) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 94.582 433.976 Tm ( RA\),) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 113.490 433.976 Tm ( the) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 127.334 433.976 Tm ( remaining) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 166.079 433.976 Tm ( differences) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 208.981 433.976 Tm ( of) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 218.211 433.976 Tm ( 1) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 225.133 433.976 Tm ( RF) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 238.504 433.976 Tm ( and) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 254.656 433.976 Tm ( 8) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 261.578 433.976 Tm ( RA) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 275.414 433.976 Tm ( are) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 289.715 433.976 Tm ( entirely) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 318.774 433.976 Tm ( explained) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 356.605 433.976 Tm ( by) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 367.677 433.976 Tm ( the) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 381.522 433.976 Tm ( outstanding) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 426.740 433.976 Tm ( Sunshine) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 463.650 433.976 Tm ( box.) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 481.644 433.976 Tm ( Historical) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 518.073 433.976 Tm ( PA) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 531.453 433.976 Tm ( component) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 574.820 433.976 Tm ( inconsistencies) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 633.402 433.976 Tm ( remain.) Tj ET
+0.09020 0.21961 0.32941 rg BT /F2 15 Tf 1 0 0 1 30.000 409.276 Tm (TEAM TENDENCIES & MATCHUP) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 30.000 390.976 Tm (Williamstown) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 78.414 390.976 Tm ( scores) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 105.165 390.976 Tm ( 3.71) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 123.624 390.976 Tm ( and) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 139.776 390.976 Tm ( allows) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 165.141 390.976 Tm ( 6.86) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 183.600 390.976 Tm ( runs) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 202.051 390.976 Tm ( per) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 216.352 390.976 Tm ( official) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 242.181 390.976 Tm ( game.) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 267.554 390.976 Tm ( Batting) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 295.700 390.976 Tm ( WEAK:) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 324.758 390.976 Tm ( sample) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 353.816 390.976 Tm ( .227) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 372.275 390.976 Tm ( AVG,) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 394.420 390.976 Tm ( .344) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 412.879 390.976 Tm ( OBP,) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 435.023 390.976 Tm ( .284) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 453.483 390.976 Tm ( SLG,) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 474.706 390.976 Tm ( .628) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 493.165 390.976 Tm ( OPS;) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 515.309 390.976 Tm ( comparable) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 560.976 390.976 Tm ( OPS) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 580.813 390.976 Tm ( .622) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 599.272 390.976 Tm ( vs) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 609.880 390.976 Tm ( pooled) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 637.104 390.976 Tm ( .772.) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 657.870 390.976 Tm ( Pitching) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 689.701 390.976 Tm ( AVERAGE:) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 734.446 390.976 Tm ( 6.29) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 752.905 390.976 Tm ( ERA,) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 774.585 390.976 Tm ( 1.72) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 30.000 378.976 Tm (WHIP,) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 53.979 378.976 Tm ( 3.29) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 72.438 378.976 Tm ( BB/9) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 92.740 378.976 Tm ( vs) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 103.347 378.976 Tm ( pooled) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 130.571 378.976 Tm ( 6.34,) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 151.338 378.976 Tm ( 1.77,) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 172.104 378.976 Tm ( 4.85.) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 192.871 378.976 Tm ( Pooled) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 221.016 378.976 Tm ( 12-team) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 253.768 378.976 Tm ( uploaded) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 290.222 378.976 Tm ( sample,) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 321.587 378.976 Tm ( not) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 335.432 378.976 Tm ( complete) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 371.412 378.976 Tm ( league) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 398.636 378.976 Tm ( player) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 423.544 378.976 Tm ( stats.) Tj ET
+0 0 0 rg BT /F2 8.3 Tf 1 0 0 1 30.000 360.976 Tm (Batting) Tj ET
+0 0 0 rg BT /F2 8.3 Tf 1 0 0 1 58.585 360.976 Tm ( in) Tj ET
+0 0 0 rg BT /F2 8.3 Tf 1 0 0 1 68.271 360.976 Tm ( 13) Tj ET
+0 0 0 rg BT /F2 8.3 Tf 1 0 0 1 79.808 360.976 Tm ( usable) Tj ET
+0 0 0 rg BT /F2 8.3 Tf 1 0 0 1 108.410 360.976 Tm ( boxes:) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 137.468 360.976 Tm ( 423) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 153.620 360.976 Tm ( PA,) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 169.307 360.976 Tm ( 348) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 185.459 360.976 Tm ( AB,) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 201.146 360.976 Tm ( 79) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 212.683 360.976 Tm ( H,) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 223.290 360.976 Tm ( 17) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 234.827 360.976 Tm ( doubles,) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 268.509 360.976 Tm ( 0) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 275.431 360.976 Tm ( triples,) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 302.182 360.976 Tm ( 1) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 309.104 360.976 Tm ( HR,) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 325.704 360.976 Tm ( 58) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 337.241 360.976 Tm ( BB,) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 352.928 360.976 Tm ( 6) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 359.850 360.976 Tm ( HBP,) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 381.530 360.976 Tm ( 117) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 397.682 360.976 Tm ( SO) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 411.983 360.976 Tm ( and) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 428.134 360.976 Tm ( 10) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 439.671 360.976 Tm ( recorded) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 474.731 360.976 Tm ( steals.) Tj ET
+0 0 0 rg BT /F2 8.3 Tf 1 0 0 1 30.000 342.976 Tm (Pitching) Tj ET
+0 0 0 rg BT /F2 8.3 Tf 1 0 0 1 62.744 342.976 Tm ( in) Tj ET
+0 0 0 rg BT /F2 8.3 Tf 1 0 0 1 72.430 342.976 Tm ( 13) Tj ET
+0 0 0 rg BT /F2 8.3 Tf 1 0 0 1 83.967 342.976 Tm ( usable) Tj ET
+0 0 0 rg BT /F2 8.3 Tf 1 0 0 1 112.568 342.976 Tm ( boxes:) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 141.627 342.976 Tm ( 93.0) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 160.086 342.976 Tm ( IP,) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 172.544 342.976 Tm ( 126) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 188.696 342.976 Tm ( H,) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 199.303 342.976 Tm ( 34) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 210.840 342.976 Tm ( BB,) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 226.527 342.976 Tm ( 74) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 238.064 342.976 Tm ( SO,) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 254.673 342.976 Tm ( 65) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 266.210 342.976 Tm ( ER,) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 282.353 342.976 Tm ( 1559) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 303.120 342.976 Tm ( total) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 321.114 342.976 Tm ( pitches) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 349.716 342.976 Tm ( \(16.76/IP\).) Tj ET
+0.09020 0.21961 0.32941 rg BT /F2 15 Tf 1 0 0 1 30.000 318.276 Tm (BATTING | 13 SUPPLIED GAME BATCHES / 14 OFFICIAL / OPS - HIGH TO LOW) Tj ET
+0.09020 0.21961 0.32941 rg 30 289.276 743 19 re f
+1 1 1 rg BT /F2 6.8 Tf 1 0 0 1 35.000 297.976 Tm (Player) Tj ET
+1 1 1 rg BT /F2 6.8 Tf 1 0 0 1 140.000 297.976 Tm (Bats) Tj ET
+1 1 1 rg BT /F2 6.8 Tf 1 0 0 1 165.000 297.976 Tm (PA) Tj ET
+1 1 1 rg BT /F2 6.8 Tf 1 0 0 1 190.000 297.976 Tm (AB) Tj ET
+1 1 1 rg BT /F2 6.8 Tf 1 0 0 1 215.000 297.976 Tm (R) Tj ET
+1 1 1 rg BT /F2 6.8 Tf 1 0 0 1 240.000 297.976 Tm (H) Tj ET
+1 1 1 rg BT /F2 6.8 Tf 1 0 0 1 265.000 297.976 Tm (1B) Tj ET
+1 1 1 rg BT /F2 6.8 Tf 1 0 0 1 290.000 297.976 Tm (2B) Tj ET
+1 1 1 rg BT /F2 6.8 Tf 1 0 0 1 315.000 297.976 Tm (3B) Tj ET
+1 1 1 rg BT /F2 6.8 Tf 1 0 0 1 340.000 297.976 Tm (HR) Tj ET
+1 1 1 rg BT /F2 6.8 Tf 1 0 0 1 365.000 297.976 Tm (RBI) Tj ET
+1 1 1 rg BT /F2 6.8 Tf 1 0 0 1 390.000 297.976 Tm (BB) Tj ET
+1 1 1 rg BT /F2 6.8 Tf 1 0 0 1 415.000 297.976 Tm (HBP) Tj ET
+1 1 1 rg BT /F2 6.8 Tf 1 0 0 1 440.000 297.976 Tm (SO) Tj ET
+1 1 1 rg BT /F2 6.8 Tf 1 0 0 1 465.000 297.976 Tm (SB) Tj ET
+1 1 1 rg BT /F2 6.8 Tf 1 0 0 1 490.000 297.976 Tm (AVG*) Tj ET
+1 1 1 rg BT /F2 6.8 Tf 1 0 0 1 525.000 297.976 Tm (OBP) Tj ET
+1 1 1 rg BT /F2 6.8 Tf 1 0 0 1 560.000 297.976 Tm (SLG) Tj ET
+1 1 1 rg BT /F2 6.8 Tf 1 0 0 1 595.000 297.976 Tm (OPS) Tj ET
+1 1 1 rg BT /F2 6.8 Tf 1 0 0 1 630.000 297.976 Tm (ISO) Tj ET
+1 1 1 rg BT /F2 6.8 Tf 1 0 0 1 665.000 297.976 Tm (BB%) Tj ET
+1 1 1 rg BT /F2 6.8 Tf 1 0 0 1 700.000 297.976 Tm (SCOUTING READ) Tj ET
+1.00000 0.90196 0.60784 rg 695 269.276 78 20 re f
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 35.000 278.276 Tm (Mitchell Collins) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 140.000 278.276 Tm () Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 165.000 278.276 Tm (36) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 190.000 278.276 Tm (29) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 215.000 278.276 Tm (3) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 240.000 278.276 Tm (9) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 265.000 278.276 Tm (7) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 290.000 278.276 Tm (2) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 315.000 278.276 Tm (0) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 340.000 278.276 Tm (0) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 365.000 278.276 Tm (2) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 390.000 278.276 Tm (5) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 415.000 278.276 Tm (1) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 440.000 278.276 Tm (6) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 465.000 278.276 Tm (3) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 490.000 278.276 Tm (.310) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 525.000 278.276 Tm (.429) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 560.000 278.276 Tm (.379) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 595.000 278.276 Tm (.808) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 630.000 278.276 Tm (.069) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 665.000 278.276 Tm (13.9%) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 700.000 278.276 Tm (CAUTION) Tj ET
+0.91765 0.94118 0.95294 rg 30 249.276 743 20 re f
+1.00000 0.90196 0.60784 rg 695 249.276 78 20 re f
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 35.000 258.276 Tm (Harper Rickard) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 140.000 258.276 Tm () Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 165.000 258.276 Tm (50) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 190.000 258.276 Tm (44) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 215.000 258.276 Tm (6) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 240.000 258.276 Tm (13) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 265.000 258.276 Tm (7) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 290.000 258.276 Tm (6) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 315.000 258.276 Tm (0) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 340.000 258.276 Tm (0) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 365.000 258.276 Tm (11) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 390.000 258.276 Tm (4) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 415.000 258.276 Tm (0) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 440.000 258.276 Tm (13) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 465.000 258.276 Tm (0) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 490.000 258.276 Tm (.295) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 525.000 258.276 Tm (.347) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 560.000 258.276 Tm (.432) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 595.000 258.276 Tm (.779) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 630.000 258.276 Tm (.136) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 665.000 258.276 Tm (8.0%) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 700.000 258.276 Tm (CAUTION) Tj ET
+1.00000 0.90196 0.60784 rg 695 229.276 78 20 re f
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 35.000 238.276 Tm (Joh Nakazawa) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 140.000 238.276 Tm () Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 165.000 238.276 Tm (33) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 190.000 238.276 Tm (23) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 215.000 238.276 Tm (5) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 240.000 238.276 Tm (6) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 265.000 238.276 Tm (4) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 290.000 238.276 Tm (2) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 315.000 238.276 Tm (0) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 340.000 238.276 Tm (0) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 365.000 238.276 Tm (5) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 390.000 238.276 Tm (7) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 415.000 238.276 Tm (0) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 440.000 238.276 Tm (3) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 465.000 238.276 Tm (0) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 490.000 238.276 Tm (.261) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 525.000 238.276 Tm (.406) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 560.000 238.276 Tm (.348) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 595.000 238.276 Tm (.754) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 630.000 238.276 Tm (.087) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 665.000 238.276 Tm (21.2%) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 700.000 238.276 Tm (CAUTION) Tj ET
+0.91765 0.94118 0.95294 rg 30 209.276 743 20 re f
+1.00000 0.90196 0.60784 rg 695 209.276 78 20 re f
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 35.000 218.276 Tm (Hiroshi Narasaki) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 140.000 218.276 Tm () Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 165.000 218.276 Tm (47) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 190.000 218.276 Tm (37) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 215.000 218.276 Tm (8) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 240.000 218.276 Tm (10) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 265.000 218.276 Tm (8) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 290.000 218.276 Tm (2) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 315.000 218.276 Tm (0) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 340.000 218.276 Tm (0) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 365.000 218.276 Tm (3) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 390.000 218.276 Tm (7) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 415.000 218.276 Tm (2) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 440.000 218.276 Tm (12) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 465.000 218.276 Tm (2) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 490.000 218.276 Tm (.270) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 525.000 218.276 Tm (.404) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 560.000 218.276 Tm (.324) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 595.000 218.276 Tm (.729) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 630.000 218.276 Tm (.054) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 665.000 218.276 Tm (14.9%) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 700.000 218.276 Tm (CAUTION) Tj ET
+1.00000 0.90196 0.60784 rg 695 189.276 78 20 re f
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 35.000 198.276 Tm (Rudy Haruta) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 140.000 198.276 Tm () Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 165.000 198.276 Tm (25) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 190.000 198.276 Tm (15) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 215.000 198.276 Tm (4) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 240.000 198.276 Tm (3) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 265.000 198.276 Tm (3) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 290.000 198.276 Tm (0) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 315.000 198.276 Tm (0) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 340.000 198.276 Tm (0) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 365.000 198.276 Tm (1) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 390.000 198.276 Tm (9) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 415.000 198.276 Tm (0) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 440.000 198.276 Tm (6) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 465.000 198.276 Tm (0) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 490.000 198.276 Tm (.200) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 525.000 198.276 Tm (.500) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 560.000 198.276 Tm (.200) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 595.000 198.276 Tm (.700) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 630.000 198.276 Tm (.000) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 665.000 198.276 Tm (36.0%) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 700.000 198.276 Tm (CAUTION) Tj ET
+0.91765 0.94118 0.95294 rg 30 169.276 743 20 re f
+0.78824 0.91765 0.84314 rg 695 169.276 78 20 re f
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 35.000 178.276 Tm (Daniel Hamilton) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 140.000 178.276 Tm () Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 165.000 178.276 Tm (28) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 190.000 178.276 Tm (25) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 215.000 178.276 Tm (3) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 240.000 178.276 Tm (7) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 265.000 178.276 Tm (6) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 290.000 178.276 Tm (1) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 315.000 178.276 Tm (0) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 340.000 178.276 Tm (0) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 365.000 178.276 Tm (5) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 390.000 178.276 Tm (3) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 415.000 178.276 Tm (0) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 440.000 178.276 Tm (12) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 465.000 178.276 Tm (0) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 490.000 178.276 Tm (.280) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 525.000 178.276 Tm (.357) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 560.000 178.276 Tm (.320) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 595.000 178.276 Tm (.677) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 630.000 178.276 Tm (.040) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 665.000 178.276 Tm (10.7%) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 700.000 178.276 Tm (ATTACK) Tj ET
+0.78824 0.91765 0.84314 rg 695 149.276 78 20 re f
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 35.000 158.276 Tm (Daniel Chircop) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 140.000 158.276 Tm () Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 165.000 158.276 Tm (23) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 190.000 158.276 Tm (17) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 215.000 158.276 Tm (3) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 240.000 158.276 Tm (3) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 265.000 158.276 Tm (2) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 290.000 158.276 Tm (1) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 315.000 158.276 Tm (0) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 340.000 158.276 Tm (0) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 365.000 158.276 Tm (3) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 390.000 158.276 Tm (6) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 415.000 158.276 Tm (0) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 440.000 158.276 Tm (8) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 465.000 158.276 Tm (0) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 490.000 158.276 Tm (.176) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 525.000 158.276 Tm (.391) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 560.000 158.276 Tm (.235) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 595.000 158.276 Tm (.627) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 630.000 158.276 Tm (.059) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 665.000 158.276 Tm (26.1%) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 700.000 158.276 Tm (ATTACK) Tj ET
+0.91765 0.94118 0.95294 rg 30 129.276 743 20 re f
+0.78824 0.91765 0.84314 rg 695 129.276 78 20 re f
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 35.000 138.276 Tm (Samuel Reale) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 140.000 138.276 Tm () Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 165.000 138.276 Tm (39) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 190.000 138.276 Tm (35) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 215.000 138.276 Tm (5) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 240.000 138.276 Tm (7) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 265.000 138.276 Tm (4) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 290.000 138.276 Tm (2) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 315.000 138.276 Tm (0) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 340.000 138.276 Tm (1) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 365.000 138.276 Tm (7) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 390.000 138.276 Tm (3) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 415.000 138.276 Tm (0) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 440.000 138.276 Tm (12) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 465.000 138.276 Tm (0) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 490.000 138.276 Tm (.200) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 525.000 138.276 Tm (.263) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 560.000 138.276 Tm (.343) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 595.000 138.276 Tm (.606) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 630.000 138.276 Tm (.143) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 665.000 138.276 Tm (7.7%) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 700.000 138.276 Tm (ATTACK) Tj ET
+0.78824 0.91765 0.84314 rg 695 109.276 78 20 re f
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 35.000 118.276 Tm (Dennis Neal) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 140.000 118.276 Tm () Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 165.000 118.276 Tm (37) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 190.000 118.276 Tm (34) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 215.000 118.276 Tm (3) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 240.000 118.276 Tm (9) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 265.000 118.276 Tm (8) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 290.000 118.276 Tm (1) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 315.000 118.276 Tm (0) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 340.000 118.276 Tm (0) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 365.000 118.276 Tm (2) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 390.000 118.276 Tm (2) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 415.000 118.276 Tm (0) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 440.000 118.276 Tm (12) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 465.000 118.276 Tm (0) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 490.000 118.276 Tm (.265) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 525.000 118.276 Tm (.306) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 560.000 118.276 Tm (.294) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 595.000 118.276 Tm (.600) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 630.000 118.276 Tm (.029) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 665.000 118.276 Tm (5.4%) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 700.000 118.276 Tm (ATTACK) Tj ET
+0.91765 0.94118 0.95294 rg 30 89.276 743 20 re f
+0.78824 0.91765 0.84314 rg 695 89.276 78 20 re f
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 35.000 98.276 Tm (Aoi Nakaza) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 140.000 98.276 Tm () Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 165.000 98.276 Tm (15) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 190.000 98.276 Tm (12) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 215.000 98.276 Tm (1) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 240.000 98.276 Tm (2) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 265.000 98.276 Tm (2) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 290.000 98.276 Tm (0) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 315.000 98.276 Tm (0) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 340.000 98.276 Tm (0) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 365.000 98.276 Tm (1) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 390.000 98.276 Tm (2) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 415.000 98.276 Tm (1) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 440.000 98.276 Tm (4) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 465.000 98.276 Tm (1) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 490.000 98.276 Tm (.167) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 525.000 98.276 Tm (.333) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 560.000 98.276 Tm (.167) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 595.000 98.276 Tm (.500) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 630.000 98.276 Tm (.000) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 665.000 98.276 Tm (13.3%) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 700.000 98.276 Tm (ATTACK) Tj ET
+0.78824 0.91765 0.84314 rg 695 69.276 78 20 re f
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 35.000 78.276 Tm (Mitchell Zahariades) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 140.000 78.276 Tm () Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 165.000 78.276 Tm (31) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 190.000 78.276 Tm (25) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 215.000 78.276 Tm (4) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 240.000 78.276 Tm (4) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 265.000 78.276 Tm (4) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 290.000 78.276 Tm (0) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 315.000 78.276 Tm (0) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 340.000 78.276 Tm (0) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 365.000 78.276 Tm (3) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 390.000 78.276 Tm (3) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 415.000 78.276 Tm (2) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 440.000 78.276 Tm (7) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 465.000 78.276 Tm (3) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 490.000 78.276 Tm (.160) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 525.000 78.276 Tm (.300) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 560.000 78.276 Tm (.160) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 595.000 78.276 Tm (.460) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 630.000 78.276 Tm (.000) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 665.000 78.276 Tm (9.7%) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 700.000 78.276 Tm (ATTACK) Tj ET
+0.91765 0.94118 0.95294 rg 30 49.276 743 20 re f
+0.78824 0.91765 0.84314 rg 695 49.276 78 20 re f
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 35.000 58.276 Tm (Lucas Joel) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 140.000 58.276 Tm () Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 165.000 58.276 Tm (10) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 190.000 58.276 Tm (8) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 215.000 58.276 Tm (1) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 240.000 58.276 Tm (1) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 265.000 58.276 Tm (1) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 290.000 58.276 Tm (0) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 315.000 58.276 Tm (0) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 340.000 58.276 Tm (0) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 365.000 58.276 Tm (1) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 390.000 58.276 Tm (2) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 415.000 58.276 Tm (0) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 440.000 58.276 Tm (3) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 465.000 58.276 Tm (0) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 490.000 58.276 Tm (.125) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 525.000 58.276 Tm (.300) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 560.000 58.276 Tm (.125) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 595.000 58.276 Tm (.425) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 630.000 58.276 Tm (.000) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 665.000 58.276 Tm (20.0%) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 700.000 58.276 Tm (ATTACK) Tj ET
+0.78824 0.91765 0.84314 rg 695 29.276 78 20 re f
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 35.000 38.276 Tm (Jai Diblasi) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 140.000 38.276 Tm () Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 165.000 38.276 Tm (22) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 190.000 38.276 Tm (21) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 215.000 38.276 Tm (4) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 240.000 38.276 Tm (4) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 265.000 38.276 Tm (4) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 290.000 38.276 Tm (0) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 315.000 38.276 Tm (0) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 340.000 38.276 Tm (0) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 365.000 38.276 Tm (1) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 390.000 38.276 Tm (1) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 415.000 38.276 Tm (0) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 440.000 38.276 Tm (9) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 465.000 38.276 Tm (1) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 490.000 38.276 Tm (.190) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 525.000 38.276 Tm (.227) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 560.000 38.276 Tm (.190) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 595.000 38.276 Tm (.418) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 630.000 38.276 Tm (.000) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 665.000 38.276 Tm (4.5%) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 700.000 38.276 Tm (ATTACK) Tj ET
+0.85098 0.88235 0.89804 RG .25 w 30 308.276 m 773 308.276 l S
+0.85098 0.88235 0.89804 RG .25 w 30 289.276 m 773 289.276 l S
+0.85098 0.88235 0.89804 RG .25 w 30 269.276 m 773 269.276 l S
+0.85098 0.88235 0.89804 RG .25 w 30 249.276 m 773 249.276 l S
+0.85098 0.88235 0.89804 RG .25 w 30 229.276 m 773 229.276 l S
+0.85098 0.88235 0.89804 RG .25 w 30 209.276 m 773 209.276 l S
+0.85098 0.88235 0.89804 RG .25 w 30 189.276 m 773 189.276 l S
+0.85098 0.88235 0.89804 RG .25 w 30 169.276 m 773 169.276 l S
+0.85098 0.88235 0.89804 RG .25 w 30 149.276 m 773 149.276 l S
+0.85098 0.88235 0.89804 RG .25 w 30 129.276 m 773 129.276 l S
+0.85098 0.88235 0.89804 RG .25 w 30 109.276 m 773 109.276 l S
+0.85098 0.88235 0.89804 RG .25 w 30 89.276 m 773 89.276 l S
+0.85098 0.88235 0.89804 RG .25 w 30 69.276 m 773 69.276 l S
+0.85098 0.88235 0.89804 RG .25 w 30 49.276 m 773 49.276 l S
+0.85098 0.88235 0.89804 RG .25 w 30 29.276 m 773 29.276 l S
+0.85098 0.88235 0.89804 RG .25 w 30 308.276 m 30 29.276 l S
+0.85098 0.88235 0.89804 RG .25 w 135 308.276 m 135 29.276 l S
+0.85098 0.88235 0.89804 RG .25 w 160 308.276 m 160 29.276 l S
+0.85098 0.88235 0.89804 RG .25 w 185 308.276 m 185 29.276 l S
+0.85098 0.88235 0.89804 RG .25 w 210 308.276 m 210 29.276 l S
+0.85098 0.88235 0.89804 RG .25 w 235 308.276 m 235 29.276 l S
+0.85098 0.88235 0.89804 RG .25 w 260 308.276 m 260 29.276 l S
+0.85098 0.88235 0.89804 RG .25 w 285 308.276 m 285 29.276 l S
+0.85098 0.88235 0.89804 RG .25 w 310 308.276 m 310 29.276 l S
+0.85098 0.88235 0.89804 RG .25 w 335 308.276 m 335 29.276 l S
+0.85098 0.88235 0.89804 RG .25 w 360 308.276 m 360 29.276 l S
+0.85098 0.88235 0.89804 RG .25 w 385 308.276 m 385 29.276 l S
+0.85098 0.88235 0.89804 RG .25 w 410 308.276 m 410 29.276 l S
+0.85098 0.88235 0.89804 RG .25 w 435 308.276 m 435 29.276 l S
+0.85098 0.88235 0.89804 RG .25 w 460 308.276 m 460 29.276 l S
+0.85098 0.88235 0.89804 RG .25 w 485 308.276 m 485 29.276 l S
+0.85098 0.88235 0.89804 RG .25 w 520 308.276 m 520 29.276 l S
+0.85098 0.88235 0.89804 RG .25 w 555 308.276 m 555 29.276 l S
+0.85098 0.88235 0.89804 RG .25 w 590 308.276 m 590 29.276 l S
+0.85098 0.88235 0.89804 RG .25 w 625 308.276 m 625 29.276 l S
+0.85098 0.88235 0.89804 RG .25 w 660 308.276 m 660 29.276 l S
+0.85098 0.88235 0.89804 RG .25 w 695 308.276 m 695 29.276 l S
+0.85098 0.88235 0.89804 RG .25 w 773 308.276 m 773 29.276 l S
 endstream
 endobj
 9 0 obj
-<< /Length 12748 >>
+<< /Length 29188 >>
 stream
-.08 .22 .34 rg BT /F2 16 Tf 1 0 0 1 20 586 Tm (BATTING | OPS - HIGH TO LOW \(CONTINUED\)) Tj ET
-.08 .22 .34 rg 20 546 968 16 re f
-1 1 1 rg BT /F2 7.5 Tf 1 0 0 1 23 551 Tm (Player) Tj ET
-1 1 1 rg BT /F2 7.5 Tf 1 0 0 1 217 551 Tm (Bats) Tj ET
-1 1 1 rg BT /F2 7.5 Tf 1 0 0 1 247 551 Tm (PA) Tj ET
-1 1 1 rg BT /F2 7.5 Tf 1 0 0 1 278 551 Tm (AB) Tj ET
-1 1 1 rg BT /F2 7.5 Tf 1 0 0 1 309 551 Tm (R) Tj ET
-1 1 1 rg BT /F2 7.5 Tf 1 0 0 1 337 551 Tm (H) Tj ET
-1 1 1 rg BT /F2 7.5 Tf 1 0 0 1 367 551 Tm (1B) Tj ET
-1 1 1 rg BT /F2 7.5 Tf 1 0 0 1 396 551 Tm (2B) Tj ET
-1 1 1 rg BT /F2 7.5 Tf 1 0 0 1 425 551 Tm (3B) Tj ET
-1 1 1 rg BT /F2 7.5 Tf 1 0 0 1 454 551 Tm (HR) Tj ET
-1 1 1 rg BT /F2 7.5 Tf 1 0 0 1 483 551 Tm (RBI) Tj ET
-1 1 1 rg BT /F2 7.5 Tf 1 0 0 1 515 551 Tm (BB) Tj ET
-1 1 1 rg BT /F2 7.5 Tf 1 0 0 1 545 551 Tm (HBP) Tj ET
-1 1 1 rg BT /F2 7.5 Tf 1 0 0 1 577 551 Tm (SO) Tj ET
-1 1 1 rg BT /F2 7.5 Tf 1 0 0 1 607 551 Tm (SB) Tj ET
-1 1 1 rg BT /F2 7.5 Tf 1 0 0 1 636 551 Tm (AVG*) Tj ET
-1 1 1 rg BT /F2 7.5 Tf 1 0 0 1 678 551 Tm (OBP) Tj ET
-1 1 1 rg BT /F2 7.5 Tf 1 0 0 1 720 551 Tm (SLG) Tj ET
-1 1 1 rg BT /F2 7.5 Tf 1 0 0 1 762 551 Tm (OPS) Tj ET
-1 1 1 rg BT /F2 7.5 Tf 1 0 0 1 804 551 Tm (ISO) Tj ET
-1 1 1 rg BT /F2 7.5 Tf 1 0 0 1 844 551 Tm (BB%) Tj ET
-1 1 1 rg BT /F2 7.5 Tf 1 0 0 1 887 551 Tm (SCOUTING READ) Tj ET
-1 1 1 rg 20 530 968 16 re f
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 23 535 Tm (Zack Hurstfield) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 217 535 Tm () Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 247 535 Tm (2) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 278 535 Tm (2) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 309 535 Tm (0) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 337 535 Tm (0) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 367 535 Tm (0) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 396 535 Tm (0) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 425 535 Tm (0) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 454 535 Tm (0) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 483 535 Tm (0) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 515 535 Tm (0) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 545 535 Tm (0) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 577 535 Tm (2) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 607 535 Tm (0) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 636 535 Tm (.000*) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 678 535 Tm (.000) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 720 535 Tm (.000) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 762 535 Tm (.000) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 804 535 Tm (.000) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 844 535 Tm (0.0%) Tj ET
-.88 .90 .91 rg 884 530 104 16 re f
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 887 535 Tm (LIMITED) Tj ET
-.84 .89 .92 rg 20 514 968 16 re f
-.08 .17 .23 rg BT /F2 7.5 Tf 1 0 0 1 23 519 Tm (TEAM TOTAL) Tj ET
-.08 .17 .23 rg BT /F2 7.5 Tf 1 0 0 1 217 519 Tm () Tj ET
-.08 .17 .23 rg BT /F2 7.5 Tf 1 0 0 1 247 519 Tm (423) Tj ET
-.08 .17 .23 rg BT /F2 7.5 Tf 1 0 0 1 278 519 Tm (348) Tj ET
-.08 .17 .23 rg BT /F2 7.5 Tf 1 0 0 1 309 519 Tm (51) Tj ET
-.08 .17 .23 rg BT /F2 7.5 Tf 1 0 0 1 337 519 Tm (79) Tj ET
-.08 .17 .23 rg BT /F2 7.5 Tf 1 0 0 1 367 519 Tm (61) Tj ET
-.08 .17 .23 rg BT /F2 7.5 Tf 1 0 0 1 396 519 Tm (17) Tj ET
-.08 .17 .23 rg BT /F2 7.5 Tf 1 0 0 1 425 519 Tm (0) Tj ET
-.08 .17 .23 rg BT /F2 7.5 Tf 1 0 0 1 454 519 Tm (1) Tj ET
-.08 .17 .23 rg BT /F2 7.5 Tf 1 0 0 1 483 519 Tm (45) Tj ET
-.08 .17 .23 rg BT /F2 7.5 Tf 1 0 0 1 515 519 Tm (58) Tj ET
-.08 .17 .23 rg BT /F2 7.5 Tf 1 0 0 1 545 519 Tm (6) Tj ET
-.08 .17 .23 rg BT /F2 7.5 Tf 1 0 0 1 577 519 Tm (117) Tj ET
-.08 .17 .23 rg BT /F2 7.5 Tf 1 0 0 1 607 519 Tm (10) Tj ET
-.08 .17 .23 rg BT /F2 7.5 Tf 1 0 0 1 636 519 Tm (.227) Tj ET
-.08 .17 .23 rg BT /F2 7.5 Tf 1 0 0 1 678 519 Tm (.344) Tj ET
-.08 .17 .23 rg BT /F2 7.5 Tf 1 0 0 1 720 519 Tm (.284) Tj ET
-.08 .17 .23 rg BT /F2 7.5 Tf 1 0 0 1 762 519 Tm (.628) Tj ET
-.08 .17 .23 rg BT /F2 7.5 Tf 1 0 0 1 804 519 Tm (.057) Tj ET
-.08 .17 .23 rg BT /F2 7.5 Tf 1 0 0 1 844 519 Tm (13.7%) Tj ET
-.08 .17 .23 rg BT /F2 7.5 Tf 1 0 0 1 887 519 Tm (BELOW AVERAGE) Tj ET
-.08 .17 .23 rg BT /F1 8.5 Tf 1 0 0 1 20 504 Tm (* Batting qualification: 10 PA. All batters OPS high-to-low, team total last. AVG alone starred; unknown handedness blank.) Tj ET
-.08 .22 .34 rg BT /F2 16 Tf 1 0 0 1 20 485 Tm (PITCHING | IDENTIFIED APPEARANCES) Tj ET
-.08 .22 .34 rg BT /F2 11 Tf 1 0 0 1 20 461 Tm (QUALIFIED PITCHERS | ERA) Tj ET
-.08 .22 .34 rg 20 420 968 17 re f
-1 1 1 rg BT /F2 7.5 Tf 1 0 0 1 23 425 Tm (Player) Tj ET
-1 1 1 rg BT /F2 7.5 Tf 1 0 0 1 321 425 Tm (Throws) Tj ET
-1 1 1 rg BT /F2 7.5 Tf 1 0 0 1 369 425 Tm (IP) Tj ET
-1 1 1 rg BT /F2 7.5 Tf 1 0 0 1 417 425 Tm (H) Tj ET
-1 1 1 rg BT /F2 7.5 Tf 1 0 0 1 457 425 Tm (R) Tj ET
-1 1 1 rg BT /F2 7.5 Tf 1 0 0 1 497 425 Tm (ER) Tj ET
-1 1 1 rg BT /F2 7.5 Tf 1 0 0 1 537 425 Tm (BB) Tj ET
-1 1 1 rg BT /F2 7.5 Tf 1 0 0 1 577 425 Tm (HBP) Tj ET
-1 1 1 rg BT /F2 7.5 Tf 1 0 0 1 617 425 Tm (SO) Tj ET
-1 1 1 rg BT /F2 7.5 Tf 1 0 0 1 657 425 Tm (ERA*) Tj ET
-1 1 1 rg BT /F2 7.5 Tf 1 0 0 1 713 425 Tm (WHIP) Tj ET
-1 1 1 rg BT /F2 7.5 Tf 1 0 0 1 769 425 Tm (K/9) Tj ET
-1 1 1 rg BT /F2 7.5 Tf 1 0 0 1 825 425 Tm (BB/9) Tj ET
-1 1 1 rg BT /F2 7.5 Tf 1 0 0 1 881 425 Tm (SCOUTING READ) Tj ET
-1 1 1 rg 20 403 968 17 re f
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 23 408 Tm (Dennis Neal) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 321 408 Tm () Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 369 408 Tm (36.1) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 417 408 Tm (46) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 457 408 Tm (24) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 497 408 Tm (15) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 537 408 Tm (9) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 577 408 Tm (7) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 617 408 Tm (32) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 657 408 Tm (3.72) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 713 408 Tm (1.51) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 769 408 Tm (7.93) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 825 408 Tm (2.23) Tj ET
-1 .81 .81 rg 878 403 110 17 re f
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 881 408 Tm (STRONG) Tj ET
-.92 .95 .96 rg 20 386 968 17 re f
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 23 391 Tm (Aoi Nakaza) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 321 391 Tm () Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 369 391 Tm (11.0) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 417 391 Tm (15) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 457 391 Tm (8) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 497 391 Tm (8) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 537 391 Tm (0) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 577 391 Tm (0) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 617 391 Tm (10) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 657 391 Tm (6.55) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 713 391 Tm (1.36) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 769 391 Tm (8.18) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 825 391 Tm (0.00) Tj ET
-.78 .91 .83 rg 878 386 110 17 re f
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 881 391 Tm (ATTACK) Tj ET
-1 1 1 rg 20 369 968 17 re f
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 23 374 Tm (Mitchell Zahariades) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 321 374 Tm () Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 369 374 Tm (19.0) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 417 374 Tm (37) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 457 374 Tm (28) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 497 374 Tm (16) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 537 374 Tm (12) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 577 374 Tm (4) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 617 374 Tm (11) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 657 374 Tm (7.58) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 713 374 Tm (2.58) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 769 374 Tm (5.21) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 825 374 Tm (5.68) Tj ET
-.78 .91 .83 rg 878 369 110 17 re f
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 881 374 Tm (ATTACK) Tj ET
-.92 .95 .96 rg 20 352 968 17 re f
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 23 357 Tm (Daniel Hamilton) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 321 357 Tm () Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 369 357 Tm (15.1) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 417 357 Tm (18) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 457 357 Tm (15) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 497 357 Tm (14) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 537 357 Tm (7) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 577 357 Tm (2) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 617 357 Tm (16) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 657 357 Tm (8.22) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 713 357 Tm (1.63) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 769 357 Tm (9.39) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 825 357 Tm (4.11) Tj ET
-.78 .91 .83 rg 878 352 110 17 re f
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 881 357 Tm (ATTACK) Tj ET
-1 1 1 rg 20 335 968 17 re f
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 23 340 Tm (Samuel Reale) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 321 340 Tm () Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 369 340 Tm (10.0) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 417 340 Tm (7) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 457 340 Tm (11) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 497 340 Tm (10) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 537 340 Tm (6) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 577 340 Tm (4) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 617 340 Tm (5) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 657 340 Tm (9.00) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 713 340 Tm (1.30) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 769 340 Tm (4.50) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 825 340 Tm (5.40) Tj ET
-.78 .91 .83 rg 878 335 110 17 re f
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 881 340 Tm (ATTACK) Tj ET
-.08 .22 .34 rg BT /F2 11 Tf 1 0 0 1 20 325 Tm (NON-QUALIFIED PITCHERS | ERA) Tj ET
-.08 .22 .34 rg 20 284 968 17 re f
-1 1 1 rg BT /F2 7.5 Tf 1 0 0 1 23 289 Tm (Player) Tj ET
-1 1 1 rg BT /F2 7.5 Tf 1 0 0 1 321 289 Tm (Throws) Tj ET
-1 1 1 rg BT /F2 7.5 Tf 1 0 0 1 369 289 Tm (IP) Tj ET
-1 1 1 rg BT /F2 7.5 Tf 1 0 0 1 417 289 Tm (H) Tj ET
-1 1 1 rg BT /F2 7.5 Tf 1 0 0 1 457 289 Tm (R) Tj ET
-1 1 1 rg BT /F2 7.5 Tf 1 0 0 1 497 289 Tm (ER) Tj ET
-1 1 1 rg BT /F2 7.5 Tf 1 0 0 1 537 289 Tm (BB) Tj ET
-1 1 1 rg BT /F2 7.5 Tf 1 0 0 1 577 289 Tm (HBP) Tj ET
-1 1 1 rg BT /F2 7.5 Tf 1 0 0 1 617 289 Tm (SO) Tj ET
-1 1 1 rg BT /F2 7.5 Tf 1 0 0 1 657 289 Tm (ERA*) Tj ET
-1 1 1 rg BT /F2 7.5 Tf 1 0 0 1 713 289 Tm (WHIP) Tj ET
-1 1 1 rg BT /F2 7.5 Tf 1 0 0 1 769 289 Tm (K/9) Tj ET
-1 1 1 rg BT /F2 7.5 Tf 1 0 0 1 825 289 Tm (BB/9) Tj ET
-1 1 1 rg BT /F2 7.5 Tf 1 0 0 1 881 289 Tm (SCOUTING READ) Tj ET
-1 1 1 rg 20 267 968 17 re f
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 23 272 Tm (Daniel Chircop) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 321 272 Tm () Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 369 272 Tm (1.1) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 417 272 Tm (3) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 457 272 Tm (2) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 497 272 Tm (2) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 537 272 Tm (0) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 577 272 Tm (0) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 617 272 Tm (0) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 657 272 Tm (13.50*) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 713 272 Tm (2.25) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 769 272 Tm (0.00) Tj ET
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 825 272 Tm (0.00) Tj ET
-.88 .90 .91 rg 878 267 110 17 re f
-.08 .17 .23 rg BT /F1 7.5 Tf 1 0 0 1 881 272 Tm (LIMITED) Tj ET
-.84 .89 .92 rg 20 250 968 17 re f
-.08 .17 .23 rg BT /F2 7.5 Tf 1 0 0 1 23 255 Tm (TEAM TOTAL) Tj ET
-.08 .17 .23 rg BT /F2 7.5 Tf 1 0 0 1 321 255 Tm () Tj ET
-.08 .17 .23 rg BT /F2 7.5 Tf 1 0 0 1 369 255 Tm (93.0) Tj ET
-.08 .17 .23 rg BT /F2 7.5 Tf 1 0 0 1 417 255 Tm (126) Tj ET
-.08 .17 .23 rg BT /F2 7.5 Tf 1 0 0 1 457 255 Tm (88) Tj ET
-.08 .17 .23 rg BT /F2 7.5 Tf 1 0 0 1 497 255 Tm (65) Tj ET
-.08 .17 .23 rg BT /F2 7.5 Tf 1 0 0 1 537 255 Tm (34) Tj ET
-.08 .17 .23 rg BT /F2 7.5 Tf 1 0 0 1 577 255 Tm (17) Tj ET
-.08 .17 .23 rg BT /F2 7.5 Tf 1 0 0 1 617 255 Tm (74) Tj ET
-.08 .17 .23 rg BT /F2 7.5 Tf 1 0 0 1 657 255 Tm (6.29) Tj ET
-.08 .17 .23 rg BT /F2 7.5 Tf 1 0 0 1 713 255 Tm (1.72) Tj ET
-.08 .17 .23 rg BT /F2 7.5 Tf 1 0 0 1 769 255 Tm (7.16) Tj ET
-.08 .17 .23 rg BT /F2 7.5 Tf 1 0 0 1 825 255 Tm (3.29) Tj ET
-.08 .17 .23 rg BT /F2 7.5 Tf 1 0 0 1 881 255 Tm (AVERAGE) Tj ET
-.08 .17 .23 rg BT /F1 8.5 Tf 1 0 0 1 20 240 Tm (* Pitching qualification: 14 outs \(4.2 IP\). ERA alone starred. STRONG red, CAUTION yellow, ATTACK green, LIMITED gray.) Tj ET
-.08 .17 .23 rg BT /F1 8 Tf 1 0 0 1 20 12 Tm (Melbourne Baseball Club | 2026-27 VSBL Premier 1 First Nine | December 8 preliminary | Page 2) Tj ET
+0.09020 0.21961 0.32941 rg 30 550.276 743 19 re f
+1 1 1 rg BT /F2 6.8 Tf 1 0 0 1 35.000 558.976 Tm (Player) Tj ET
+1 1 1 rg BT /F2 6.8 Tf 1 0 0 1 140.000 558.976 Tm (Bats) Tj ET
+1 1 1 rg BT /F2 6.8 Tf 1 0 0 1 165.000 558.976 Tm (PA) Tj ET
+1 1 1 rg BT /F2 6.8 Tf 1 0 0 1 190.000 558.976 Tm (AB) Tj ET
+1 1 1 rg BT /F2 6.8 Tf 1 0 0 1 215.000 558.976 Tm (R) Tj ET
+1 1 1 rg BT /F2 6.8 Tf 1 0 0 1 240.000 558.976 Tm (H) Tj ET
+1 1 1 rg BT /F2 6.8 Tf 1 0 0 1 265.000 558.976 Tm (1B) Tj ET
+1 1 1 rg BT /F2 6.8 Tf 1 0 0 1 290.000 558.976 Tm (2B) Tj ET
+1 1 1 rg BT /F2 6.8 Tf 1 0 0 1 315.000 558.976 Tm (3B) Tj ET
+1 1 1 rg BT /F2 6.8 Tf 1 0 0 1 340.000 558.976 Tm (HR) Tj ET
+1 1 1 rg BT /F2 6.8 Tf 1 0 0 1 365.000 558.976 Tm (RBI) Tj ET
+1 1 1 rg BT /F2 6.8 Tf 1 0 0 1 390.000 558.976 Tm (BB) Tj ET
+1 1 1 rg BT /F2 6.8 Tf 1 0 0 1 415.000 558.976 Tm (HBP) Tj ET
+1 1 1 rg BT /F2 6.8 Tf 1 0 0 1 440.000 558.976 Tm (SO) Tj ET
+1 1 1 rg BT /F2 6.8 Tf 1 0 0 1 465.000 558.976 Tm (SB) Tj ET
+1 1 1 rg BT /F2 6.8 Tf 1 0 0 1 490.000 558.976 Tm (AVG*) Tj ET
+1 1 1 rg BT /F2 6.8 Tf 1 0 0 1 525.000 558.976 Tm (OBP) Tj ET
+1 1 1 rg BT /F2 6.8 Tf 1 0 0 1 560.000 558.976 Tm (SLG) Tj ET
+1 1 1 rg BT /F2 6.8 Tf 1 0 0 1 595.000 558.976 Tm (OPS) Tj ET
+1 1 1 rg BT /F2 6.8 Tf 1 0 0 1 630.000 558.976 Tm (ISO) Tj ET
+1 1 1 rg BT /F2 6.8 Tf 1 0 0 1 665.000 558.976 Tm (BB%) Tj ET
+1 1 1 rg BT /F2 6.8 Tf 1 0 0 1 700.000 558.976 Tm (SCOUTING READ) Tj ET
+0.87843 0.89412 0.90196 rg 695 530.276 78 20 re f
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 35.000 539.276 Tm (Austin Caulfield) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 140.000 539.276 Tm () Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 165.000 539.276 Tm (3) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 190.000 539.276 Tm (2) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 215.000 539.276 Tm (0) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 240.000 539.276 Tm (0) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 265.000 539.276 Tm (0) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 290.000 539.276 Tm (0) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 315.000 539.276 Tm (0) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 340.000 539.276 Tm (0) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 365.000 539.276 Tm (0) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 390.000 539.276 Tm (1) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 415.000 539.276 Tm (0) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 440.000 539.276 Tm (2) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 465.000 539.276 Tm (0) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 490.000 539.276 Tm (.000*) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 525.000 539.276 Tm (.333) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 560.000 539.276 Tm (.000) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 595.000 539.276 Tm (.333) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 630.000 539.276 Tm (.000) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 665.000 539.276 Tm (33.3%) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 700.000 539.276 Tm (LIMITED) Tj ET
+0.91765 0.94118 0.95294 rg 30 510.276 743 20 re f
+0.78824 0.91765 0.84314 rg 695 510.276 78 20 re f
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 35.000 519.276 Tm (Matthew Irwin) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 140.000 519.276 Tm () Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 165.000 519.276 Tm (10) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 190.000 519.276 Tm (7) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 215.000 519.276 Tm (1) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 240.000 519.276 Tm (0) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 265.000 519.276 Tm (0) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 290.000 519.276 Tm (0) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 315.000 519.276 Tm (0) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 340.000 519.276 Tm (0) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 365.000 519.276 Tm (0) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 390.000 519.276 Tm (3) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 415.000 519.276 Tm (0) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 440.000 519.276 Tm (3) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 465.000 519.276 Tm (0) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 490.000 519.276 Tm (.000) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 525.000 519.276 Tm (.300) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 560.000 519.276 Tm (.000) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 595.000 519.276 Tm (.300) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 630.000 519.276 Tm (.000) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 665.000 519.276 Tm (30.0%) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 700.000 519.276 Tm (ATTACK) Tj ET
+0.87843 0.89412 0.90196 rg 695 490.276 78 20 re f
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 35.000 499.276 Tm (Jason Mcdonald) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 140.000 499.276 Tm () Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 165.000 499.276 Tm (9) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 190.000 499.276 Tm (9) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 215.000 499.276 Tm (0) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 240.000 499.276 Tm (1) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 265.000 499.276 Tm (1) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 290.000 499.276 Tm (0) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 315.000 499.276 Tm (0) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 340.000 499.276 Tm (0) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 365.000 499.276 Tm (0) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 390.000 499.276 Tm (0) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 415.000 499.276 Tm (0) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 440.000 499.276 Tm (1) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 465.000 499.276 Tm (0) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 490.000 499.276 Tm (.111*) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 525.000 499.276 Tm (.111) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 560.000 499.276 Tm (.111) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 595.000 499.276 Tm (.222) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 630.000 499.276 Tm (.000) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 665.000 499.276 Tm (0.0%) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 700.000 499.276 Tm (LIMITED) Tj ET
+0.91765 0.94118 0.95294 rg 30 470.276 743 20 re f
+0.87843 0.89412 0.90196 rg 695 470.276 78 20 re f
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 35.000 479.276 Tm (Christopher Woodney) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 140.000 479.276 Tm () Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 165.000 479.276 Tm (1) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 190.000 479.276 Tm (1) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 215.000 479.276 Tm (0) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 240.000 479.276 Tm (0) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 265.000 479.276 Tm (0) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 290.000 479.276 Tm (0) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 315.000 479.276 Tm (0) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 340.000 479.276 Tm (0) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 365.000 479.276 Tm (0) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 390.000 479.276 Tm (0) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 415.000 479.276 Tm (0) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 440.000 479.276 Tm (0) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 465.000 479.276 Tm (0) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 490.000 479.276 Tm (.000*) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 525.000 479.276 Tm (.000) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 560.000 479.276 Tm (.000) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 595.000 479.276 Tm (.000) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 630.000 479.276 Tm (.000) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 665.000 479.276 Tm (0.0%) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 700.000 479.276 Tm (LIMITED) Tj ET
+0.87843 0.89412 0.90196 rg 695 450.276 78 20 re f
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 35.000 459.276 Tm (Oliver Bergin) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 140.000 459.276 Tm () Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 165.000 459.276 Tm (2) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 190.000 459.276 Tm (2) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 215.000 459.276 Tm (0) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 240.000 459.276 Tm (0) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 265.000 459.276 Tm (0) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 290.000 459.276 Tm (0) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 315.000 459.276 Tm (0) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 340.000 459.276 Tm (0) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 365.000 459.276 Tm (0) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 390.000 459.276 Tm (0) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 415.000 459.276 Tm (0) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 440.000 459.276 Tm (2) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 465.000 459.276 Tm (0) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 490.000 459.276 Tm (.000*) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 525.000 459.276 Tm (.000) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 560.000 459.276 Tm (.000) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 595.000 459.276 Tm (.000) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 630.000 459.276 Tm (.000) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 665.000 459.276 Tm (0.0%) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 700.000 459.276 Tm (LIMITED) Tj ET
+0.91765 0.94118 0.95294 rg 30 430.276 743 20 re f
+0.87843 0.89412 0.90196 rg 695 430.276 78 20 re f
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 35.000 439.276 Tm (Zack Hurstfield) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 140.000 439.276 Tm () Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 165.000 439.276 Tm (2) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 190.000 439.276 Tm (2) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 215.000 439.276 Tm (0) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 240.000 439.276 Tm (0) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 265.000 439.276 Tm (0) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 290.000 439.276 Tm (0) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 315.000 439.276 Tm (0) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 340.000 439.276 Tm (0) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 365.000 439.276 Tm (0) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 390.000 439.276 Tm (0) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 415.000 439.276 Tm (0) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 440.000 439.276 Tm (2) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 465.000 439.276 Tm (0) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 490.000 439.276 Tm (.000*) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 525.000 439.276 Tm (.000) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 560.000 439.276 Tm (.000) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 595.000 439.276 Tm (.000) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 630.000 439.276 Tm (.000) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 665.000 439.276 Tm (0.0%) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 700.000 439.276 Tm (LIMITED) Tj ET
+0.84314 0.89020 0.92157 rg 30 410.276 743 20 re f
+0 0 0 rg BT /F2 7 Tf 1 0 0 1 35.000 419.276 Tm (TEAM TOTAL) Tj ET
+0 0 0 rg BT /F2 7 Tf 1 0 0 1 140.000 419.276 Tm () Tj ET
+0 0 0 rg BT /F2 7 Tf 1 0 0 1 165.000 419.276 Tm (423) Tj ET
+0 0 0 rg BT /F2 7 Tf 1 0 0 1 190.000 419.276 Tm (348) Tj ET
+0 0 0 rg BT /F2 7 Tf 1 0 0 1 215.000 419.276 Tm (51) Tj ET
+0 0 0 rg BT /F2 7 Tf 1 0 0 1 240.000 419.276 Tm (79) Tj ET
+0 0 0 rg BT /F2 7 Tf 1 0 0 1 265.000 419.276 Tm (61) Tj ET
+0 0 0 rg BT /F2 7 Tf 1 0 0 1 290.000 419.276 Tm (17) Tj ET
+0 0 0 rg BT /F2 7 Tf 1 0 0 1 315.000 419.276 Tm (0) Tj ET
+0 0 0 rg BT /F2 7 Tf 1 0 0 1 340.000 419.276 Tm (1) Tj ET
+0 0 0 rg BT /F2 7 Tf 1 0 0 1 365.000 419.276 Tm (45) Tj ET
+0 0 0 rg BT /F2 7 Tf 1 0 0 1 390.000 419.276 Tm (58) Tj ET
+0 0 0 rg BT /F2 7 Tf 1 0 0 1 415.000 419.276 Tm (6) Tj ET
+0 0 0 rg BT /F2 7 Tf 1 0 0 1 440.000 419.276 Tm (117) Tj ET
+0 0 0 rg BT /F2 7 Tf 1 0 0 1 465.000 419.276 Tm (10) Tj ET
+0 0 0 rg BT /F2 7 Tf 1 0 0 1 490.000 419.276 Tm (.227) Tj ET
+0 0 0 rg BT /F2 7 Tf 1 0 0 1 525.000 419.276 Tm (.344) Tj ET
+0 0 0 rg BT /F2 7 Tf 1 0 0 1 560.000 419.276 Tm (.284) Tj ET
+0 0 0 rg BT /F2 7 Tf 1 0 0 1 595.000 419.276 Tm (.628) Tj ET
+0 0 0 rg BT /F2 7 Tf 1 0 0 1 630.000 419.276 Tm (.057) Tj ET
+0 0 0 rg BT /F2 7 Tf 1 0 0 1 665.000 419.276 Tm (13.7%) Tj ET
+0 0 0 rg BT /F2 7 Tf 1 0 0 1 700.000 419.276 Tm (WEAK) Tj ET
+0.85098 0.88235 0.89804 RG .25 w 30 569.276 m 773 569.276 l S
+0.85098 0.88235 0.89804 RG .25 w 30 550.276 m 773 550.276 l S
+0.85098 0.88235 0.89804 RG .25 w 30 530.276 m 773 530.276 l S
+0.85098 0.88235 0.89804 RG .25 w 30 510.276 m 773 510.276 l S
+0.85098 0.88235 0.89804 RG .25 w 30 490.276 m 773 490.276 l S
+0.85098 0.88235 0.89804 RG .25 w 30 470.276 m 773 470.276 l S
+0.85098 0.88235 0.89804 RG .25 w 30 450.276 m 773 450.276 l S
+0.85098 0.88235 0.89804 RG .25 w 30 430.276 m 773 430.276 l S
+0.85098 0.88235 0.89804 RG .25 w 30 410.276 m 773 410.276 l S
+0.85098 0.88235 0.89804 RG .25 w 30 569.276 m 30 410.276 l S
+0.85098 0.88235 0.89804 RG .25 w 135 569.276 m 135 410.276 l S
+0.85098 0.88235 0.89804 RG .25 w 160 569.276 m 160 410.276 l S
+0.85098 0.88235 0.89804 RG .25 w 185 569.276 m 185 410.276 l S
+0.85098 0.88235 0.89804 RG .25 w 210 569.276 m 210 410.276 l S
+0.85098 0.88235 0.89804 RG .25 w 235 569.276 m 235 410.276 l S
+0.85098 0.88235 0.89804 RG .25 w 260 569.276 m 260 410.276 l S
+0.85098 0.88235 0.89804 RG .25 w 285 569.276 m 285 410.276 l S
+0.85098 0.88235 0.89804 RG .25 w 310 569.276 m 310 410.276 l S
+0.85098 0.88235 0.89804 RG .25 w 335 569.276 m 335 410.276 l S
+0.85098 0.88235 0.89804 RG .25 w 360 569.276 m 360 410.276 l S
+0.85098 0.88235 0.89804 RG .25 w 385 569.276 m 385 410.276 l S
+0.85098 0.88235 0.89804 RG .25 w 410 569.276 m 410 410.276 l S
+0.85098 0.88235 0.89804 RG .25 w 435 569.276 m 435 410.276 l S
+0.85098 0.88235 0.89804 RG .25 w 460 569.276 m 460 410.276 l S
+0.85098 0.88235 0.89804 RG .25 w 485 569.276 m 485 410.276 l S
+0.85098 0.88235 0.89804 RG .25 w 520 569.276 m 520 410.276 l S
+0.85098 0.88235 0.89804 RG .25 w 555 569.276 m 555 410.276 l S
+0.85098 0.88235 0.89804 RG .25 w 590 569.276 m 590 410.276 l S
+0.85098 0.88235 0.89804 RG .25 w 625 569.276 m 625 410.276 l S
+0.85098 0.88235 0.89804 RG .25 w 660 569.276 m 660 410.276 l S
+0.85098 0.88235 0.89804 RG .25 w 695 569.276 m 695 410.276 l S
+0.85098 0.88235 0.89804 RG .25 w 773 569.276 m 773 410.276 l S
+0 0 0 rg BT /F1 8 Tf 1 0 0 1 30.000 395.976 Tm (*) Tj ET
+0 0 0 rg BT /F1 8 Tf 1 0 0 1 33.112 395.976 Tm ( Batting) Tj ET
+0 0 0 rg BT /F1 8 Tf 1 0 0 1 60.240 395.976 Tm ( qualification:) Tj ET
+0 0 0 rg BT /F1 8 Tf 1 0 0 1 106.928 395.976 Tm ( 10) Tj ET
+0 0 0 rg BT /F1 8 Tf 1 0 0 1 118.048 395.976 Tm ( or) Tj ET
+0 0 0 rg BT /F1 8 Tf 1 0 0 1 127.384 395.976 Tm ( more) Tj ET
+0 0 0 rg BT /F1 8 Tf 1 0 0 1 147.832 395.976 Tm ( PA.) Tj ET
+0 0 0 rg BT /F1 8 Tf 1 0 0 1 162.952 395.976 Tm ( All) Tj ET
+0 0 0 rg BT /F1 8 Tf 1 0 0 1 174.064 395.976 Tm ( qualified) Tj ET
+0 0 0 rg BT /F1 8 Tf 1 0 0 1 206.080 395.976 Tm ( and) Tj ET
+0 0 0 rg BT /F1 8 Tf 1 0 0 1 221.648 395.976 Tm ( LIMITED) Tj ET
+0 0 0 rg BT /F1 8 Tf 1 0 0 1 255.432 395.976 Tm ( batters) Tj ET
+0 0 0 rg BT /F1 8 Tf 1 0 0 1 282.112 395.976 Tm ( are) Tj ET
+0 0 0 rg BT /F1 8 Tf 1 0 0 1 295.896 395.976 Tm ( combined) Tj ET
+0 0 0 rg BT /F1 8 Tf 1 0 0 1 332.800 395.976 Tm ( in) Tj ET
+0 0 0 rg BT /F1 8 Tf 1 0 0 1 341.248 395.976 Tm ( OPS) Tj ET
+0 0 0 rg BT /F1 8 Tf 1 0 0 1 360.368 395.976 Tm ( high-to-low) Tj ET
+0 0 0 rg BT /F1 8 Tf 1 0 0 1 401.712 395.976 Tm ( order;) Tj ET
+0 0 0 rg BT /F1 8 Tf 1 0 0 1 424.832 395.976 Tm ( TEAM) Tj ET
+0 0 0 rg BT /F1 8 Tf 1 0 0 1 449.280 395.976 Tm ( TOTAL) Tj ET
+0 0 0 rg BT /F1 8 Tf 1 0 0 1 477.288 395.976 Tm ( last.) Tj ET
+0 0 0 rg BT /F1 8 Tf 1 0 0 1 494.184 395.976 Tm ( AVG) Tj ET
+0 0 0 rg BT /F1 8 Tf 1 0 0 1 513.304 395.976 Tm ( alone) Tj ET
+0 0 0 rg BT /F1 8 Tf 1 0 0 1 535.096 395.976 Tm ( carries) Tj ET
+0 0 0 rg BT /F1 8 Tf 1 0 0 1 561.320 395.976 Tm ( the) Tj ET
+0 0 0 rg BT /F1 8 Tf 1 0 0 1 574.664 395.976 Tm ( qualification) Tj ET
+0 0 0 rg BT /F1 8 Tf 1 0 0 1 619.128 395.976 Tm ( asterisk.) Tj ET
+0 0 0 rg BT /F1 8 Tf 1 0 0 1 651.136 395.976 Tm ( THREAT) Tj ET
+0 0 0 rg BT /F1 8 Tf 1 0 0 1 685.360 395.976 Tm ( red,) Tj ET
+0 0 0 rg BT /F1 8 Tf 1 0 0 1 701.368 395.976 Tm ( CAUTION) Tj ET
+0 0 0 rg BT /F1 8 Tf 1 0 0 1 739.592 395.976 Tm ( yellow,) Tj ET
+0 0 0 rg BT /F1 8 Tf 1 0 0 1 766.264 395.976 Tm ( ATTACK) Tj ET
+0 0 0 rg BT /F1 8 Tf 1 0 0 1 30.000 383.976 Tm (green,) Tj ET
+0 0 0 rg BT /F1 8 Tf 1 0 0 1 52.680 383.976 Tm ( LIMITED) Tj ET
+0 0 0 rg BT /F1 8 Tf 1 0 0 1 86.464 383.976 Tm ( gray.) Tj ET
+0 0 0 rg BT /F1 8 Tf 1 0 0 1 106.472 383.976 Tm ( Unknown) Tj ET
+0 0 0 rg BT /F1 8 Tf 1 0 0 1 142.040 383.976 Tm ( batting) Tj ET
+0 0 0 rg BT /F1 8 Tf 1 0 0 1 168.280 383.976 Tm ( handedness) Tj ET
+0 0 0 rg BT /F1 8 Tf 1 0 0 1 214.088 383.976 Tm ( remains) Tj ET
+0 0 0 rg BT /F1 8 Tf 1 0 0 1 244.760 383.976 Tm ( blank.) Tj ET
+0.09020 0.21961 0.32941 rg BT /F2 15 Tf 1 0 0 1 30.000 359.276 Tm (PITCHING | IDENTIFIED APPEARANCES) Tj ET
+0 0 0 rg BT /F2 8.3 Tf 1 0 0 1 30.000 340.976 Tm (QUALIFIED) Tj ET
+0 0 0 rg BT /F2 8.3 Tf 1 0 0 1 74.729 340.976 Tm ( PITCHERS) Tj ET
+0 0 0 rg BT /F2 8.3 Tf 1 0 0 1 119.001 340.976 Tm ( |) Tj ET
+0 0 0 rg BT /F2 8.3 Tf 1 0 0 1 123.632 340.976 Tm ( ERA) Tj ET
+0.09020 0.21961 0.32941 rg 30 312.276 658 19 re f
+1 1 1 rg BT /F2 6.8 Tf 1 0 0 1 35.000 320.976 Tm (Player) Tj ET
+1 1 1 rg BT /F2 6.8 Tf 1 0 0 1 159.000 320.976 Tm (Throws) Tj ET
+1 1 1 rg BT /F2 6.8 Tf 1 0 0 1 194.000 320.976 Tm (IP) Tj ET
+1 1 1 rg BT /F2 6.8 Tf 1 0 0 1 229.000 320.976 Tm (H) Tj ET
+1 1 1 rg BT /F2 6.8 Tf 1 0 0 1 264.000 320.976 Tm (R) Tj ET
+1 1 1 rg BT /F2 6.8 Tf 1 0 0 1 299.000 320.976 Tm (ER) Tj ET
+1 1 1 rg BT /F2 6.8 Tf 1 0 0 1 334.000 320.976 Tm (BB) Tj ET
+1 1 1 rg BT /F2 6.8 Tf 1 0 0 1 369.000 320.976 Tm (HBP) Tj ET
+1 1 1 rg BT /F2 6.8 Tf 1 0 0 1 404.000 320.976 Tm (SO) Tj ET
+1 1 1 rg BT /F2 6.8 Tf 1 0 0 1 439.000 320.976 Tm (ERA*) Tj ET
+1 1 1 rg BT /F2 6.8 Tf 1 0 0 1 481.000 320.976 Tm (WHIP) Tj ET
+1 1 1 rg BT /F2 6.8 Tf 1 0 0 1 523.000 320.976 Tm (K/9) Tj ET
+1 1 1 rg BT /F2 6.8 Tf 1 0 0 1 565.000 320.976 Tm (BB/9) Tj ET
+1 1 1 rg BT /F2 6.8 Tf 1 0 0 1 607.000 320.976 Tm (SCOUTING READ) Tj ET
+0.98431 0.81569 0.81569 rg 602 292.276 86 20 re f
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 35.000 301.276 Tm (Dennis Neal) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 159.000 301.276 Tm () Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 194.000 301.276 Tm (36.1) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 229.000 301.276 Tm (46) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 264.000 301.276 Tm (24) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 299.000 301.276 Tm (15) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 334.000 301.276 Tm (9) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 369.000 301.276 Tm (7) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 404.000 301.276 Tm (32) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 439.000 301.276 Tm (3.72) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 481.000 301.276 Tm (1.51) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 523.000 301.276 Tm (7.93) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 565.000 301.276 Tm (2.23) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 607.000 301.276 Tm (STRONG) Tj ET
+0.91765 0.94118 0.95294 rg 30 272.276 658 20 re f
+0.78824 0.91765 0.84314 rg 602 272.276 86 20 re f
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 35.000 281.276 Tm (Aoi Nakaza) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 159.000 281.276 Tm () Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 194.000 281.276 Tm (11.0) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 229.000 281.276 Tm (15) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 264.000 281.276 Tm (8) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 299.000 281.276 Tm (8) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 334.000 281.276 Tm (0) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 369.000 281.276 Tm (0) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 404.000 281.276 Tm (10) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 439.000 281.276 Tm (6.55) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 481.000 281.276 Tm (1.36) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 523.000 281.276 Tm (8.18) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 565.000 281.276 Tm (0.00) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 607.000 281.276 Tm (ATTACK) Tj ET
+0.78824 0.91765 0.84314 rg 602 252.276 86 20 re f
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 35.000 261.276 Tm (Mitchell Zahariades) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 159.000 261.276 Tm () Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 194.000 261.276 Tm (19.0) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 229.000 261.276 Tm (37) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 264.000 261.276 Tm (28) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 299.000 261.276 Tm (16) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 334.000 261.276 Tm (12) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 369.000 261.276 Tm (4) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 404.000 261.276 Tm (11) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 439.000 261.276 Tm (7.58) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 481.000 261.276 Tm (2.58) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 523.000 261.276 Tm (5.21) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 565.000 261.276 Tm (5.68) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 607.000 261.276 Tm (ATTACK) Tj ET
+0.91765 0.94118 0.95294 rg 30 232.276 658 20 re f
+0.78824 0.91765 0.84314 rg 602 232.276 86 20 re f
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 35.000 241.276 Tm (Daniel Hamilton) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 159.000 241.276 Tm () Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 194.000 241.276 Tm (15.1) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 229.000 241.276 Tm (18) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 264.000 241.276 Tm (15) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 299.000 241.276 Tm (14) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 334.000 241.276 Tm (7) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 369.000 241.276 Tm (2) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 404.000 241.276 Tm (16) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 439.000 241.276 Tm (8.22) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 481.000 241.276 Tm (1.63) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 523.000 241.276 Tm (9.39) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 565.000 241.276 Tm (4.11) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 607.000 241.276 Tm (ATTACK) Tj ET
+0.78824 0.91765 0.84314 rg 602 212.276 86 20 re f
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 35.000 221.276 Tm (Samuel Reale) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 159.000 221.276 Tm () Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 194.000 221.276 Tm (10.0) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 229.000 221.276 Tm (7) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 264.000 221.276 Tm (11) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 299.000 221.276 Tm (10) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 334.000 221.276 Tm (6) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 369.000 221.276 Tm (4) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 404.000 221.276 Tm (5) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 439.000 221.276 Tm (9.00) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 481.000 221.276 Tm (1.30) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 523.000 221.276 Tm (4.50) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 565.000 221.276 Tm (5.40) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 607.000 221.276 Tm (ATTACK) Tj ET
+0.85098 0.88235 0.89804 RG .25 w 30 331.276 m 688 331.276 l S
+0.85098 0.88235 0.89804 RG .25 w 30 312.276 m 688 312.276 l S
+0.85098 0.88235 0.89804 RG .25 w 30 292.276 m 688 292.276 l S
+0.85098 0.88235 0.89804 RG .25 w 30 272.276 m 688 272.276 l S
+0.85098 0.88235 0.89804 RG .25 w 30 252.276 m 688 252.276 l S
+0.85098 0.88235 0.89804 RG .25 w 30 232.276 m 688 232.276 l S
+0.85098 0.88235 0.89804 RG .25 w 30 212.276 m 688 212.276 l S
+0.85098 0.88235 0.89804 RG .25 w 30 331.276 m 30 212.276 l S
+0.85098 0.88235 0.89804 RG .25 w 154 331.276 m 154 212.276 l S
+0.85098 0.88235 0.89804 RG .25 w 189 331.276 m 189 212.276 l S
+0.85098 0.88235 0.89804 RG .25 w 224 331.276 m 224 212.276 l S
+0.85098 0.88235 0.89804 RG .25 w 259 331.276 m 259 212.276 l S
+0.85098 0.88235 0.89804 RG .25 w 294 331.276 m 294 212.276 l S
+0.85098 0.88235 0.89804 RG .25 w 329 331.276 m 329 212.276 l S
+0.85098 0.88235 0.89804 RG .25 w 364 331.276 m 364 212.276 l S
+0.85098 0.88235 0.89804 RG .25 w 399 331.276 m 399 212.276 l S
+0.85098 0.88235 0.89804 RG .25 w 434 331.276 m 434 212.276 l S
+0.85098 0.88235 0.89804 RG .25 w 476 331.276 m 476 212.276 l S
+0.85098 0.88235 0.89804 RG .25 w 518 331.276 m 518 212.276 l S
+0.85098 0.88235 0.89804 RG .25 w 560 331.276 m 560 212.276 l S
+0.85098 0.88235 0.89804 RG .25 w 602 331.276 m 602 212.276 l S
+0.85098 0.88235 0.89804 RG .25 w 688 331.276 m 688 212.276 l S
+0 0 0 rg BT /F2 8.3 Tf 1 0 0 1 30.000 197.976 Tm (NON-QUALIFIED) Tj ET
+0 0 0 rg BT /F2 8.3 Tf 1 0 0 1 95.935 197.976 Tm ( PITCHERS) Tj ET
+0 0 0 rg BT /F2 8.3 Tf 1 0 0 1 140.207 197.976 Tm ( |) Tj ET
+0 0 0 rg BT /F2 8.3 Tf 1 0 0 1 144.839 197.976 Tm ( ERA) Tj ET
+0.09020 0.21961 0.32941 rg 30 169.276 658 19 re f
+1 1 1 rg BT /F2 6.8 Tf 1 0 0 1 35.000 177.976 Tm (Player) Tj ET
+1 1 1 rg BT /F2 6.8 Tf 1 0 0 1 159.000 177.976 Tm (Throws) Tj ET
+1 1 1 rg BT /F2 6.8 Tf 1 0 0 1 194.000 177.976 Tm (IP) Tj ET
+1 1 1 rg BT /F2 6.8 Tf 1 0 0 1 229.000 177.976 Tm (H) Tj ET
+1 1 1 rg BT /F2 6.8 Tf 1 0 0 1 264.000 177.976 Tm (R) Tj ET
+1 1 1 rg BT /F2 6.8 Tf 1 0 0 1 299.000 177.976 Tm (ER) Tj ET
+1 1 1 rg BT /F2 6.8 Tf 1 0 0 1 334.000 177.976 Tm (BB) Tj ET
+1 1 1 rg BT /F2 6.8 Tf 1 0 0 1 369.000 177.976 Tm (HBP) Tj ET
+1 1 1 rg BT /F2 6.8 Tf 1 0 0 1 404.000 177.976 Tm (SO) Tj ET
+1 1 1 rg BT /F2 6.8 Tf 1 0 0 1 439.000 177.976 Tm (ERA*) Tj ET
+1 1 1 rg BT /F2 6.8 Tf 1 0 0 1 481.000 177.976 Tm (WHIP) Tj ET
+1 1 1 rg BT /F2 6.8 Tf 1 0 0 1 523.000 177.976 Tm (K/9) Tj ET
+1 1 1 rg BT /F2 6.8 Tf 1 0 0 1 565.000 177.976 Tm (BB/9) Tj ET
+1 1 1 rg BT /F2 6.8 Tf 1 0 0 1 607.000 177.976 Tm (SCOUTING READ) Tj ET
+0.87843 0.89412 0.90196 rg 602 149.276 86 20 re f
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 35.000 158.276 Tm (Daniel Chircop) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 159.000 158.276 Tm () Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 194.000 158.276 Tm (1.1) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 229.000 158.276 Tm (3) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 264.000 158.276 Tm (2) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 299.000 158.276 Tm (2) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 334.000 158.276 Tm (0) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 369.000 158.276 Tm (0) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 404.000 158.276 Tm (0) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 439.000 158.276 Tm (13.50*) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 481.000 158.276 Tm (2.25) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 523.000 158.276 Tm (0.00) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 565.000 158.276 Tm (0.00) Tj ET
+0 0 0 rg BT /F1 7 Tf 1 0 0 1 607.000 158.276 Tm (LIMITED) Tj ET
+0.84314 0.89020 0.92157 rg 30 129.276 658 20 re f
+0 0 0 rg BT /F2 7 Tf 1 0 0 1 35.000 138.276 Tm (TEAM TOTAL) Tj ET
+0 0 0 rg BT /F2 7 Tf 1 0 0 1 159.000 138.276 Tm () Tj ET
+0 0 0 rg BT /F2 7 Tf 1 0 0 1 194.000 138.276 Tm (93.0) Tj ET
+0 0 0 rg BT /F2 7 Tf 1 0 0 1 229.000 138.276 Tm (126) Tj ET
+0 0 0 rg BT /F2 7 Tf 1 0 0 1 264.000 138.276 Tm (88) Tj ET
+0 0 0 rg BT /F2 7 Tf 1 0 0 1 299.000 138.276 Tm (65) Tj ET
+0 0 0 rg BT /F2 7 Tf 1 0 0 1 334.000 138.276 Tm (34) Tj ET
+0 0 0 rg BT /F2 7 Tf 1 0 0 1 369.000 138.276 Tm (17) Tj ET
+0 0 0 rg BT /F2 7 Tf 1 0 0 1 404.000 138.276 Tm (74) Tj ET
+0 0 0 rg BT /F2 7 Tf 1 0 0 1 439.000 138.276 Tm (6.29) Tj ET
+0 0 0 rg BT /F2 7 Tf 1 0 0 1 481.000 138.276 Tm (1.72) Tj ET
+0 0 0 rg BT /F2 7 Tf 1 0 0 1 523.000 138.276 Tm (7.16) Tj ET
+0 0 0 rg BT /F2 7 Tf 1 0 0 1 565.000 138.276 Tm (3.29) Tj ET
+0 0 0 rg BT /F2 7 Tf 1 0 0 1 607.000 138.276 Tm (AVERAGE) Tj ET
+0.85098 0.88235 0.89804 RG .25 w 30 188.276 m 688 188.276 l S
+0.85098 0.88235 0.89804 RG .25 w 30 169.276 m 688 169.276 l S
+0.85098 0.88235 0.89804 RG .25 w 30 149.276 m 688 149.276 l S
+0.85098 0.88235 0.89804 RG .25 w 30 129.276 m 688 129.276 l S
+0.85098 0.88235 0.89804 RG .25 w 30 188.276 m 30 129.276 l S
+0.85098 0.88235 0.89804 RG .25 w 154 188.276 m 154 129.276 l S
+0.85098 0.88235 0.89804 RG .25 w 189 188.276 m 189 129.276 l S
+0.85098 0.88235 0.89804 RG .25 w 224 188.276 m 224 129.276 l S
+0.85098 0.88235 0.89804 RG .25 w 259 188.276 m 259 129.276 l S
+0.85098 0.88235 0.89804 RG .25 w 294 188.276 m 294 129.276 l S
+0.85098 0.88235 0.89804 RG .25 w 329 188.276 m 329 129.276 l S
+0.85098 0.88235 0.89804 RG .25 w 364 188.276 m 364 129.276 l S
+0.85098 0.88235 0.89804 RG .25 w 399 188.276 m 399 129.276 l S
+0.85098 0.88235 0.89804 RG .25 w 434 188.276 m 434 129.276 l S
+0.85098 0.88235 0.89804 RG .25 w 476 188.276 m 476 129.276 l S
+0.85098 0.88235 0.89804 RG .25 w 518 188.276 m 518 129.276 l S
+0.85098 0.88235 0.89804 RG .25 w 560 188.276 m 560 129.276 l S
+0.85098 0.88235 0.89804 RG .25 w 602 188.276 m 602 129.276 l S
+0.85098 0.88235 0.89804 RG .25 w 688 188.276 m 688 129.276 l S
+0 0 0 rg BT /F1 8 Tf 1 0 0 1 30.000 114.976 Tm (*) Tj ET
+0 0 0 rg BT /F1 8 Tf 1 0 0 1 33.112 114.976 Tm ( Pitching) Tj ET
+0 0 0 rg BT /F1 8 Tf 1 0 0 1 63.792 114.976 Tm ( qualification:) Tj ET
+0 0 0 rg BT /F1 8 Tf 1 0 0 1 110.480 114.976 Tm ( 14) Tj ET
+0 0 0 rg BT /F1 8 Tf 1 0 0 1 121.600 114.976 Tm ( recorded) Tj ET
+0 0 0 rg BT /F1 8 Tf 1 0 0 1 155.392 114.976 Tm ( outs) Tj ET
+0 0 0 rg BT /F1 8 Tf 1 0 0 1 172.736 114.976 Tm ( \(4.2) Tj ET
+0 0 0 rg BT /F1 8 Tf 1 0 0 1 188.744 114.976 Tm ( IP\),) Tj ET
+0 0 0 rg BT /F1 8 Tf 1 0 0 1 203.416 114.976 Tm ( one) Tj ET
+0 0 0 rg BT /F1 8 Tf 1 0 0 1 218.984 114.976 Tm ( out) Tj ET
+0 0 0 rg BT /F1 8 Tf 1 0 0 1 232.328 114.976 Tm ( per) Tj ET
+0 0 0 rg BT /F1 8 Tf 1 0 0 1 246.112 114.976 Tm ( official) Tj ET
+0 0 0 rg BT /F1 8 Tf 1 0 0 1 271.008 114.976 Tm ( team) Tj ET
+0 0 0 rg BT /F1 8 Tf 1 0 0 1 291.016 114.976 Tm ( game.) Tj ET
+0 0 0 rg BT /F1 8 Tf 1 0 0 1 315.472 114.976 Tm ( Only) Tj ET
+0 0 0 rg BT /F1 8 Tf 1 0 0 1 334.144 114.976 Tm ( ERA) Tj ET
+0 0 0 rg BT /F1 8 Tf 1 0 0 1 352.816 114.976 Tm ( carries) Tj ET
+0 0 0 rg BT /F1 8 Tf 1 0 0 1 379.040 114.976 Tm ( a) Tj ET
+0 0 0 rg BT /F1 8 Tf 1 0 0 1 385.712 114.976 Tm ( qualification) Tj ET
+0 0 0 rg BT /F1 8 Tf 1 0 0 1 430.176 114.976 Tm ( asterisk.) Tj ET
+0 0 0 rg BT /F1 8 Tf 1 0 0 1 462.184 114.976 Tm ( STRONG) Tj ET
+0 0 0 rg BT /F1 8 Tf 1 0 0 1 498.632 114.976 Tm ( red,) Tj ET
+0 0 0 rg BT /F1 8 Tf 1 0 0 1 514.640 114.976 Tm ( CAUTION) Tj ET
+0 0 0 rg BT /F1 8 Tf 1 0 0 1 552.864 114.976 Tm ( yellow,) Tj ET
+0 0 0 rg BT /F1 8 Tf 1 0 0 1 579.536 114.976 Tm ( ATTACK) Tj ET
+0 0 0 rg BT /F1 8 Tf 1 0 0 1 613.320 114.976 Tm ( green,) Tj ET
+0 0 0 rg BT /F1 8 Tf 1 0 0 1 638.224 114.976 Tm ( LIMITED) Tj ET
+0 0 0 rg BT /F1 8 Tf 1 0 0 1 672.008 114.976 Tm ( gray.) Tj ET
+0 0 0 rg BT /F1 8 Tf 1 0 0 1 692.016 114.976 Tm ( Unknown) Tj ET
+0 0 0 rg BT /F1 8 Tf 1 0 0 1 727.584 114.976 Tm ( throwing) Tj ET
+0 0 0 rg BT /F1 8 Tf 1 0 0 1 760.040 114.976 Tm ( handedness) Tj ET
+0 0 0 rg BT /F1 8 Tf 1 0 0 1 30.000 102.976 Tm (remains) Tj ET
+0 0 0 rg BT /F1 8 Tf 1 0 0 1 58.448 102.976 Tm ( blank.) Tj ET
 endstream
 endobj
 10 0 obj
-<< /Length 4183 >>
+<< /Length 25498 >>
 stream
-.08 .22 .34 rg BT /F2 16 Tf 1 0 0 1 20 586 Tm (STRATEGY, LINEUP & COACHING USAGE) Tj ET
-.08 .17 .23 rg BT /F1 9 Tf 1 0 0 1 20 562 Tm (1. Mitchell Collins \(.808 OPS, 9 H in 36 PA\); Harper Rickard \(.779 OPS, 13 H in 50 PA\); Joh Nakazawa \(.754 OPS, 6 H in 33 PA\) lead qualified hitters.) Tj ET
-.08 .17 .23 rg BT /F1 9 Tf 1 0 0 1 20 550 Tm (Prioritize quality strikes and avoid free bases ahead of productive hitters.) Tj ET
-.08 .17 .23 rg BT /F1 9 Tf 1 0 0 1 20 534 Tm (2. Dennis Neal \(36.1 IP, 3.72 ERA, 2.23 BB/9\); Mitchell Zahariades \(19.0 IP, 7.58 ERA, 5.68 BB/9\); Daniel Hamilton \(15.1 IP, 8.22 ERA, 4.11 BB/9\) have) Tj ET
-.08 .17 .23 rg BT /F1 9 Tf 1 0 0 1 20 522 Tm (the most recorded innings. Verify Tuesday availability; usage does not establish a confirmed starter.) Tj ET
-.08 .17 .23 rg BT /F1 9 Tf 1 0 0 1 20 506 Tm (3. Williamstown has 58 walks and 10 recorded steals. Haruta's 36.0% walk rate merits attention. Limit free bases and confirm running tendencies.) Tj ET
-.08 .17 .23 rg BT /F1 9 Tf 1 0 0 1 20 490 Tm (4. Melbourne's 13-0 Cheltenham win featured seven walks and 12 hits. Attack hittable strikes from Neal; work counts against less consistent command.) Tj ET
-.08 .17 .23 rg BT /F1 9 Tf 1 0 0 1 20 478 Tm (Preserve productive plate appearances.) Tj ET
-.08 .17 .23 rg BT /F1 9 Tf 1 0 0 1 20 462 Tm (5. Review Perrett's workload after five hitless Saturday innings and Smith's limited sample. December 5 Williamstown box may change likely pitcher) Tj ET
-.08 .17 .23 rg BT /F1 9 Tf 1 0 0 1 20 450 Tm (availability; no fixed lineup or rotation assignments.) Tj ET
-.08 .17 .23 rg BT /F1 9 Tf 1 0 0 1 20 434 Tm (6. Melbourne is 0.5 GB of eighth place. Prioritize defensive execution, run prevention and clean baserunning.) Tj ET
-.08 .22 .34 rg BT /F2 16 Tf 1 0 0 1 20 415 Tm (HIGHER-LEVEL PLAYING EXPERIENCE | VERIFIED SOURCES) Tj ET
-.08 .17 .23 rg BT /F1 9 Tf 1 0 0 1 20 391 Tm (No higher-level playing experience or handedness assigned without verified identity-level sources. Home fixture:) Tj ET
-.08 .17 .23 rg BT /F1 9 Tf 1 0 0 1 20 379 Tm (https://mccbaseball.org.au/calendar/fixtures-list/ .) Tj ET
-.08 .22 .34 rg BT /F2 16 Tf 1 0 0 1 20 360 Tm (DATA QUALITY & REQUIRED NEXT UPDATE) Tj ET
-.08 .17 .23 rg BT /F1 8.5 Tf 1 0 0 1 20 336 Tm (13 usable supplied game batches of 14 official games. October 27 Sunshine 0-9 loss: corrected box replaces excluded batch E; source dashes treated as) Tj ET
-.08 .17 .23 rg BT /F1 8.5 Tf 1 0 0 1 20 324 Tm (zero for counting stats. November 28 Waverley rainout excluded. December 5 Sunshine 1-8 loss is included in official standings; its individual box is) Tj ET
-.08 .17 .23 rg BT /F1 8.5 Tf 1 0 0 1 20 312 Tm (the only outstanding game. Previously duplicated embedded batch L counted once. Other undated batches remain undated.) Tj ET
-.08 .17 .23 rg BT /F1 8.5 Tf 1 0 0 1 20 296 Tm (Through October-November, 13 supplied boxes now reconcile to 51 batting runs and 88 pitching runs allowed, matching the pre-December 5 official totals) Tj ET
-.08 .17 .23 rg BT /F1 8.5 Tf 1 0 0 1 20 284 Tm (exactly. Against the December 5 ladder \(52 RF, 96 RA\), the remaining differences of 1 RF and 8 RA are entirely explained by the outstanding Sunshine) Tj ET
-.08 .17 .23 rg BT /F1 8.5 Tf 1 0 0 1 20 272 Tm (box. Historical PA component inconsistencies remain.) Tj ET
-.08 .17 .23 rg BT /F1 8.5 Tf 1 0 0 1 20 256 Tm (October 27 correction: 17 PA, 16 AB, two singles, one BB and four SO; Hamilton 2.0 IP, 0 H, 1 BB, 3 SO, 0 ER, 29 pitches; Zahariades 2.0 IP, 9 H, 2) Tj ET
-.08 .17 .23 rg BT /F1 8.5 Tf 1 0 0 1 20 244 Tm (BB, 2 SO, 9 R/8 ER, 68 pitches. Appearance order unknown.) Tj ET
-.08 .17 .23 rg BT /F1 8.5 Tf 1 0 0 1 20 228 Tm (Historical PA component inconsistencies: 11 rows. Reported PA preserved; OBP=\(H+BB+HBP\)/\(AB+BB+HBP+SF\); comparable league OBP uses \(H+BB\)/\(AB+BB\).) Tj ET
-.08 .17 .23 rg BT /F1 8.5 Tf 1 0 0 1 20 216 Tm (Historical IP .33/.66 converted to outs; 3.1 interpreted as baseball notation. Only December 5 Sunshine player lines remain needed.) Tj ET
-.08 .17 .23 rg BT /F1 8 Tf 1 0 0 1 20 12 Tm (Melbourne Baseball Club | 2026-27 VSBL Premier 1 First Nine | December 8 preliminary | Page 3) Tj ET
+0.09020 0.21961 0.32941 rg BT /F2 15 Tf 1 0 0 1 30.000 554.276 Tm (STRATEGY, LINEUP & COACHING USAGE) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 30.000 535.976 Tm (1.) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 36.922 535.976 Tm ( Mitchell) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 67.358 535.976 Tm ( Collins) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 94.566 535.976 Tm ( \(.808) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 115.789 535.976 Tm ( OPS,) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 137.933 535.976 Tm ( 9) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 144.855 535.976 Tm ( H) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 153.155 535.976 Tm ( in) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 161.920 535.976 Tm ( 36) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 173.457 535.976 Tm ( PA\);) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 191.908 535.976 Tm ( Harper) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 219.580 535.976 Tm ( Rickard) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 250.016 535.976 Tm ( \(.779) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 271.240 535.976 Tm ( OPS,) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 293.384 535.976 Tm ( 13) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 304.921 535.976 Tm ( H) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 313.221 535.976 Tm ( in) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 321.986 535.976 Tm ( 50) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 333.523 535.976 Tm ( PA\);) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 351.974 535.976 Tm ( Joh) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 367.661 535.976 Tm ( Nakazawa) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 408.712 535.976 Tm ( \(.754) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 429.935 535.976 Tm ( OPS,) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 452.080 535.976 Tm ( 6) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 459.002 535.976 Tm ( H) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 467.302 535.976 Tm ( in) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 476.067 535.976 Tm ( 33) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 487.604 535.976 Tm ( PA\)) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 503.747 535.976 Tm ( lead) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 521.742 535.976 Tm ( qualified) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 554.958 535.976 Tm ( hitters.) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 582.174 535.976 Tm ( Prioritize) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 616.760 535.976 Tm ( quality) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 643.055 535.976 Tm ( strikes) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 669.341 535.976 Tm ( and) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 685.492 535.976 Tm ( avoid) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 707.637 535.976 Tm ( free) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 724.245 535.976 Tm ( bases) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 748.697 535.976 Tm ( ahead) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 774.078 535.976 Tm ( of) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 30.000 523.976 Tm (productive) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 68.288 523.976 Tm ( hitters.) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 30.000 505.976 Tm (2.) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 36.922 505.976 Tm ( Dennis) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 65.059 505.976 Tm ( Neal) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 84.431 505.976 Tm ( \(36.1) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 105.654 505.976 Tm ( IP,) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 118.113 505.976 Tm ( 3.72) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 136.572 505.976 Tm ( ERA,) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 158.252 505.976 Tm ( 2.23) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 176.711 505.976 Tm ( BB/9\);) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 202.084 505.976 Tm ( Mitchell) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 232.520 505.976 Tm ( Zahariades) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 276.344 505.976 Tm ( \(19.0) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 297.567 505.976 Tm ( IP,) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 310.025 505.976 Tm ( 7.58) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 328.485 505.976 Tm ( ERA,) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 350.164 505.976 Tm ( 5.68) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 368.623 505.976 Tm ( BB/9\);) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 393.997 505.976 Tm ( Daniel) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 419.826 505.976 Tm ( Hamilton) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 454.877 505.976 Tm ( \(15.1) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 476.100 505.976 Tm ( IP,) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 488.558 505.976 Tm ( 8.22) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 507.018 505.976 Tm ( ERA,) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 528.697 505.976 Tm ( 4.11) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 547.156 505.976 Tm ( BB/9\)) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 570.222 505.976 Tm ( have) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 590.524 505.976 Tm ( the) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 604.368 505.976 Tm ( most) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 624.662 505.976 Tm ( recorded) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 659.721 505.976 Tm ( innings.) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 690.630 505.976 Tm ( Verify) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 714.152 505.976 Tm ( Tuesday) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 748.290 505.976 Tm ( availability;) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 30.000 493.976 Tm (usage) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 52.609 493.976 Tm ( does) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 72.911 493.976 Tm ( not) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 86.755 493.976 Tm ( establish) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 121.815 493.976 Tm ( a) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 128.737 493.976 Tm ( confirmed) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 167.481 493.976 Tm ( starter.) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 30.000 475.976 Tm (3.) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 36.922 475.976 Tm ( Williamstown) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 87.644 475.976 Tm ( has) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 103.331 475.976 Tm ( 58) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 114.868 475.976 Tm ( walks) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 137.925 475.976 Tm ( and) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 154.077 475.976 Tm ( 10) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 165.614 475.976 Tm ( recorded) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 200.673 475.976 Tm ( steals.) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 226.967 475.976 Tm ( Haruta's) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 259.918 475.976 Tm ( 36.0%) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 285.756 475.976 Tm ( walk) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 304.664 475.976 Tm ( rate) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 321.272 475.976 Tm ( merits) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 346.172 475.976 Tm ( attention.) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 382.625 475.976 Tm ( Limit) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 402.454 475.976 Tm ( free) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 419.062 475.976 Tm ( bases) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 443.514 475.976 Tm ( and) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 459.666 475.976 Tm ( confirm) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 489.181 475.976 Tm ( running) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 519.169 475.976 Tm ( tendencies.) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 30.000 457.976 Tm (4.) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 36.922 457.976 Tm ( Melbourne's) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 84.174 457.976 Tm ( 13-0) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 103.090 457.976 Tm ( Cheltenham) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 150.142 457.976 Tm ( win) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 164.900 457.976 Tm ( featured) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 197.660 457.976 Tm ( seven) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 222.112 457.976 Tm ( walks) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 245.169 457.976 Tm ( and) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 261.321 457.976 Tm ( 12) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 272.858 457.976 Tm ( hits.) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 290.388 457.976 Tm ( Attack) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 315.761 457.976 Tm ( hittable) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 344.827 457.976 Tm ( strikes) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 371.113 457.976 Tm ( from) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 390.021 457.976 Tm ( Neal;) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 411.700 457.976 Tm ( work) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 431.529 457.976 Tm ( counts) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 458.288 457.976 Tm ( against) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 487.355 457.976 Tm ( less) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 504.420 457.976 Tm ( consistent) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 544.094 457.976 Tm ( command.) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 585.145 457.976 Tm ( Preserve) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 620.661 457.976 Tm ( productive) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 661.256 457.976 Tm ( plate) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 681.558 457.976 Tm ( appearances.) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 30.000 439.976 Tm (5.) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 36.922 439.976 Tm ( Review) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 66.437 439.976 Tm ( Perrett's) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 99.388 439.976 Tm ( workload) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 134.904 439.976 Tm ( after) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 153.819 439.976 Tm ( five) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 169.042 439.976 Tm ( hitless) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 194.871 439.976 Tm ( Saturday) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 230.395 439.976 Tm ( innings) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 258.997 439.976 Tm ( and) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 275.149 439.976 Tm ( Smith's) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 304.406 439.976 Tm ( limited) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 330.692 439.976 Tm ( sample.) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 362.058 439.976 Tm ( December) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 402.645 439.976 Tm ( 5) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 409.567 439.976 Tm ( Williamstown) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 460.289 439.976 Tm ( box) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 475.976 439.976 Tm ( may) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 493.962 439.976 Tm ( change) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 523.493 439.976 Tm ( likely) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 544.243 439.976 Tm ( pitcher) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 571.459 439.976 Tm ( availability;) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 614.353 439.976 Tm ( no) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 625.890 439.976 Tm ( fixed) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 645.727 439.976 Tm ( lineup) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 670.179 439.976 Tm ( or) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 679.865 439.976 Tm ( rotation) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 709.853 439.976 Tm ( assignments.) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 30.000 421.976 Tm (6.) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 36.922 421.976 Tm ( Melbourne) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 78.439 421.976 Tm ( is) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 86.739 421.976 Tm ( 0.5) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 100.583 421.976 Tm ( GB) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 114.884 421.976 Tm ( of) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 124.114 421.976 Tm ( eighth) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 149.030 421.976 Tm ( place.) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 173.482 421.976 Tm ( Prioritize) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 208.068 421.976 Tm ( defensive) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 245.900 421.976 Tm ( execution,) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 286.038 421.976 Tm ( run) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 300.339 421.976 Tm ( prevention) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 341.399 421.976 Tm ( and) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 357.551 421.976 Tm ( clean) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 379.696 421.976 Tm ( baserunning.) Tj ET
+0.09020 0.21961 0.32941 rg BT /F2 15 Tf 1 0 0 1 30.000 397.276 Tm (HIGHER-LEVEL PLAYING EXPERIENCE | VERIFIED SOURCES) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 30.000 378.976 Tm (No) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 40.607 378.976 Tm ( higher-level) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 85.809 378.976 Tm ( playing) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 114.411 378.976 Tm ( experience) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 157.314 378.976 Tm ( or) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 167.000 378.976 Tm ( handedness) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 214.526 378.976 Tm ( assigned) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 250.050 378.976 Tm ( without) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 278.651 378.976 Tm ( verified) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 307.710 378.976 Tm ( identity-level) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 356.140 378.976 Tm ( sources.) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 389.813 378.976 Tm ( Home) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 414.257 378.976 Tm ( fixture:) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 441.472 378.976 Tm ( https://mccbaseball.org.au/calendar/fixtures-list/) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 619.068 378.976 Tm ( .) Tj ET
+0.09020 0.21961 0.32941 rg BT /F2 15 Tf 1 0 0 1 30.000 354.276 Tm (DATA QUALITY & REQUIRED NEXT UPDATE) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 30.000 335.976 Tm (13) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 39.230 335.976 Tm ( usable) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 65.989 335.976 Tm ( supplied) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 99.205 335.976 Tm ( game) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 122.271 335.976 Tm ( batches) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 153.645 335.976 Tm ( of) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 162.875 335.976 Tm ( 14) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 174.412 335.976 Tm ( official) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 200.241 335.976 Tm ( games.) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 229.764 335.976 Tm ( October) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 261.595 335.976 Tm ( 27) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 273.132 335.976 Tm ( Sunshine) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 310.042 335.976 Tm ( 0-9) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 324.343 335.976 Tm ( loss:) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 343.715 335.976 Tm ( corrected) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 380.617 335.976 Tm ( box) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 396.304 335.976 Tm ( replaces) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 429.977 335.976 Tm ( excluded) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 465.501 335.976 Tm ( batch) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 488.110 335.976 Tm ( E;) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 498.261 335.976 Tm ( source) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 525.477 335.976 Tm ( dashes) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 554.543 335.976 Tm ( treated) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 582.689 335.976 Tm ( as) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 593.761 335.976 Tm ( zero) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 612.212 335.976 Tm ( for) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 624.205 335.976 Tm ( counting) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 657.887 335.976 Tm ( stats.) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 680.031 335.976 Tm ( November) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 720.618 335.976 Tm ( 28) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 732.155 335.976 Tm ( Waverley) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 769.049 335.976 Tm ( rainout) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 30.000 323.976 Tm (excluded.) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 65.524 323.976 Tm ( December) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 106.111 323.976 Tm ( 5) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 113.033 323.976 Tm ( Sunshine) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 149.943 323.976 Tm ( 1-8) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 164.244 323.976 Tm ( loss) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 181.309 323.976 Tm ( is) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 189.609 323.976 Tm ( included) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 222.826 323.976 Tm ( in) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 231.590 323.976 Tm ( official) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 257.420 323.976 Tm ( standings;) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 297.559 323.976 Tm ( its) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 308.166 323.976 Tm ( individual) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 345.068 323.976 Tm ( box) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 360.755 323.976 Tm ( is) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 369.055 323.976 Tm ( the) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 382.899 323.976 Tm ( only) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 400.429 323.976 Tm ( outstanding) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 445.647 323.976 Tm ( game.) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 471.021 323.976 Tm ( Previously) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 511.608 323.976 Tm ( duplicated) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 551.746 323.976 Tm ( embedded) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 593.271 323.976 Tm ( batch) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 615.880 323.976 Tm ( L) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 622.803 323.976 Tm ( counted) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 654.641 323.976 Tm ( once.) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 677.251 323.976 Tm ( Other) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 700.316 323.976 Tm ( undated) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 732.620 323.976 Tm ( batches) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 763.994 323.976 Tm ( remain) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 30.000 311.976 Tm (undated.) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 30.000 293.976 Tm (Through) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 60.909 293.976 Tm ( October-November,) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 136.091 293.976 Tm ( 13) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 147.628 293.976 Tm ( supplied) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 180.844 293.976 Tm ( boxes) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 205.296 293.976 Tm ( now) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 222.826 293.976 Tm ( reconcile) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 258.341 293.976 Tm ( to) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 267.571 293.976 Tm ( 51) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 279.108 293.976 Tm ( batting) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 306.332 293.976 Tm ( runs) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 324.783 293.976 Tm ( and) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 340.935 293.976 Tm ( 88) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 352.472 293.976 Tm ( pitching) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 383.381 293.976 Tm ( runs) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 401.832 293.976 Tm ( allowed,) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 434.583 293.976 Tm ( matching) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 470.564 293.976 Tm ( the) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 484.408 293.976 Tm ( pre-December) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 539.753 293.976 Tm ( 5) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 546.675 293.976 Tm ( official) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 572.505 293.976 Tm ( totals) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 594.649 293.976 Tm ( exactly.) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 625.093 293.976 Tm ( Against) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 655.081 293.976 Tm ( the) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 668.926 293.976 Tm ( December) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 709.513 293.976 Tm ( 5) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 716.435 293.976 Tm ( ladder) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 741.808 293.976 Tm ( \(52) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 756.109 293.976 Tm ( RF,) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 771.788 293.976 Tm ( 96) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 783.325 293.976 Tm ( RA\),) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 30.000 281.976 Tm (the) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 41.537 281.976 Tm ( remaining) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 80.281 281.976 Tm ( differences) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 123.184 281.976 Tm ( of) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 132.414 281.976 Tm ( 1) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 139.336 281.976 Tm ( RF) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 152.707 281.976 Tm ( and) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 168.859 281.976 Tm ( 8) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 175.781 281.976 Tm ( RA) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 189.617 281.976 Tm ( are) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 203.918 281.976 Tm ( entirely) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 232.977 281.976 Tm ( explained) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 270.808 281.976 Tm ( by) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 281.880 281.976 Tm ( the) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 295.725 281.976 Tm ( outstanding) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 340.943 281.976 Tm ( Sunshine) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 377.853 281.976 Tm ( box.) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 395.847 281.976 Tm ( Historical) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 432.276 281.976 Tm ( PA) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 445.656 281.976 Tm ( component) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 489.023 281.976 Tm ( inconsistencies) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 547.605 281.976 Tm ( remain.) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 30.000 263.976 Tm (October) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 59.523 263.976 Tm ( 27) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 71.060 263.976 Tm ( correction:) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 112.112 263.976 Tm ( 17) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 123.649 263.976 Tm ( PA,) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 139.336 263.976 Tm ( 16) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 150.873 263.976 Tm ( AB,) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 166.560 263.976 Tm ( two) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 181.782 263.976 Tm ( singles,) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 212.227 263.976 Tm ( one) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 228.378 263.976 Tm ( BB) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 241.758 263.976 Tm ( and) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 257.910 263.976 Tm ( four) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 274.518 263.976 Tm ( SO;) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 291.126 263.976 Tm ( Hamilton) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 326.177 263.976 Tm ( 2.0) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 340.022 263.976 Tm ( IP,) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 352.480 263.976 Tm ( 0) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 359.402 263.976 Tm ( H,) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 370.010 263.976 Tm ( 1) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 376.932 263.976 Tm ( BB,) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 392.619 263.976 Tm ( 3) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 399.541 263.976 Tm ( SO,) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 416.149 263.976 Tm ( 0) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 423.071 263.976 Tm ( ER,) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 439.215 263.976 Tm ( 29) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 450.752 263.976 Tm ( pitches;) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 481.661 263.976 Tm ( Zahariades) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 525.485 263.976 Tm ( 2.0) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 539.329 263.976 Tm ( IP,) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 551.788 263.976 Tm ( 9) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 558.710 263.976 Tm ( H,) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 569.317 263.976 Tm ( 2) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 576.240 263.976 Tm ( BB,) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 591.927 263.976 Tm ( 2) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 598.849 263.976 Tm ( SO,) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 615.457 263.976 Tm ( 9) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 622.379 263.976 Tm ( R/8) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 637.601 263.976 Tm ( ER,) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 653.745 263.976 Tm ( 68) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 665.282 263.976 Tm ( pitches.) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 696.191 263.976 Tm ( Appearance) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 743.252 263.976 Tm ( order) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 764.932 263.976 Tm ( unknown.) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 30.000 245.976 Tm (Historical) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 64.121 245.976 Tm ( PA) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 77.501 245.976 Tm ( component) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 120.868 245.976 Tm ( inconsistencies:) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 181.757 245.976 Tm ( 11) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 193.294 245.976 Tm ( rows.) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 215.430 245.976 Tm ( Reported) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 251.876 245.976 Tm ( PA) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 265.255 245.976 Tm ( preserved;) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 306.772 245.976 Tm ( OBP=\(H+BB+HBP\)/\(AB+BB+HBP+SF\);) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 455.309 245.976 Tm ( comparable) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 500.975 245.976 Tm ( league) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 528.199 245.976 Tm ( OBP) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 548.036 245.976 Tm ( uses) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 567.873 245.976 Tm ( \(H+BB\)/\(AB+BB\).) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 634.755 245.976 Tm ( Historical) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 671.183 245.976 Tm ( IP) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 681.334 245.976 Tm ( .33/.66) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 709.023 245.976 Tm ( converted) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 747.776 245.976 Tm ( to) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 757.005 245.976 Tm ( outs;) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 777.307 245.976 Tm ( 3.1) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 30.000 233.976 Tm (interpreted) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 69.674 233.976 Tm ( as) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 80.746 233.976 Tm ( baseball) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 113.963 233.976 Tm ( notation.) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 148.109 233.976 Tm ( Only) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 167.481 233.976 Tm ( December) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 208.068 233.976 Tm ( 5) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 214.990 233.976 Tm ( Sunshine) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 251.900 233.976 Tm ( player) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 276.809 233.976 Tm ( lines) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 296.181 233.976 Tm ( remain) Tj ET
+0 0 0 rg BT /F1 8.3 Tf 1 0 0 1 323.853 233.976 Tm ( needed.) Tj ET
 endstream
 endobj
 xref
@@ -755,15 +1544,15 @@ xref
 0000000009 00000 n 
 0000000058 00000 n 
 0000000127 00000 n 
-0000000264 00000 n 
-0000000401 00000 n 
-0000000539 00000 n 
-0000000609 00000 n 
-0000000684 00000 n 
-0000028833 00000 n 
-0000041634 00000 n 
+0000000275 00000 n 
+0000000423 00000 n 
+0000000572 00000 n 
+0000000642 00000 n 
+0000000717 00000 n 
+0000040217 00000 n 
+0000069458 00000 n 
 trailer
 << /Size 11 /Root 1 0 R >>
 startxref
-45870
+95010
 %%EOF

@@ -651,7 +651,7 @@
       "rawPath": "data/williamstown_game_batches_dec08_2026.json",
       "lastCompiled": "2026-12-05",
       "missing": "December 5 Sunshine individual box only",
-      "battingTeamScoutingRead": "Below Average",
+      "battingTeamScoutingRead": "Weak",
       "pitchingTeamScoutingRead": "Average",
       "sourceCaveat": "13 usable supplied game batches of 14 official games. October 27 Sunshine 0-9 loss: corrected box replaces excluded batch E; source dashes treated as zero for counting stats. November 28 Waverley rainout excluded. December 5 Sunshine 1-8 loss is included in official standings; its individual box is the only outstanding game. Previously duplicated embedded batch L counted once. Other undated batches remain undated. Through October-November, 13 supplied boxes now reconcile to 51 batting runs and 88 pitching runs allowed, matching the pre-December 5 official totals exactly. Against the December 5 ladder (52 RF, 96 RA), the remaining differences of 1 RF and 8 RA are entirely explained by the outstanding Sunshine box. Historical PA component inconsistencies remain.",
       "battingQualificationPA": 10,
@@ -7060,7 +7060,7 @@
         "OPS": ".628",
         "ISO": ".057",
         "BB%": "13.7%",
-        "Scouting Read": "Below Average",
+        "Scouting Read": "Weak",
         "Team Total": true,
         "Source": "13 usable distinct supplied game batches / 14 official; October 27 Sunshine corrected box included once; December 5 Sunshine box missing; historical PA discrepancies retained"
       }
