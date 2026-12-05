@@ -1,73 +1,74 @@
 MELBOURNE vs WILLIAMSTOWN | ADVANCE SCOUTING
 Tuesday 8 December 2026 | Melbourne HOME | Surrey Park Arthur Field | PRELIMINARY
-Official December 5 ladder: Williamstown 14th (3–11–0, 14 games, 52 RF, 96 RA, -44 RD); Melbourne 9th (6–7–1, 14 games, 83 RF, 99 RA, -16 RD), 0.5 GB of Blackburn. Melbourne won the October 24 meeting 8–4.
-12 usable batches of 14 official games. The November 28 Waverley rainout does not count. December 5 Sunshine individual box missing; official ladder deltas show Sunshine won 8–1 (not Williamstown). One additional supplied batch (E) is corrupted: all hitters listed with H=AB, many hits have no hit-type breakdown, and no credible pitching line. Exclude E pending corrected source. The Aoi Nakaza through Zack Hurstfield block embedded in Samuel Reale's row in H is duplicated in standalone batch L; count L once. H retains Reale's separate structured numeric row. No fixture dates assigned to undated batches.
-Usable batting R 51 vs official RF 52 (-1); pitcher R 79 vs official RA 96 (-17). Before December 5: official RF 51 / RA 88; usable boxes differ by 0 RF and -9 RA. Preserve discrepancies; do not manufacture corrections.
+Official December 5 ladder: Williamstown 14th (3-11-0, 14 games, 52 RF, 96 RA, -44 RD); Melbourne 9th (6-7-1, 14 games, 83 RF, 99 RA, -16 RD), 0.5 GB of Blackburn. Melbourne won the October 24 meeting 8-4.
+13 usable supplied game batches of 14 official games. October 27 Sunshine 0-9 loss: corrected box replaces excluded batch E; source dashes treated as zero for counting stats. November 28 Waverley rainout excluded. December 5 Sunshine 1-8 loss is included in official standings; its individual box is the only outstanding game. Previously duplicated embedded batch L counted once. Other undated batches remain undated.
+Through October-November, 13 supplied boxes now reconcile to 51 batting runs and 88 pitching runs allowed, matching the pre-December 5 official totals exactly. Against the December 5 ladder (52 RF, 96 RA), the remaining differences of 1 RF and 8 RA are entirely explained by the outstanding Sunshine box. Historical PA component inconsistencies remain.
 
 TEAM TENDENCIES & MATCHUP
-Williamstown scores 3.71 and allows 6.86 runs per official game. Batting BELOW AVERAGE: sample .232 AVG, .351 OBP, .292 SLG, .643 OPS; comparable H+BB OPS .637 vs pooled .775. Pitching AVERAGE: 5.76 ERA, 1.66 WHIP, 3.13 BB/9 vs pooled 6.28, 1.77, 4.84. Pooled 12-team uploaded sample, not complete league player statistics.
-Batting in 12 usable boxes: 406 PA, 332 AB, 77 H, 17 doubles, 0 triples, 1 HR, 57 BB, 6 HBP, 113 SO and 10 recorded steals.
-Pitching in 12 usable boxes: 89.0 IP, 117 H, 31 BB, 69 SO, 57 ER, 1462 total pitches (16.43/IP).
+Williamstown scores 3.71 and allows 6.86 runs per official game. Batting BELOW AVERAGE: sample .227 AVG, .344 OBP, .284 SLG, .628 OPS; comparable OPS .622 vs pooled .772. Pitching AVERAGE: 6.29 ERA, 1.72 WHIP, 3.29 BB/9 vs pooled 6.34, 1.77, 4.85. Pooled 12-team uploaded sample, not complete league player stats.
+Batting in 13 usable boxes: 423 PA, 348 AB, 79 H, 17 doubles, 0 triples, 1 HR, 58 BB, 6 HBP, 117 SO and 10 recorded steals.
+Pitching in 13 usable boxes: 93.0 IP, 126 H, 34 BB, 74 SO, 65 ER, 1559 total pitches (16.76/IP).
 
-BATTING | 12 SUPPLIED USABLE GAME BATCHES / 14 OFFICIAL / OPS - HIGH TO LOW
+BATTING | 13 SUPPLIED GAME BATCHES / 14 OFFICIAL / OPS - HIGH TO LOW
 Player | Bats | PA | AB | R | H | 1B | 2B | 3B | HR | RBI | BB | HBP | SO | SB | AVG | OBP | SLG | OPS | ISO | BB% | Scouting Read
-Mitchell Collins |  | 34 | 27 | 3 | 9 | 7 | 2 | 0 | 0 | 2 | 5 | 1 | 6 | 3 | .333 | .455 | .407 | .862 | .074 | 14.7% | CAUTION
-Harper Rickard |  | 48 | 42 | 6 | 13 | 7 | 6 | 0 | 0 | 11 | 4 | 0 | 12 | 0 | .310 | .362 | .452 | .814 | .143 | 8.3% | CAUTION
+Mitchell Collins |  | 36 | 29 | 3 | 9 | 7 | 2 | 0 | 0 | 2 | 5 | 1 | 6 | 3 | .310 | .429 | .379 | .808 | .069 | 13.9% | CAUTION
+Harper Rickard |  | 50 | 44 | 6 | 13 | 7 | 6 | 0 | 0 | 11 | 4 | 0 | 13 | 0 | .295 | .347 | .432 | .779 | .136 | 8.0% | CAUTION
 Joh Nakazawa |  | 33 | 23 | 5 | 6 | 4 | 2 | 0 | 0 | 5 | 7 | 0 | 3 | 0 | .261 | .406 | .348 | .754 | .087 | 21.2% | CAUTION
-Rudy Haruta |  | 24 | 14 | 4 | 3 | 3 | 0 | 0 | 0 | 1 | 9 | 0 | 5 | 0 | .214 | .522 | .214 | .736 | .000 | 37.5% | CAUTION
-Hiroshi Narasaki |  | 45 | 35 | 8 | 9 | 7 | 2 | 0 | 0 | 3 | 7 | 2 | 12 | 2 | .257 | .400 | .314 | .714 | .057 | 15.6% | CAUTION
-Daniel Hamilton |  | 26 | 23 | 3 | 6 | 5 | 1 | 0 | 0 | 5 | 3 | 0 | 12 | 0 | .261 | .346 | .304 | .651 | .043 | 11.5% | ATTACK
-Samuel Reale |  | 37 | 33 | 5 | 7 | 4 | 2 | 0 | 1 | 7 | 3 | 0 | 11 | 0 | .212 | .278 | .364 | .641 | .152 | 8.1% | ATTACK
-Dennis Neal |  | 35 | 32 | 3 | 9 | 8 | 1 | 0 | 0 | 2 | 2 | 0 | 12 | 0 | .281 | .324 | .313 | .636 | .031 | 5.7% | ATTACK
+Hiroshi Narasaki |  | 47 | 37 | 8 | 10 | 8 | 2 | 0 | 0 | 3 | 7 | 2 | 12 | 2 | .270 | .404 | .324 | .729 | .054 | 14.9% | CAUTION
+Rudy Haruta |  | 25 | 15 | 4 | 3 | 3 | 0 | 0 | 0 | 1 | 9 | 0 | 6 | 0 | .200 | .500 | .200 | .700 | .000 | 36.0% | CAUTION
+Daniel Hamilton |  | 28 | 25 | 3 | 7 | 6 | 1 | 0 | 0 | 5 | 3 | 0 | 12 | 0 | .280 | .357 | .320 | .677 | .040 | 10.7% | ATTACK
 Daniel Chircop |  | 23 | 17 | 3 | 3 | 2 | 1 | 0 | 0 | 3 | 6 | 0 | 8 | 0 | .176 | .391 | .235 | .627 | .059 | 26.1% | ATTACK
+Samuel Reale |  | 39 | 35 | 5 | 7 | 4 | 2 | 0 | 1 | 7 | 3 | 0 | 12 | 0 | .200 | .263 | .343 | .606 | .143 | 7.7% | ATTACK
+Dennis Neal |  | 37 | 34 | 3 | 9 | 8 | 1 | 0 | 0 | 2 | 2 | 0 | 12 | 0 | .265 | .306 | .294 | .600 | .029 | 5.4% | ATTACK
 Aoi Nakaza |  | 15 | 12 | 1 | 2 | 2 | 0 | 0 | 0 | 1 | 2 | 1 | 4 | 1 | .167 | .333 | .167 | .500 | .000 | 13.3% | ATTACK
-Mitchell Zahariades |  | 30 | 24 | 4 | 4 | 4 | 0 | 0 | 0 | 3 | 3 | 2 | 7 | 3 | .167 | .310 | .167 | .477 | .000 | 10.0% | ATTACK
-Lucas Joel |  | 9 | 7 | 1 | 1 | 1 | 0 | 0 | 0 | 1 | 2 | 0 | 3 | 0 | .143* | .333 | .143 | .476 | .000 | 22.2% | LIMITED
+Mitchell Zahariades |  | 31 | 25 | 4 | 4 | 4 | 0 | 0 | 0 | 3 | 3 | 2 | 7 | 3 | .160 | .300 | .160 | .460 | .000 | 9.7% | ATTACK
+Lucas Joel |  | 10 | 8 | 1 | 1 | 1 | 0 | 0 | 0 | 1 | 2 | 0 | 3 | 0 | .125 | .300 | .125 | .425 | .000 | 20.0% | ATTACK
 Jai Diblasi |  | 22 | 21 | 4 | 4 | 4 | 0 | 0 | 0 | 1 | 1 | 0 | 9 | 1 | .190 | .227 | .190 | .418 | .000 | 4.5% | ATTACK
 Austin Caulfield |  | 3 | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 0 | 2 | 0 | .000* | .333 | .000 | .333 | .000 | 33.3% | LIMITED
-Matthew Irwin |  | 8 | 6 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 2 | 0 | 2 | 0 | .000* | .250 | .000 | .250 | .000 | 25.0% | LIMITED
+Matthew Irwin |  | 10 | 7 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 3 | 0 | 3 | 0 | .000 | .300 | .000 | .300 | .000 | 30.0% | ATTACK
 Jason Mcdonald |  | 9 | 9 | 0 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 0 | .111* | .111 | .111 | .222 | .000 | 0.0% | LIMITED
 Christopher Woodney |  | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | .000* | .000 | .000 | .000 | .000 | 0.0% | LIMITED
 Oliver Bergin |  | 2 | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 2 | 0 | .000* | .000 | .000 | .000 | .000 | 0.0% | LIMITED
 Zack Hurstfield |  | 2 | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 2 | 0 | .000* | .000 | .000 | .000 | .000 | 0.0% | LIMITED
-TEAM TOTAL |  | 406 | 332 | 51 | 77 | 59 | 17 | 0 | 1 | 45 | 57 | 6 | 113 | 10 | .232 | .351 | .292 | .643 | .060 | 14.0% | Below Average
+TEAM TOTAL |  | 423 | 348 | 51 | 79 | 61 | 17 | 0 | 1 | 45 | 58 | 6 | 117 | 10 | .227 | .344 | .284 | .628 | .057 | 13.7% | Below Average
 * AVG qualification: 10 PA. All batters OPS high-to-low; team total last. Unknown handedness blank.
 
 PITCHING | IDENTIFIED APPEARANCES
 QUALIFIED PITCHERS | ERA
 Player | Throws | IP | H | R | ER | BB | HBP | SO | ERA | WHIP | K/9 | BB/9 | Scouting Read
 Dennis Neal |  | 36.1 | 46 | 24 | 15 | 9 | 7 | 32 | 3.72 | 1.51 | 7.93 | 2.23 | STRONG
-Mitchell Zahariades |  | 17.0 | 28 | 19 | 8 | 10 | 4 | 9 | 4.24 | 2.24 | 4.76 | 5.29 | ATTACK
 Aoi Nakaza |  | 11.0 | 15 | 8 | 8 | 0 | 0 | 10 | 6.55 | 1.36 | 8.18 | 0.00 | ATTACK
+Mitchell Zahariades |  | 19.0 | 37 | 28 | 16 | 12 | 4 | 11 | 7.58 | 2.58 | 5.21 | 5.68 | ATTACK
+Daniel Hamilton |  | 15.1 | 18 | 15 | 14 | 7 | 2 | 16 | 8.22 | 1.63 | 9.39 | 4.11 | ATTACK
 Samuel Reale |  | 10.0 | 7 | 11 | 10 | 6 | 4 | 5 | 9.00 | 1.30 | 4.50 | 5.40 | ATTACK
-Daniel Hamilton |  | 13.1 | 18 | 15 | 14 | 6 | 2 | 13 | 9.45 | 1.80 | 8.78 | 4.05 | ATTACK
 
 NON-QUALIFIED PITCHERS | ERA
 Player | Throws | IP | H | R | ER | BB | HBP | SO | ERA | WHIP | K/9 | BB/9 | Scouting Read
 Daniel Chircop |  | 1.1 | 3 | 2 | 2 | 0 | 0 | 0 | 13.50* | 2.25 | 0.00 | 0.00 | LIMITED
-Player | Throws | IP | H | R | ER | BB | HBP | SO | ERA | WHIP | K/9 | BB/9 | Scouting Read
-TEAM TOTAL |  | 89.0 | 117 | 79 | 57 | 31 | 17 | 69 | 5.76 | 1.66 | 6.98 | 3.13 | Average
+TEAM TOTAL |  | 93.0 | 126 | 88 | 65 | 34 | 17 | 74 | 6.29 | 1.72 | 7.16 | 3.29 | Average
 * ERA qualification: 14 outs (4.2 IP). Only AVG/ERA carry qualification asterisks.
 
 STRATEGY, LINEUP & COACHING USAGE
-1. Mitchell Collins (.862 OPS, 9 H in 34 PA); Harper Rickard (.814 OPS, 13 H in 48 PA); Joh Nakazawa (.754 OPS, 6 H in 33 PA) are the leading qualified bats by OPS. Prioritize quality strikes and avoid free bases ahead of productive hitters.
+1. Mitchell Collins (.808 OPS, 9 H in 36 PA); Harper Rickard (.779 OPS, 13 H in 50 PA); Joh Nakazawa (.754 OPS, 6 H in 33 PA) lead qualified hitters. Prioritize quality strikes and avoid free bases ahead of productive hitters.
 
-2. Dennis Neal (36.1 IP, 3.72 ERA, 2.23 BB/9); Mitchell Zahariades (17.0 IP, 4.24 ERA, 5.29 BB/9); Daniel Hamilton (13.1 IP, 9.45 ERA, 4.05 BB/9) have the most recorded innings. Their usage is not evidence of a confirmed Tuesday starter. Review workload and availability.
+2. Dennis Neal (36.1 IP, 3.72 ERA, 2.23 BB/9); Mitchell Zahariades (19.0 IP, 7.58 ERA, 5.68 BB/9); Daniel Hamilton (15.1 IP, 8.22 ERA, 4.11 BB/9) have the most recorded innings. Verify Tuesday availability; usage does not establish a confirmed starter.
 
-3. Williamstown's sample contains 57 walks and 10 steals; avoid unnecessary free bases, confirm catcher/pitcher running tendencies and take extra bases selectively. Do not infer swing or pitch-location patterns from box scores.
+3. Williamstown has 58 walks and 10 recorded steals. Haruta's 36.0% walk rate merits attention. Limit free bases and confirm running tendencies.
 
-4. Melbourne's 13–0 Cheltenham win featured seven walks and 12 hits. Retain selective aggression against strike throwers; work counts against high-walk options. Preserve productive plate appearances rather than giving away outs.
+4. Melbourne's 13-0 Cheltenham win featured seven walks and 12 hits. Attack hittable strikes from Neal; work counts against less consistent command. Preserve productive plate appearances.
 
-5. Melbourne's five hitless Perrett innings on Saturday and limited Smith sample warrant review of rest and Tuesday availability. No automatic rotation or lineup assignment. Williamstown's December 5 box may change likely pitcher availability.
+5. Review Perrett's workload after five hitless Saturday innings and Smith's limited sample. December 5 Williamstown box may change likely pitcher availability; no fixed lineup or rotation assignments.
 
-6. Melbourne is only 0.5 GB of eighth place. Prioritize run prevention, defensive execution and clean baserunning while leveraging the home matchup.
+6. Melbourne is 0.5 GB of eighth place. Prioritize defensive execution, run prevention and clean baserunning.
 
 HIGHER-LEVEL PLAYING EXPERIENCE | VERIFIED SOURCES
-Higher-level experience: no professional, collegiate or national-team history or handedness assigned without verified identity-level sources. Club fixture confirms Melbourne home December 8: https://mccbaseball.org.au/calendar/fixtures-list/ .
+No higher-level playing experience or handedness assigned without verified identity-level sources. Home fixture: https://mccbaseball.org.au/calendar/fixtures-list/ .
 
 DATA QUALITY & REQUIRED NEXT UPDATE
-12 usable batches of 14 official games. The November 28 Waverley rainout does not count. December 5 Sunshine individual box missing; official ladder deltas show Sunshine won 8–1 (not Williamstown). One additional supplied batch (E) is corrupted: all hitters listed with H=AB, many hits have no hit-type breakdown, and no credible pitching line. Exclude E pending corrected source. The Aoi Nakaza through Zack Hurstfield block embedded in Samuel Reale's row in H is duplicated in standalone batch L; count L once. H retains Reale's separate structured numeric row. No fixture dates assigned to undated batches.
+13 usable supplied game batches of 14 official games. October 27 Sunshine 0-9 loss: corrected box replaces excluded batch E; source dashes treated as zero for counting stats. November 28 Waverley rainout excluded. December 5 Sunshine 1-8 loss is included in official standings; its individual box is the only outstanding game. Previously duplicated embedded batch L counted once. Other undated batches remain undated.
 
-Usable batting R 51 vs official RF 52 (-1); pitcher R 79 vs official RA 96 (-17). Before December 5: official RF 51 / RA 88; usable boxes differ by 0 RF and -9 RA. Preserve discrepancies; do not manufacture corrections.
+Through October-November, 13 supplied boxes now reconcile to 51 batting runs and 88 pitching runs allowed, matching the pre-December 5 official totals exactly. Against the December 5 ladder (52 RF, 96 RA), the remaining differences of 1 RF and 8 RA are entirely explained by the outstanding Sunshine box. Historical PA component inconsistencies remain.
 
-PA component inconsistencies: 11 rows. Reported PA preserved; OBP=(H+BB+HBP)/(AB+BB+HBP+SF); comparable league OBP uses H+BB over AB+BB. IP .33/.66 converted to outs; source 3.1 interpreted as baseball notation (3 IP + 1 out). Two missing boxes by coverage, one being unusable rather than absent. Full corrected box E and December 5 Sunshine player lines needed.
+October 27 correction: 17 PA, 16 AB, two singles, one BB and four SO; Hamilton 2.0 IP, 0 H, 1 BB, 3 SO, 0 ER, 29 pitches; Zahariades 2.0 IP, 9 H, 2 BB, 2 SO, 9 R/8 ER, 68 pitches. Appearance order unknown.
+
+Historical PA component inconsistencies: 11 rows. Reported PA preserved; OBP=(H+BB+HBP)/(AB+BB+HBP+SF); comparable league OBP uses (H+BB)/(AB+BB). Historical IP .33/.66 converted to outs; 3.1 interpreted as baseball notation. Only December 5 Sunshine player lines remain needed.

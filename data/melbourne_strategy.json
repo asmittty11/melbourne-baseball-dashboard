@@ -210,10 +210,10 @@
     },
     {
       "team": "Williamstown",
-      "pitches": 1462,
-      "outs": 267,
-      "games": 12,
-      "note": "12 usable batches; duplicate removed, corrupt batch excluded; mixed 3.1 IP notation interpreted as baseball innings",
+      "pitches": 1559,
+      "outs": 279,
+      "games": 13,
+      "note": "13 usable batches including corrected October 27 Sunshine game; duplicate removed; December 5 box pending",
       "source": "data/williamstown_game_batches_dec08_2026.json"
     }
   ],
