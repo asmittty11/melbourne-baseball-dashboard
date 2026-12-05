@@ -34,8 +34,8 @@ function sub(s){ensure(36);para(s,{allBold:true,gap:6})}
 const ls=report.split("\n").filter(Boolean);
 const ti=ls.indexOf("TEAM TENDENCIES & MATCHUP"),bi=ls.findIndex(s=>s.startsWith("BATTING |")),si=ls.indexOf("STRATEGY, LINEUP & COACHING USAGE");
 heading(ls[0]);para(ls[1],{allBold:true});
-para("Official December 5 ladder snapshot: "+ls[2].replace(/^Official December 5 ladder:\s*/,""),{label:"Official December 5 ladder snapshot:"});
-para("Source coverage: "+ls[3],{label:"Source coverage:"});para("Sample reconciliation: "+ls[4],{label:"Sample reconciliation:"});
+para(ls[2],{label:ls[2].includes(":")?ls[2].split(":")[0]+":":""});
+para(ls[3].replace(/^Source coverage:\s*/,"Source coverage: ").replace(/^(?!Source coverage:)/,"Source coverage: "),{label:"Source coverage:"});para(ls[4].replace(/^Sample reconciliation:\s*/,"Sample reconciliation: ").replace(/^(?!Sample reconciliation:)/,"Sample reconciliation: "),{label:"Sample reconciliation:"});
 heading(ls[ti]);for(const s of ls.slice(ti+1,bi)){const label=s.startsWith("Batting in")||s.startsWith("Pitching in")?s.split(":")[0]+":":"";para(s,{label})}
 heading(ls[bi]);let count=Math.min(batting.length,Math.floor((bottom-y-19)/20));if(count<1){page();count=Math.min(batting.length,Math.floor((bottom-y-19)/20))}table(bc,batting.slice(0,count),bw);let rest=batting.slice(count);
 if(rest.length){page();while(rest.length){let n=Math.min(rest.length,Math.floor((bottom-y-19)/20));table(bc,rest.slice(0,n),bw);rest=rest.slice(n);if(rest.length)page()}}
