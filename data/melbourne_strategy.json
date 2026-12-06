@@ -1,8 +1,8 @@
 {
   "asOf": "2026-12-05",
   "fixtureSource": "https://mccbaseball.org.au/calendar/fixtures-list/",
-  "resultSource": "User-supplied official December 5 ladder and Melbourne game boxes; historical fixture dates retained.",
-  "officialLadderSource": "data/official_ladder_20261205.json",
+  "resultSource": "User-supplied official December 6 ladder and Melbourne game boxes; historical fixture dates retained.",
+  "officialLadderSource": "data/official_ladder_20261206.json",
   "gamePolicy": "Append one unique completed Melbourne game per fixture; update existing game when its player box arrives, never add another result. Rainouts excluded. Null or absent pitch counts are not zeros. Matched opponent pitches faced require opponent pitching totals from that exact game and opposing batter PA from Melbourne's same game. Pitchers' Pitches/TP(P) is total pitches; do not infer strike percentages from ambiguous fields. Day and venue come from club fixtures; no causal inference.",
   "games": [
     {

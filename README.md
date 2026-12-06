@@ -9,7 +9,7 @@ A public-facing dashboard for exploring player performance, team tendencies, opp
 
 ## The Project at a Glance
 
-| Season snapshot | December 5, 2026 (official full-league ladder) |
+| Season snapshot | December 6, 2026 (official full-league ladder) |
 | :--- | :--- |
 | **Melbourne official record** | **6–7–1**, **9th place**, 83 runs for / 99 against (−16); 13–0 win vs Cheltenham included |
 | **Completed Melbourne games** | 14 |
@@ -44,7 +44,7 @@ All interactive data remains on the site; the README is an orientation page, not
 
 Game-level player statistics are compiled from supplied GameDay scoring records; official league standings are maintained as separately dated snapshots. The central structured source is **[`data/league_stats.json`](data/league_stats.json)**, with report PDFs in [`reports/`](reports/) and text versions in [`text_reports/`](text_reports/).
 
-Melbourne defeated Cheltenham 13–0 at home (Surrey Park Arthur Field) on December 5 and now stands at **6–7–1 (14 completed games)** with **14 supplied player-stat batches**. The supplied December 5 official ladder confirms ninth place, 0.5 GB of Blackburn for the last playoff spot. Both clubs' December 1 Fitzroy matchup statistics have been supplied. The published Fitzroy opponent cumulative table and archived pregame report still reflect their earlier 11-batch sample; the newly supplied Fitzroy statistics are not yet reflected in that table. The November 28 Werribee rainout did not count as a game, and the separate Fitzroy November 28 fixture remains unconfirmed. [December 5 ladder/player-data update](text_reports/Melbourne_Ladder_Update_2026-12-05.md); [archived November 29 update](text_reports/Melbourne_Ladder_Update_2026-11-29.md).
+Melbourne defeated Cheltenham 13–0 at home (Surrey Park Arthur Field) on December 5 and now stands at **6–7–1 (14 completed games)** with **14 supplied player-stat batches**. The supplied December 6 official ladder confirms ninth place, 0.5 GB of Blackburn for the last playoff spot. Both clubs' December 1 Fitzroy matchup statistics have been supplied. The published Fitzroy opponent cumulative table and archived pregame report still reflect their earlier 11-batch sample; the newly supplied Fitzroy statistics are not yet reflected in that table. The November 28 Werribee rainout did not count as a game, and the separate Fitzroy November 28 fixture remains unconfirmed. [December 6 ladder update](text_reports/Melbourne_Ladder_Update_2026-12-06.md); [archived November 29 update](text_reports/Melbourne_Ladder_Update_2026-11-29.md).
 
 The dashboard is **not** a live GameDay synchronization or an authoritative replacement for the VSBL's official records. Player-level game coverage often trails the official ladder until the game's box scores are published. Missing or unverified statistics remain blank or explicitly flagged, rather than treated as zero.
 
@@ -80,7 +80,7 @@ The normal sequence is:
 
 - [Dashboard website](index.html)
 - [Structured season/scouting data](data/league_stats.json)
-- [Current December 5 league ladder snapshot](data/official_ladder_20261205.json)
+- [Current December 6 league ladder snapshot](data/official_ladder_20261206.json)
 - [Archived November 29 league ladder snapshot](data/official_ladder_20261129.json)
 - [Archived November 24 league ladder snapshot](data/official_ladder_20261124.json)
 - [November 24 Melbourne–Malvern player scorebook](data/melbourne_malvern_game12_20261124.json)
@@ -99,7 +99,7 @@ Melbourne Baseball Club receives recurring performance and opponent analysis fro
 
 **[Open the Dashboard](https://asmittty11.github.io/melbourne-baseball-dashboard/)** · **[See More SQL & Analytics Projects](https://github.com/asmittty11/baseball-analytics-portfolio)**
 
-<sub>Last README refresh: December 5, 2026. The published dashboard and latest dated source files should be consulted for newer results as the season progresses.</sub>
+<sub>Last README refresh: December 6, 2026. The published dashboard and latest dated source files should be consulted for newer results as the season progresses.</sub>
 
 Williamstown December 8 preliminary scouting: [PDF](reports/Melbourne_vs_Williamstown_Advance_Scouting_Preliminary_Dec08_2026.pdf), [searchable text](text_reports/Melbourne_vs_Williamstown_Advance_Scouting_Preliminary_Dec08_2026.txt), [usable game batches](data/williamstown_game_batches_dec08_2026.json). 13 usable supplied game batches of 14 official games. October 27 Sunshine 0-9 loss: corrected box replaces excluded batch E; source dashes treated as zero for counting stats. November 28 Waverley rainout excluded. December 5 Sunshine 1-8 loss is included in official standings; its individual box is the only outstanding game. Previously duplicated embedded batch L counted once. Other undated batches remain undated. Through October-November, 13 supplied boxes now reconcile to 51 batting runs and 88 pitching runs allowed, matching the pre-December 5 official totals exactly. Against the December 5 ladder (52 RF, 96 RA), the remaining differences of 1 RF and 8 RA are entirely explained by the outstanding Sunshine box. Historical PA component inconsistencies remain.
 
