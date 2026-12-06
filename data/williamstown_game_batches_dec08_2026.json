@@ -3626,6 +3626,309 @@
         "outs": 15,
         "TP": 102
       }
+    },
+    {
+      "id": "N",
+      "date": "2026-12-05",
+      "opponent": "Sunshine",
+      "source": "User supplied December 5 Williamstown GameDay player box",
+      "rows": [
+        {
+          "Player": "Aoi Nakaza",
+          "batting": {
+            "PA": 4,
+            "AB": 4,
+            "R": 0,
+            "H": 1,
+            "1B": 1,
+            "2B": 0,
+            "3B": 0,
+            "HR": 0,
+            "RBI": 0,
+            "SAC": 0,
+            "SF": 0,
+            "BB": 0,
+            "HBP": 0,
+            "CI": 0,
+            "SO": 0,
+            "SB": 0,
+            "CS": 0
+          },
+          "pitching": {
+            "IP": 2.66,
+            "H": 4,
+            "SO": 4,
+            "BB": 0,
+            "HBP": 0,
+            "R": 2,
+            "ER": 2,
+            "TP": 60
+          }
+        },
+        {
+          "Player": "Daniel Hamilton",
+          "batting": {
+            "PA": 4,
+            "AB": 4,
+            "R": 0,
+            "H": 1,
+            "1B": 1,
+            "2B": 0,
+            "3B": 0,
+            "HR": 0,
+            "RBI": 0,
+            "SAC": 0,
+            "SF": 0,
+            "BB": 0,
+            "HBP": 0,
+            "CI": 0,
+            "SO": 2,
+            "SB": 0,
+            "CS": 0
+          },
+          "pitching": {
+            "IP": 1,
+            "H": 1,
+            "SO": 0,
+            "BB": 1,
+            "HBP": 1,
+            "R": 0,
+            "ER": 0,
+            "TP": 17
+          }
+        },
+        {
+          "Player": "Dennis Neal",
+          "batting": {
+            "PA": 1,
+            "AB": 1,
+            "R": 1,
+            "H": 0,
+            "1B": 0,
+            "2B": 0,
+            "3B": 0,
+            "HR": 0,
+            "RBI": 0,
+            "SAC": 0,
+            "SF": 0,
+            "BB": 0,
+            "HBP": 0,
+            "CI": 0,
+            "SO": 0,
+            "SB": 0,
+            "CS": 0
+          },
+          "pitching": {
+            "IP": 4.33,
+            "H": 8,
+            "SO": 1,
+            "BB": 1,
+            "HBP": 0,
+            "R": 6,
+            "ER": 6,
+            "TP": 59
+          }
+        },
+        {
+          "Player": "Harper Rickard",
+          "batting": {
+            "PA": 4,
+            "AB": 3,
+            "R": 0,
+            "H": 0,
+            "1B": 0,
+            "2B": 0,
+            "3B": 0,
+            "HR": 0,
+            "RBI": 0,
+            "SAC": 0,
+            "SF": 0,
+            "BB": 1,
+            "HBP": 0,
+            "CI": 0,
+            "SO": 0,
+            "SB": 0,
+            "CS": 0
+          },
+          "pitching": null
+        },
+        {
+          "Player": "Hiroshi Narasaki",
+          "batting": {
+            "PA": 4,
+            "AB": 3,
+            "R": 0,
+            "H": 2,
+            "1B": 2,
+            "2B": 0,
+            "3B": 0,
+            "HR": 0,
+            "RBI": 1,
+            "SAC": 0,
+            "SF": 0,
+            "BB": 0,
+            "HBP": 1,
+            "CI": 0,
+            "SO": 0,
+            "SB": 0,
+            "CS": 0
+          },
+          "pitching": null
+        },
+        {
+          "Player": "Joh Nakazawa",
+          "batting": {
+            "PA": 4,
+            "AB": 4,
+            "R": 0,
+            "H": 0,
+            "1B": 0,
+            "2B": 0,
+            "3B": 0,
+            "HR": 0,
+            "RBI": 0,
+            "SAC": 0,
+            "SF": 0,
+            "BB": 0,
+            "HBP": 0,
+            "CI": 0,
+            "SO": 1,
+            "SB": 0,
+            "CS": 0
+          },
+          "pitching": null
+        },
+        {
+          "Player": "Lucas Joel",
+          "batting": {
+            "PA": 3,
+            "AB": 3,
+            "R": 0,
+            "H": 1,
+            "1B": 1,
+            "2B": 0,
+            "3B": 0,
+            "HR": 0,
+            "RBI": 0,
+            "SAC": 0,
+            "SF": 0,
+            "BB": 0,
+            "HBP": 0,
+            "CI": 0,
+            "SO": 0,
+            "SB": 0,
+            "CS": 0
+          },
+          "pitching": null
+        },
+        {
+          "Player": "Mitchell Collins",
+          "batting": {
+            "PA": 3,
+            "AB": 3,
+            "R": 0,
+            "H": 0,
+            "1B": 0,
+            "2B": 0,
+            "3B": 0,
+            "HR": 0,
+            "RBI": 0,
+            "SAC": 0,
+            "SF": 0,
+            "BB": 0,
+            "HBP": 0,
+            "CI": 0,
+            "SO": 2,
+            "SB": 0,
+            "CS": 0
+          },
+          "pitching": null
+        },
+        {
+          "Player": "Mitchell Zahariades",
+          "batting": {
+            "PA": 4,
+            "AB": 4,
+            "R": 0,
+            "H": 1,
+            "1B": 1,
+            "2B": 0,
+            "3B": 0,
+            "HR": 0,
+            "RBI": 0,
+            "SAC": 0,
+            "SF": 0,
+            "BB": 0,
+            "HBP": 0,
+            "CI": 0,
+            "SO": 1,
+            "SB": 0,
+            "CS": 0
+          },
+          "pitching": null
+        },
+        {
+          "Player": "Rudy Haruta",
+          "batting": {
+            "PA": 1,
+            "AB": 0,
+            "R": 0,
+            "H": 0,
+            "1B": 0,
+            "2B": 0,
+            "3B": 0,
+            "HR": 0,
+            "RBI": 0,
+            "SAC": 0,
+            "SF": 0,
+            "BB": 1,
+            "HBP": 0,
+            "CI": 0,
+            "SO": 0,
+            "SB": 0,
+            "CS": 0
+          },
+          "pitching": null
+        },
+        {
+          "Player": "Samuel Reale",
+          "batting": {
+            "PA": 4,
+            "AB": 4,
+            "R": 0,
+            "H": 0,
+            "1B": 0,
+            "2B": 0,
+            "3B": 0,
+            "HR": 0,
+            "RBI": 0,
+            "SAC": 0,
+            "SF": 0,
+            "BB": 0,
+            "HBP": 0,
+            "CI": 0,
+            "SO": 2,
+            "SB": 0,
+            "CS": 1
+          },
+          "pitching": {
+            "IP": 1,
+            "H": 1,
+            "SO": 1,
+            "BB": 0,
+            "HBP": 0,
+            "R": 0,
+            "ER": 0,
+            "TP": 11
+          }
+        }
+      ],
+      "totals": {
+        "R": 1,
+        "RA": 8,
+        "outs": 27,
+        "TP": 147
+      }
     }
   ]
 }

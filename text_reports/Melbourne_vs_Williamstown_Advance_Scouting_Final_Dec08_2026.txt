@@ -1,0 +1,75 @@
+MELBOURNE vs WILLIAMSTOWN | ADVANCE SCOUTING
+Tuesday 8 December 2026 | Melbourne HOME | Surrey Park Arthur Field
+Official December 6 ladder: Williamstown 14th (3-11-0, 14 games, 52 RF, 96 RA, -44 RD); Melbourne 9th (6-7-1, 14 games, 83 RF, 99 RA, -16 RD), 0.5 GB of Blackburn. Melbourne won the October 24 meeting 8-4.
+All 14 completed Williamstown games now have supplied player batches. October 27 Sunshine corrected box replaces malformed batch E; embedded duplicate L counted once. November 28 Waverley rainout excluded. December 5 Sunshine 1-8 loss included once in player totals and already reflected in standings.
+Player totals reconcile exactly to the official December 6 ladder: 52 batting runs and 96 pitching runs allowed. Historical PA-component inconsistencies remain documented; undated historical batches are not assigned invented dates.
+
+TEAM TENDENCIES & MATCHUP
+Williamstown scores 3.71 and allows 6.86 runs per official game. Batting WEAK: .223 AVG, .336 OBP, .276 SLG, .612 OPS; comparable OPS .604 vs pooled .768. Pitching AVERAGE: 6.44 ERA, 1.73 WHIP, 3.18 BB/9 vs pooled 6.36, 1.77, 4.82. Pooled 12-team uploaded sample, not complete league player statistics.
+Batting in 14 supplied boxes: 459 PA, 381 AB, 85 H, 17 doubles, 0 triples, 1 HR, 60 BB, 7 HBP, 125 SO and 10 recorded steals.
+Pitching in 14 supplied boxes: 102.0 IP, 140 H, 36 BB, 80 SO, 73 ER, 1706 total pitches (16.73/IP).
+Primary matchup priority: limit free bases, exploit hittable pitches and assess Saturday-to-Tuesday pitcher availability. Williamstown used Neal, Nakaza, Hamilton and Reale on December 5; Zahariades did not record pitching innings in that box.
+
+BATTING | 14 SUPPLIED GAME BATCHES / 14 OFFICIAL / OPS - HIGH TO LOW
+Player | Bats | PA | AB | R | H | 1B | 2B | 3B | HR | RBI | BB | HBP | SO | SB | AVG | OBP | SLG | OPS | ISO | BB% | Scouting Read
+Hiroshi Narasaki |  | 51 | 40 | 8 | 12 | 10 | 2 | 0 | 0 | 4 | 7 | 3 | 12 | 2 | .300 | .431 | .350 | .781 | .050 | 13.7% | CAUTION
+Harper Rickard |  | 54 | 47 | 6 | 13 | 7 | 6 | 0 | 0 | 11 | 5 | 0 | 13 | 0 | .277 | .340 | .404 | .744 | .128 | 9.3% | CAUTION
+Mitchell Collins |  | 39 | 32 | 3 | 9 | 7 | 2 | 0 | 0 | 2 | 5 | 1 | 8 | 3 | .281 | .395 | .344 | .738 | .063 | 12.8% | CAUTION
+Rudy Haruta |  | 26 | 15 | 4 | 3 | 3 | 0 | 0 | 0 | 1 | 10 | 0 | 6 | 0 | .200 | .520 | .200 | .720 | .000 | 38.5% | CAUTION
+Joh Nakazawa |  | 37 | 27 | 5 | 6 | 4 | 2 | 0 | 0 | 5 | 7 | 0 | 4 | 0 | .222 | .361 | .296 | .657 | .074 | 18.9% | ATTACK
+Daniel Hamilton |  | 32 | 29 | 3 | 8 | 7 | 1 | 0 | 0 | 5 | 3 | 0 | 14 | 0 | .276 | .344 | .310 | .654 | .034 | 9.4% | ATTACK
+Daniel Chircop |  | 23 | 17 | 3 | 3 | 2 | 1 | 0 | 0 | 3 | 6 | 0 | 8 | 0 | .176 | .391 | .235 | .627 | .059 | 26.1% | ATTACK
+Dennis Neal |  | 38 | 35 | 4 | 9 | 8 | 1 | 0 | 0 | 2 | 2 | 0 | 12 | 0 | .257 | .297 | .286 | .583 | .029 | 5.3% | ATTACK
+Samuel Reale |  | 43 | 39 | 5 | 7 | 4 | 2 | 0 | 1 | 7 | 3 | 0 | 14 | 0 | .179 | .238 | .308 | .546 | .128 | 7.0% | ATTACK
+Aoi Nakaza |  | 19 | 16 | 1 | 3 | 3 | 0 | 0 | 0 | 1 | 2 | 1 | 4 | 1 | .188 | .316 | .188 | .503 | .000 | 10.5% | ATTACK
+Lucas Joel |  | 13 | 11 | 1 | 2 | 2 | 0 | 0 | 0 | 1 | 2 | 0 | 3 | 0 | .182 | .308 | .182 | .490 | .000 | 15.4% | ATTACK
+Mitchell Zahariades |  | 35 | 29 | 4 | 5 | 5 | 0 | 0 | 0 | 3 | 3 | 2 | 8 | 3 | .172 | .294 | .172 | .467 | .000 | 8.6% | ATTACK
+Jai Diblasi |  | 22 | 21 | 4 | 4 | 4 | 0 | 0 | 0 | 1 | 1 | 0 | 9 | 1 | .190 | .227 | .190 | .418 | .000 | 4.5% | ATTACK
+Austin Caulfield |  | 3 | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 0 | 2 | 0 | .000* | .333 | .000 | .333 | .000 | 33.3% | LIMITED
+Matthew Irwin |  | 10 | 7 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 3 | 0 | 3 | 0 | .000 | .300 | .000 | .300 | .000 | 30.0% | ATTACK
+Jason Mcdonald |  | 9 | 9 | 0 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 0 | .111* | .111 | .111 | .222 | .000 | 0.0% | LIMITED
+Christopher Woodney |  | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | .000* | .000 | .000 | .000 | .000 | 0.0% | LIMITED
+Oliver Bergin |  | 2 | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 2 | 0 | .000* | .000 | .000 | .000 | .000 | 0.0% | LIMITED
+Zack Hurstfield |  | 2 | 2 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 2 | 0 | .000* | .000 | .000 | .000 | .000 | 0.0% | LIMITED
+TEAM TOTAL |  | 459 | 381 | 52 | 85 | 67 | 17 | 0 | 1 | 46 | 60 | 7 | 125 | 10 | .223 | .336 | .276 | .612 | .052 | 13.1% | WEAK
+* AVG qualification: 10 PA. All batters OPS high-to-low; team total last. Unknown handedness blank.
+
+PITCHING | IDENTIFIED APPEARANCES
+QUALIFIED PITCHERS | ERA
+Player | Throws | IP | H | R | ER | BB | HBP | SO | ERA | WHIP | K/9 | BB/9 | Scouting Read
+Dennis Neal |  | 40.2 | 54 | 30 | 21 | 10 | 7 | 33 | 4.65 | 1.57 | 7.30 | 2.21 | CAUTION
+Aoi Nakaza |  | 13.2 | 19 | 10 | 10 | 0 | 0 | 14 | 6.59 | 1.39 | 9.22 | 0.00 | ATTACK
+Mitchell Zahariades |  | 19.0 | 37 | 28 | 16 | 12 | 4 | 11 | 7.58 | 2.58 | 5.21 | 5.68 | ATTACK
+Daniel Hamilton |  | 16.1 | 19 | 15 | 14 | 8 | 3 | 16 | 7.71 | 1.65 | 8.82 | 4.41 | ATTACK
+Samuel Reale |  | 11.0 | 8 | 11 | 10 | 6 | 4 | 6 | 8.18 | 1.27 | 4.91 | 4.91 | ATTACK
+
+NON-QUALIFIED PITCHERS | ERA
+Player | Throws | IP | H | R | ER | BB | HBP | SO | ERA | WHIP | K/9 | BB/9 | Scouting Read
+Daniel Chircop |  | 1.1 | 3 | 2 | 2 | 0 | 0 | 0 | 13.50* | 2.25 | 0.00 | 0.00 | LIMITED
+TEAM TOTAL |  | 102.0 | 140 | 96 | 73 | 36 | 18 | 80 | 6.44 | 1.73 | 7.06 | 3.18 | AVERAGE
+* ERA qualification: 14 outs (4.2 IP). Only AVG and ERA carry qualification asterisks.
+
+STRATEGY, LINEUP & COACHING USAGE
+1. Hiroshi Narasaki (.781 OPS); Harper Rickard (.744 OPS); Mitchell Collins (.738 OPS); Rudy Haruta (.720 OPS) lead qualified bats. Rickard has six doubles; Haruta's 38.5% walk rate and .520 OBP warrant attention. Attack the zone without offering easy contact.
+
+2. Neal remains the highest-volume pitcher (40.2 IP, 4.65 ERA, 2.21 BB/9; CAUTION). On December 5 he threw 59 pitches over 4.1 IP, allowing 8 H and 6 ER. Nakaza threw 60 pitches in 2.2 IP (4 SO, 2 ER); Hamilton 17 in 1.0 IP; Reale 11 in 1.0 IP. Check recovery and availability before Tuesday; no confirmed starter or appearance order.
+
+3. Zahariades (19.0 IP, 7.58 ERA, 5.68 BB/9) did not pitch December 5 in the supplied box. He is a potential available option, not a confirmed starter. Work counts against his higher walk rate; be selectively aggressive against Neal and Nakaza (0.00 BB/9). Hamilton's 8.82 K/9 merits two-strike preparation.
+
+4. Williamstown recorded six singles, two walks and eight strikeouts against Sunshine, with no extra-base hits or steals. Maintain strike-zone pressure and sound defense. Their historical box scores do not establish swing-location or pitch-type tendencies.
+
+5. Melbourne's 13-0 home win over Cheltenham included 12 hits, seven walks and five hitless Perrett innings. Preserve the offensive approach and assess Perrett's recovery; no fixed rotation or lineup assignment.
+
+6. Melbourne is 0.5 GB of the last playoff spot. At Surrey Park Arthur Field, emphasize efficient pitching, clean defense and selective extra-base advancement.
+
+HIGHER-LEVEL PLAYING EXPERIENCE | VERIFIED SOURCES
+No higher-level playing experience or handedness assigned without verified identity-level sources. Home fixture: https://mccbaseball.org.au/calendar/fixtures-list/ .
+
+DATA QUALITY & REQUIRED NEXT UPDATE
+All 14 completed Williamstown games now have supplied player batches. October 27 Sunshine corrected box replaces malformed batch E; embedded duplicate L counted once. November 28 Waverley rainout excluded. December 5 Sunshine 1-8 loss included once in player totals and already reflected in standings.
+
+Player totals reconcile exactly to the official December 6 ladder: 52 batting runs and 96 pitching runs allowed. Historical PA-component inconsistencies remain documented; undated historical batches are not assigned invented dates.
+
+December 5 box: 36 PA, 33 AB, 6 H, 2 BB, 1 HBP, 8 SO, 1 R; 9.0 IP, 14 H, 2 BB, 1 HBP, 6 SO, 8 R/ER, 147 pitches. All game runs reconcile; no additional game added to the ladder.
+
+Historical PA component inconsistencies: 11 rows. Reported PA retained; OBP=(H+BB+HBP)/(AB+BB+HBP+SF); comparable league OBP uses (H+BB)/(AB+BB). Historical decimal innings .33/.66 converted to outs; 3.1 interpreted as baseball notation. Full game-batch coverage does not imply independent verification of every historical field.
