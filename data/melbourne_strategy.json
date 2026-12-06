@@ -220,9 +220,9 @@
   ],
   "benchmarkPolicy": "Selected opponent pitching samples only; no full-league pitch-count average. Normalize by recorded outs; separate unverified duplicate-sensitive raw Malvern comparison. Do not combine opposing batting PA from the same team's own offensive box with its pitch count.",
   "strategyReview": {
-    "asOf": "2026-12-05",
-    "playerGames": 13,
-    "status": "Game 14 incorporated; revisit Perrett Saturday outing and coaching recommendations for next weekly report",
+    "asOf": "2026-12-06",
+    "playerGames": 14,
+    "status": "Updated recommendations included in Game 14 Player Tendencies PDF; partial historical appearance coverage retained",
     "notesPath": "docs/melbourne_weekly_strategy_recommendations.md"
   }
 }
