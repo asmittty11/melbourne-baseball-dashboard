@@ -17,7 +17,7 @@
   "lastCompiled": "2026-12-08",
   "missing": "December 8 7-2 win player box",
   "battingTeamScoutingRead": "Average",
-  "pitchingTeamScoutingRead": "Above Average",
+  "pitchingTeamScoutingRead": "Strong",
   "sourceCaveat": "12 distinct supplied player boxes before December 8; official 13 games. December 8 7-2 win already included in standings, individual stats pending. No dates assigned to undated batches. Batting runs 58 match pre-Dec 8 official RF58; pitcher runs 51 exceed pre-Dec 8 official RA47 by four. Missing win accounts for +7 RF/+2 RA in ladder only. Historical source mismatch remains unresolved.",
   "battingQualificationPA": 10,
   "pitchingQualificationOuts": 13,
@@ -155,7 +155,7 @@
       "OPS": ".881",
       "ISO": ".265",
       "BB%": "16.3%",
-      "Scouting Read": "THREAT",
+      "Scouting Read": "CAUTION",
       "Team Total": false,
       "Source": "12 supplied pre-Dec 8 GameDay batches / 13 official; Dec 8 player box pending; source run and hit-component discrepancies retained."
     },
@@ -251,7 +251,7 @@
       "OPS": ".687",
       "ISO": ".063",
       "BB%": "8.6%",
-      "Scouting Read": "ATTACK",
+      "Scouting Read": "CAUTION",
       "Team Total": false,
       "Source": "12 supplied pre-Dec 8 GameDay batches / 13 official; Dec 8 player box pending; source run and hit-component discrepancies retained."
     },
@@ -762,7 +762,7 @@
       "K/9": "11.05",
       "BB/9": "3.96",
       "K/BB": "2.79",
-      "Scouting Read": "Above Average",
+      "Scouting Read": "Strong",
       "Team Total": true,
       "Source": "12 supplied pre-Dec 8 GameDay batches / 13 official; Dec 8 player box pending; source run and hit-component discrepancies retained."
     }
@@ -953,9 +953,16 @@
       "K/9": "11.05",
       "BB/9": "3.96",
       "K/BB": "2.79",
-      "Scouting Read": "Above Average",
+      "Scouting Read": "Strong",
       "Team Total": true,
       "Source": "12 supplied pre-Dec 8 GameDay batches / 13 official; Dec 8 player box pending; source run and hit-component discrepancies retained."
     }
-  ]
+  ],
+  "scoutingReadOverrides": {
+    "batting": {
+      "Declan Tayler": "CAUTION",
+      "Mitchell Whiting": "CAUTION"
+    },
+    "pitchingTeam": "STRONG"
+  }
 }
