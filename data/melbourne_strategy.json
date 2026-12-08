@@ -1,8 +1,8 @@
 {
-  "asOf": "2026-12-05",
+  "asOf": "2026-12-08",
   "fixtureSource": "https://mccbaseball.org.au/calendar/fixtures-list/",
   "resultSource": "User-supplied official December 6 ladder and Melbourne game boxes; historical fixture dates retained.",
-  "officialLadderSource": "data/official_ladder_20261206.json",
+  "officialLadderSource": "data/official_ladder_20261208.json",
   "gamePolicy": "Append one unique completed Melbourne game per fixture; update existing game when its player box arrives, never add another result. Rainouts excluded. Null or absent pitch counts are not zeros. Matched opponent pitches faced require opponent pitching totals from that exact game and opposing batter PA from Melbourne's same game. Pitchers' Pitches/TP(P) is total pitches; do not infer strike percentages from ambiguous fields. Day and venue come from club fixtures; no causal inference.",
   "games": [
     {
@@ -174,6 +174,17 @@
       "pitchOuts": 21,
       "pitchSource": "data/melbourne_cheltenham_game14_20261205.json",
       "venueSource": "https://websites.mygameday.app/comp_info.cgi?action=VENUE&venueid=27876960&client=0-12901-208419-662896-27305228"
+    },
+    {
+      "date": "2026-12-08",
+      "opponent": "Williamstown",
+      "side": "Home",
+      "venue": "Surrey Park Arthur Field",
+      "rf": 8,
+      "ra": 2,
+      "day": "Tuesday",
+      "playerBox": false,
+      "dateStatus": "User confirmed result; home fixture from December 8 advance report"
     }
   ],
   "opponentPitchSamples": [
