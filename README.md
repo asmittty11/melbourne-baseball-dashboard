@@ -105,3 +105,6 @@ Williamstown December 8 final scouting: [PDF](reports/Melbourne_vs_Williamstown_
 
 
 Advance scouting PDF standard: [Cheltenham-format specification](docs/advance_scouting_pdf_standard.md) and [reusable renderer](scripts/render_advance_report.mjs). Williamstown team batting read: WEAK; pitching: AVERAGE.
+
+
+Blackburn December 12 preliminary scouting: [PDF](reports/Melbourne_vs_Blackburn_Advance_Scouting_Preliminary_Dec12_2026.pdf), [searchable text](text_reports/Melbourne_vs_Blackburn_Advance_Scouting_Preliminary_Dec12_2026.txt), [game batches](data/blackburn_game_batches_dec12_2026.json). 12 distinct supplied player boxes before December 8; official 13 games. December 8 7-2 win already included in standings, individual stats pending. No dates assigned to undated batches. Batting runs 58 match pre-Dec 8 official RF58; pitcher runs 51 exceed pre-Dec 8 official RA47 by four. Missing win accounts for +7 RF/+2 RA in ladder only. Historical source mismatch remains unresolved. December 8 Melbourne player box also pending.

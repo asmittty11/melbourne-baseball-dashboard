@@ -1,0 +1,65 @@
+MELBOURNE vs BLACKBURN | ADVANCE SCOUTING
+Saturday 12 December 2026 | Melbourne AWAY | Billabong Park | PRELIMINARY
+Official December 8 ladder: Blackburn 7th (6-5-2, 13 games, 65 RF, 49 RA, +16 RD); Melbourne 8th (7-7-1, 15 games, 91 RF, 101 RA, -10 RD). Both clubs' December 8 results included once.
+12 distinct supplied player boxes before December 8; official 13 games. December 8 7-2 win already included in standings, individual stats pending. No dates assigned to undated batches.
+Batting runs 58 match pre-Dec 8 official RF58; pitcher runs 51 exceed pre-Dec 8 official RA47 by four. Missing win accounts for +7 RF/+2 RA in ladder only. Historical source mismatch remains unresolved.
+
+TEAM TENDENCIES & MATCHUP
+Blackburn scores 5.00 and allows 3.77 runs per official game. Melbourne scores 6.07 and allows 6.73. Blackburn batting AVERAGE (comparable OPS .753 vs pooled .775); pitching ABOVE AVERAGE (3.96 ERA, 1.42 WHIP, 3.96 BB/9 vs 6.10, 1.73, 4.71). Benchmark is the other 11 uploaded opponent samples, not the full league.
+Batting in 12 supplied boxes: 404 PA, 334 AB, 88 H, 11 doubles, 5 triples, 9 reported HR, 42 BB, 18 HBP, 103 SO and 19 documented SB. AVG .263, OBP .373, SLG .407, OPS .780; reported Whiting HR line is inconsistent.
+Pitching in 12 supplied boxes: 86.1 IP, 85 H, 38 BB, 106 SO, 38 ER; 1461 pitches, 16.92 per IP. Runs allowed conflict with the earlier ladder; rates are sample-based.
+Primary matchup priority: minimize free bases ahead of Kanahara and Mabee; use selective aggression against Hodgson and Mabee's command. Saturday availability depends on the pending Tuesday box.
+
+BATTING | 12 SUPPLIED GAME BATCHES / 13 OFFICIAL / OPS - HIGH TO LOW
+Player | Bats | PA | AB | R | H | 1B | 2B | 3B | HR | RBI | BB | HBP | SO | SB | AVG | OBP | SLG | OPS | ISO | BB% | Scouting Read
+Yo Kanahara |  | 51 | 44 | 10 | 21 | 12 | 2 | 2 | 5 | 14 | 5 | 1 | 6 | 8 | .477 | .529 | .955 | 1.484 | .477 | 9.8% | THREAT
+Robert Oliver Mabee |  | 31 | 25 | 4 | 8 | 2 | 3 | 1 | 2 | 10 | 3 | 2 | 10 | 1 | .320 | .419 | .760 | 1.179 | .440 | 9.7% | THREAT
+Tevin Kuruwita |  | 35 | 30 | 4 | 12 | 11 | 1 | 0 | 0 | 3 | 3 | 1 | 6 | 0 | .400 | .457 | .433 | .890 | .033 | 8.6% | THREAT
+Mitchell Whiting |  | 43 | 34 | 8 | 8 | 6 | 1 | 1 | 2 | 9 | 7 | 1 | 12 | 1 | .235 | .381 | .500 | .881 | .265 | 16.3% | THREAT
+Koetsu Sakamoto |  | 43 | 36 | 7 | 11 | 10 | 0 | 1 | 0 | 3 | 2 | 3 | 13 | 3 | .306 | .390 | .361 | .751 | .056 | 4.7% | CAUTION
+Alessio Petruzziello |  | 19 | 13 | 4 | 3 | 3 | 0 | 0 | 0 | 0 | 5 | 1 | 4 | 1 | .231 | .474 | .231 | .704 | .000 | 26.3% | CAUTION
+Declan Tayler |  | 35 | 32 | 3 | 9 | 7 | 2 | 0 | 0 | 4 | 3 | 0 | 10 | 0 | .281 | .343 | .344 | .687 | .063 | 8.6% | ATTACK
+Jacob Tayler |  | 24 | 19 | 2 | 4 | 3 | 1 | 0 | 0 | 0 | 4 | 1 | 5 | 0 | .211 | .375 | .263 | .638 | .053 | 16.7% | ATTACK
+Blake Hodgson |  | 25 | 21 | 2 | 4 | 4 | 0 | 0 | 0 | 1 | 4 | 0 | 10 | 1 | .190 | .320 | .190 | .510 | .000 | 16.0% | ATTACK
+Bailey Stewart |  | 20 | 19 | 6 | 4 | 4 | 0 | 0 | 0 | 1 | 1 | 0 | 4 | 1 | .211 | .250 | .211 | .461 | .000 | 5.0% | ATTACK
+Kenneth Kyler Rinehart |  | 43 | 31 | 5 | 3 | 2 | 1 | 0 | 0 | 0 | 3 | 5 | 10 | 2 | .097 | .282 | .129 | .411 | .032 | 7.0% | ATTACK
+Tyson Ottaway |  | 19 | 15 | 3 | 1 | 1 | 0 | 0 | 0 | 0 | 1 | 3 | 5 | 1 | .067 | .263 | .067 | .330 | .000 | 5.3% | ATTACK
+Cal Vance |  | 5 | 4 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 0 | 3 | 0 | .000* | .200 | .000 | .200 | .000 | 20.0% | LIMITED
+Taichi Nagano |  | 5 | 5 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 2 | 0 | .000* | .000 | .000 | .000 | .000 | 0.0% | LIMITED
+Declan Marshall |  | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 0 | .000* | .000 | .000 | .000 | .000 | 0.0% | LIMITED
+Ryan Berg |  | 5 | 5 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 2 | 0 | .000* | .000 | .000 | .000 | .000 | 0.0% | LIMITED
+TEAM TOTAL |  | 404 | 334 | 58 | 88 | 65 | 11 | 5 | 9 | 45 | 42 | 18 | 103 | 19 | .263 | .373 | .407 | .780 | .144 | 10.4% | AVERAGE
+
+PITCHING | IDENTIFIED APPEARANCES
+QUALIFIED PITCHERS | ERA
+Player | Throws | IP | H | R | ER | BB | HBP | SO | ERA | WHIP | K/9 | BB/9 | Scouting Read
+Blake Hodgson |  | 37.1 | 40 | 16 | 9 | 8 | 1 | 41 | 2.17 | 1.29 | 9.88 | 1.93 | STRONG
+Yo Kanahara |  | 13.0 | 8 | 6 | 4 | 10 | 3 | 13 | 2.77 | 1.38 | 9.00 | 6.92 | STRONG
+Robert Oliver Mabee |  | 18.0 | 15 | 8 | 6 | 4 | 1 | 36 | 3.00 | 1.06 | 18.00 | 2.00 | STRONG
+Fraser Boyd |  | 4.2 | 6 | 5 | 4 | 3 | 0 | 4 | 7.71 | 1.93 | 7.71 | 5.79 | ATTACK
+Declan Marshall |  | 9.1 | 13 | 12 | 11 | 10 | 0 | 9 | 10.61 | 2.46 | 8.68 | 9.64 | ATTACK
+
+NON-QUALIFIED PITCHERS | ERA
+Player | Throws | IP | H | R | ER | BB | HBP | SO | ERA | WHIP | K/9 | BB/9 | Scouting Read
+Declan Tayler |  | 1.0 | 0 | 0 | 0 | 0 | 0 | 1 | 0.00* | 0.00 | 9.00 | 0.00 | LIMITED
+Taichi Nagano |  | 1.1 | 1 | 0 | 0 | 1 | 2 | 0 | 0.00* | 1.50 | 0.00 | 6.75 | LIMITED
+Tyson Ottaway |  | 1.2 | 2 | 4 | 4 | 2 | 1 | 2 | 21.60* | 2.40 | 10.80 | 10.80 | LIMITED
+TEAM TOTAL |  | 86.1 | 85 | 51 | 38 | 38 | 8 | 106 | 3.96 | 1.42 | 11.05 | 3.96 | ABOVE AVERAGE
+* ERA qualification: 13 recorded outs (4.1 IP), one out per official team game. Only ERA carries the qualification asterisk.
+
+STRATEGY, LINEUP & COACHING USAGE
+1. Yo Kanahara (.477 AVG, .529 OBP, 1.484 OPS, five HR and eight recorded steals) is the primary offensive threat. Robert Oliver Mabee (.320 AVG, 1.179 OPS, two HR) adds power. Tevin Kuruwita (.400 AVG, .890 OPS) is a high-contact threat. Avoid unnecessary free bases ahead of these hitters.
+2. Mitchell Whiting (.881 OPS) is provisionally THREAT; one source row records two hits, two singles and two HR. Reported HR retained for preliminary total bases, with conflict flagged. Reassess after correction. Koetsu Sakamoto (.751 OPS, three steals) and Alessio Petruzziello (.704 OPS, .474 OBP) warrant caution.
+3. Blake Hodgson (37.1 IP, 2.17 ERA, 1.29 WHIP, 1.93 BB/9) and Mabee (18.0 IP, 3.00 ERA, 1.06 WHIP, 18.00 K/9) are established pitching threats. If either pitches, prioritize quality hittable strikes and two-strike contact. Avoid passive takes on hittable strikes.
+4. Kanahara (13.0 IP, 2.77 ERA, 6.92 BB/9) combines low earned-run rate with higher walk rate. Work competitive counts. Declan Marshall (10.61 ERA, 9.64 BB/9) and Fraser Boyd (7.71 ERA, 5.79 BB/9) offer potential opportunities to reach base if used.
+5. Blackburn's 19 documented steals indicate a need for controlled running-game defense, especially Kanahara. Melbourne is 3-4-1 away in the game ledger; 31 RF and 57 RA. Emphasize run prevention and productive PA without assuming a causal venue effect.
+6. Melbourne has won its last two games, 13-0 and 8-2. The December 8 Melbourne and Blackburn boxes are pending; do not infer starters, appearance order, current rest, or lineup assignments. Refresh both sides' player trends before sending.
+
+HIGHER-LEVEL PLAYING EXPERIENCE | VERIFIED SOURCES
+No player handedness or higher-level playing experience assigned without identity-level verification. Fixture confirmed on Melbourne Baseball Club fixtures list: https://mccbaseball.org.au/calendar/fixtures-list/ (Blackburn, Billabong Park, December 12).
+
+DATA QUALITY & REQUIRED NEXT UPDATE
+12 distinct supplied player boxes before December 8; official 13 games. December 8 7-2 win already included in standings, individual stats pending. No dates assigned to undated batches.
+Batting runs 58 match pre-Dec 8 official RF58; pitcher runs 51 exceed pre-Dec 8 official RA47 by four. Missing win accounts for +7 RF/+2 RA in ladder only. Historical source mismatch remains unresolved.
+The supplied boxes contain 22 component discrepancies: reported PA retained, including conflicts involving sacrifice bunts and missing components. Whiting's two-hit/two-single/two-HR line is unresolved; SLG uses H plus reported extra-base increments and should be reviewed. No fabricated corrections. Reported SB retained; first SB field is sacrifice bunts, second is steals. Decimal .33/.66 innings converted to outs.
+Import Blackburn December 8 player box and Melbourne December 8 player box when supplied. Confirm scoring discrepancy, handedness and player availability; retain preliminary status until these checks. Official ladder already includes both scores.
