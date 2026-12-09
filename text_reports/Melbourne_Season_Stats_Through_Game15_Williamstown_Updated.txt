@@ -1,0 +1,67 @@
+MELBOURNE BASEBALL CLUB | PLAYER TENDENCIES
+2026-27 season | 15 supplied games | Official: 15 G, 8th, 7-7-1 | RF 91 | RA 101 | RD -10 | Latest: 8-2 home win vs Williamstown
+
+BATTING | FIFTEEN SUPPLIED PLAYER GAMES
+Player | Bats | PA | AB | H | 2B | 3B | HR | BB | SO | AVG | OBP | SLG | OPS | ISO | BB% | SB
+Zak Skinner |  | 25 | 16 | 6 | 1 | 0 | 1 | 6 | 2 | .375* | .545 | .625 | 1.170 | .250 | 24.0% | 2
+Joshua Hendricks | R | 50 | 41 | 14 | 4 | 0 | 4 | 6 | 3 | .341 | .426 | .732 | 1.157 | .390 | 12.0% | 
+Lennard Pietersz |  | 36 | 32 | 12 | 1 | 0 | 0 | 3 | 6 | .375 | .429 | .406 | .835 | .031 | 8.3% | 1
+Oscar Hargreaves |  | 53 | 46 | 15 | 2 | 0 | 0 | 7 | 13 | .326 | .415 | .370 | .785 | .043 | 13.2% | 
+Blake Mitchell |  | 63 | 50 | 12 | 3 | 2 | 0 | 12 | 8 | .240 | .387 | .380 | .767 | .140 | 19.0% | 6
+Ben Aslett | L | 33 | 24 | 6 | 0 | 0 | 1 | 4 | 3 | .250 | .357 | .375 | .732 | .125 | 12.1% | 
+Joey White | R | 3 | 3 | 1 | 0 | 0 | 0 | 0 | 1 | .333* | .333 | .333 | .667 | .000 | 0.0% | 
+Lachlan Brennan |  | 30 | 26 | 6 | 2 | 0 | 0 | 4 | 9 | .231 | .333 | .308 | .641 | .077 | 13.3% | 
+Lochlann O'Connor |  | 52 | 46 | 10 | 2 | 0 | 1 | 5 | 15 | .217 | .294 | .326 | .620 | .109 | 9.6% | 
+Harvey Chinn |  | 51 | 45 | 11 | 2 | 0 | 0 | 5 | 12 | .244 | .320 | .289 | .609 | .044 | 9.8% | 1
+Wade Mcconnon |  | 52 | 43 | 10 | 1 | 0 | 0 | 6 | 10 | .233 | .327 | .256 | .582 | .023 | 11.5% | 
+William Kent |  | 50 | 44 | 8 | 1 | 1 | 0 | 5 | 14 | .182 | .265 | .250 | .515 | .068 | 10.0% | 
+Angus Saggers |  | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 1 | .000* | .000 | .000 | .000 | .000 | 0.0% | 
+Taylor Perrett | R | 2 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | .000* | .000 | .000 | .000 | .000 | 0.0% | 
+Zachary Dawes |  | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | .000* | .000 | .000 | .000 | .000 | 0.0% | 
+Finn Welte |  | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | .000* | .000 | .000 | .000 | .000 | 0.0% | 
+TEAM TOTAL |  | 503 | 420 | 111 | 19 | 3 | 7 | 63 | 97 | .264 | .360 | .374 | .734 | .110 | 12.5% | 10
+* AVG qualifies at 30 PA (2 per 15 official games); only AVG carries *. OBP/OPS estimates use H, BB and AB; historical HBP, SF, CI incomplete. Unknown hands/SB blank; documented steals are minimums. RBI omitted by design.
+December 8: 35 PA, 10 H, 4 BB, 2 SO, 8 R. Blake Mitchell and Lennard Pietersz two hits each; Harvey Chinn and Oscar Hargreaves two RBI each. Game 8 remains provisional.
+
+PITCHING | FIFTEEN SUPPLIED PLAYER GAMES
+Player | IP | H | BB | SO | ER | ERA | WHIP | K/9 | BB/9 | K/BB
+Blake Mitchell | 0.2 | 1 | 0 | 1 | 0 | 0.00* | 1.50 | 13.50 | 0.00 | 0.00
+Kurtis Smith | 3.0 | 1 | 1 | 5 | 0 | 0.00* | 0.67 | 15.00 | 3.00 | 5.00
+Angus Saggers | 11.2 | 13 | 4 | 2 | 3 | 2.31 | 1.46 | 1.54 | 3.09 | 0.50
+Taylor Perrett | 30.1 | 32 | 5 | 35 | 14 | 4.15 | 1.22 | 10.38 | 1.48 | 7.00
+Joey White | 25.0 | 33 | 18 | 27 | 20 | 7.20 | 2.04 | 9.72 | 6.48 | 1.50
+Max Saggers | 10.2 | 24 | 5 | 9 | 13 | 10.97 | 2.72 | 7.59 | 4.22 | 1.80
+Simon Fitzmaurice | 7.2 | 18 | 3 | 6 | 11 | 12.91 | 2.74 | 7.04 | 3.52 | 2.00
+Charles Chislett | 12.0 | 19 | 18 | 5 | 20 | 15.00 | 3.08 | 3.75 | 13.50 | 0.28
+Christian Caminiti | 1.1 | 4 | 1 | 0 | 3 | 20.25* | 3.75 | 0.00 | 6.75 | 0.00
+Henry Mcintyre | 1.0 | 3 | 6 | 0 | 3 | 27.00* | 9.00 | 0.00 | 54.00 | 0.00
+TEAM TOTAL | 103.1 | 148 | 61 | 90 | 87 | 7.58 | 2.02 | 7.84 | 5.31 | 1.48
+* ERA qualifies at 15 outs (5.0 IP); only ERA carries *. December 8: 7.0 IP, 7 H, 2 BB, 1 HBP, 6 SO, 2 R, 0 ER, 103 pitches. Game 8 Perrett line remains provisional.
+
+LINEUP & COACHING USAGE
+December 8: Angus Saggers 3 IP/43 pitches (2 unearned R), Fitzmaurice 1.1 IP/25, Smith 1 IP/16, Max Saggers 1 IP/14, White 0.2 IP/5. No appearance order inferred.
+Suggested offensive core: 1 Blake Mitchell (.387 OBP); 2 Oscar Hargreaves (.326 AVG); 3 Joshua Hendricks (1.157 OPS, 4 HR); 4 Zak Skinner (1.170 OPS, 25 PA); 5 Lennard Pietersz (.375 AVG, .835 OPS); 6 Ben Aslett (.357 OBP). Consider Chinn after five RBI in last two games.
+Keep selective aggression and productive PA central. Skinner remains a small sample; defensive fit and availability matter.
+Perrett (4.15 ERA, 1.48 BB/9) and Angus Saggers (2.31 ERA, 1.46 WHIP) remain length options. Perrett did not pitch Tuesday; confirm availability. Smith has three scoreless IP; evaluate gradually.
+White (9.72 K/9, 6.48 BB/9) retains strikeout value. Max Saggers and Fitzmaurice delivered scoreless Tuesday innings; monitor command and contact. Chislett: command development.
+
+TUESDAY VS. SATURDAY PITCHER USAGE
+Repeat pitcher usage: identifiable Tuesday sample (6 games) and Saturday sample (4 games). First six season games stored cumulatively; counts are partial, not full-season appearances.
+Pitcher | Tuesday (6) | Saturday (4) | Recent Usage Trend
+Taylor Perrett | 2 | 1 | Tuesday length; latest Saturday start/length candidate
+Angus Saggers | 2 | 3 | Saturday length option; latest Tuesday 3 IP
+Joey White | 4 | 2 | Regular crossover pitcher
+Max Saggers | 4 | 3 | Regular crossover pitcher
+Charles Chislett | 2 | 3 | Repeated Saturday and Tuesday usage
+Simon Fitzmaurice | 2 | 2 | Recent crossover usage
+Henry Mcintyre | 0 | 1 | Occasional Saturday relief
+Blake Mitchell | 0 | 1 | Limited Saturday relief
+Kurtis Smith | 2 | 1 | Recent crossover; small sample
+Perrett pitched five hitless Saturday innings Dec 5 but did not pitch Dec 8. White, Angus/Max Saggers, Smith and Fitzmaurice appeared Tuesday. Availability and rest remain unverified.
+Tuesday 4-1-1 (32 RF, 27 RA; 5.33 RF/G, 4.50 RA/G); Saturday 3-6-0 (59 RF, 74 RA; 6.56/8.22). Home 4-3-0 (60 RF, 44 RA; 8.57/6.29); away 3-4-1 (31 RF, 57 RA; 3.88/7.13). Home scoring affected by 21-4 Upwey win; opponent and duration confound splits.
+
+TEAM PERFORMANCE & PITCHING EFFICIENCY
+Melbourne vs 12 uploaded opponent teams: AVG .264 vs .285, comparable OPS .734 vs .775, ERA 7.58 vs 5.81, WHIP 2.02 vs 1.69, BB/9 5.31 vs 4.59. Partial league sample.
+Pitch counts: Melbourne 745 pitches / 41.0 IP across 6 games (18.17/IP); opponents 6295 / 365.0 IP (17.25/IP). Dec 8 14.71 pitches/IP; no complete pitches-faced/PA sample.
+Priorities: reduce free bases and hard contact; review defensive execution (three reported errors by Pietersz in latest box). Targets 6+ RF/G, <=6 RA/G, <4.50 BB/9 and <1.80 WHIP; goals not forecasts.
+December 8 official ladder, 15/15 Melbourne boxes. Melbourne 8th, 7-7-1, 91 RF, 101 RA, -10 RD; tied .500 with ninth-place Sandringham. November 28 rainout excluded. Historical PA/sacrifice conflicts, estimated OBP/OPS, incomplete SB and Game 8 Perrett caveat retained. First six games stored cumulatively; usage sample incomplete.

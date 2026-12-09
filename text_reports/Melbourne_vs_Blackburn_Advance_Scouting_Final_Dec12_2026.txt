@@ -1,0 +1,64 @@
+MELBOURNE vs BLACKBURN | ADVANCE SCOUTING
+Saturday 12 December 2026 | Melbourne AWAY | Billabong Park | FINAL
+Official December 8 ladder: Blackburn 7th (6-5-2, 13 games, 65 RF, 49 RA, +16 RD); Melbourne 8th (7-7-1, 15 games, 91 RF, 101 RA, -10 RD).
+All 13 completed Blackburn player boxes through December 8 supplied; both clubs' latest results already included in official standings. Melbourne has 15/15 boxes.
+Blackburn batting runs 65 reconcile to official RF65; pitching runs 53 exceed official RA49 by four, an inherited source mismatch. Whiting's historical hit-component conflict remains. New 7-2 box reconciles.
+
+TEAM TENDENCIES & MATCHUP
+Blackburn scores 5.00 and allows 3.77 runs per official game; Melbourne 6.07 and 6.73. Blackburn batting AVERAGE (comparable OPS .776 vs pooled .775); pitching STRONG (3.86 ERA, 1.40 WHIP, 3.76 BB/9 vs 6.10, 1.73, 4.71). Comparison uses other uploaded opponents only.
+Batting in 13 supplied boxes: 440 PA, 365 AB, 101 H, 11 doubles, 6 triples, 10 reported HR, 44 BB, 19 HBP, 107 SO, 20 documented SB; AVG .277, OBP .381, SLG .422, OPS .802.
+Pitching in 13 supplied boxes: 93.1 IP, 92 H, 39 BB, 110 SO, 40 ER, 1550 pitches. December 8: Hodgson 4 IP/53 pitches, Marshall 2.1 IP/29 pitches, Boyd 0.2 IP/7 pitches.
+Primary matchup priority: minimize free bases ahead of Kanahara and Mabee; be selectively aggressive against strong command. Mabee and Kanahara did not pitch in the supplied Tuesday box; confirm Saturday availability.
+
+BATTING | 13 SUPPLIED GAME BATCHES / 13 OFFICIAL / OPS - HIGH TO LOW
+Player | Bats | PA | AB | R | H | 1B | 2B | 3B | HR | RBI | BB | HBP | SO | SB | AVG | OBP | SLG | OPS | ISO | BB% | Scouting Read
+Yo Kanahara |  | 55 | 48 | 11 | 22 | 12 | 2 | 3 | 5 | 14 | 5 | 1 | 7 | 8 | .458 | .509 | .938 | 1.447 | .479 | 9.1% | THREAT
+Robert Oliver Mabee |  | 35 | 27 | 5 | 9 | 3 | 3 | 1 | 2 | 10 | 5 | 2 | 10 | 2 | .333 | .457 | .741 | 1.198 | .407 | 14.3% | THREAT
+Mitchell Whiting |  | 47 | 37 | 9 | 10 | 8 | 1 | 1 | 2 | 9 | 7 | 1 | 13 | 1 | .270 | .400 | .514 | .914 | .243 | 14.9% | CAUTION
+Tevin Kuruwita |  | 39 | 34 | 5 | 14 | 13 | 1 | 0 | 0 | 3 | 3 | 1 | 6 | 0 | .412 | .462 | .441 | .903 | .029 | 7.7% | THREAT
+Declan Tayler |  | 39 | 36 | 5 | 12 | 9 | 2 | 0 | 1 | 6 | 3 | 0 | 10 | 0 | .333 | .385 | .472 | .857 | .139 | 7.7% | CAUTION
+Koetsu Sakamoto |  | 47 | 40 | 7 | 12 | 11 | 0 | 1 | 0 | 3 | 2 | 3 | 13 | 3 | .300 | .378 | .350 | .728 | .050 | 4.3% | CAUTION
+Jacob Tayler |  | 28 | 22 | 2 | 6 | 5 | 1 | 0 | 0 | 1 | 4 | 1 | 5 | 0 | .273 | .407 | .318 | .726 | .045 | 14.3% | CAUTION
+Alessio Petruzziello |  | 23 | 16 | 5 | 3 | 3 | 0 | 0 | 0 | 0 | 5 | 2 | 5 | 1 | .188 | .435 | .188 | .622 | .000 | 21.7% | ATTACK
+Blake Hodgson |  | 25 | 21 | 2 | 4 | 4 | 0 | 0 | 0 | 1 | 4 | 0 | 10 | 1 | .190 | .320 | .190 | .510 | .000 | 16.0% | ATTACK
+Alexander Smith |  | 4 | 4 | 0 | 1 | 1 | 0 | 0 | 0 | 2 | 0 | 0 | 1 | 0 | .250* | .250 | .250 | .500 | .000 | 0.0% | LIMITED
+Bailey Stewart |  | 20 | 19 | 6 | 4 | 4 | 0 | 0 | 0 | 1 | 1 | 0 | 4 | 1 | .211 | .250 | .211 | .461 | .000 | 5.0% | ATTACK
+Kenneth Kyler Rinehart |  | 43 | 31 | 5 | 3 | 2 | 1 | 0 | 0 | 0 | 3 | 5 | 10 | 2 | .097 | .282 | .129 | .411 | .032 | 7.0% | ATTACK
+Tyson Ottaway |  | 19 | 15 | 3 | 1 | 1 | 0 | 0 | 0 | 0 | 1 | 3 | 5 | 1 | .067 | .263 | .067 | .330 | .000 | 5.3% | ATTACK
+Cal Vance |  | 5 | 4 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 0 | 3 | 0 | .000* | .200 | .000 | .200 | .000 | 20.0% | LIMITED
+Taichi Nagano |  | 5 | 5 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 2 | 0 | .000* | .000 | .000 | .000 | .000 | 0.0% | LIMITED
+Declan Marshall |  | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 1 | 0 | .000* | .000 | .000 | .000 | .000 | 0.0% | LIMITED
+Ryan Berg |  | 5 | 5 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 2 | 0 | .000* | .000 | .000 | .000 | .000 | 0.0% | LIMITED
+TEAM TOTAL |  | 440 | 365 | 65 | 101 | 76 | 11 | 6 | 10 | 50 | 44 | 19 | 107 | 20 | .277 | .381 | .422 | .802 | .145 | 10.0% | AVERAGE
+
+PITCHING | IDENTIFIED APPEARANCES
+QUALIFIED PITCHERS | ERA
+Player | Throws | IP | H | R | ER | BB | HBP | SO | ERA | WHIP | K/9 | BB/9 | Scouting Read
+Blake Hodgson |  | 41.1 | 46 | 18 | 11 | 8 | 1 | 43 | 2.40 | 1.31 | 9.36 | 1.74 | STRONG
+Yo Kanahara |  | 13.0 | 8 | 6 | 4 | 10 | 3 | 13 | 2.77 | 1.38 | 9.00 | 6.92 | STRONG
+Robert Oliver Mabee |  | 18.0 | 15 | 8 | 6 | 4 | 1 | 36 | 3.00 | 1.06 | 18.00 | 2.00 | STRONG
+Fraser Boyd |  | 5.1 | 6 | 5 | 4 | 3 | 0 | 5 | 6.75 | 1.69 | 8.44 | 5.06 | ATTACK
+Declan Marshall |  | 11.2 | 14 | 12 | 11 | 11 | 0 | 10 | 8.49 | 2.14 | 7.71 | 8.49 | ATTACK
+
+NON-QUALIFIED PITCHERS | ERA
+Player | Throws | IP | H | R | ER | BB | HBP | SO | ERA | WHIP | K/9 | BB/9 | Scouting Read
+Declan Tayler |  | 1.0 | 0 | 0 | 0 | 0 | 0 | 1 | 0.00* | 0.00 | 9.00 | 0.00 | LIMITED
+Taichi Nagano |  | 1.1 | 1 | 0 | 0 | 1 | 2 | 0 | 0.00* | 1.50 | 0.00 | 6.75 | LIMITED
+Tyson Ottaway |  | 1.2 | 2 | 4 | 4 | 2 | 1 | 2 | 21.60* | 2.40 | 10.80 | 10.80 | LIMITED
+TEAM TOTAL |  | 93.1 | 92 | 53 | 40 | 39 | 8 | 110 | 3.86 | 1.40 | 10.61 | 3.76 | STRONG
+* ERA qualification: 13 recorded outs (4.1 IP). Only ERA carries the qualification asterisk.
+
+STRATEGY, LINEUP & COACHING USAGE
+1. Kanahara (1.447 OPS, 5 HR, 8 SB) and Mabee (1.198 OPS) remain primary threats. Kuruwita (.412 AVG, .903 OPS) supplies contact. Avoid free bases ahead of them.
+2. Declan Tayler went 3-for-4 with a HR and two RBI; Mitchell Whiting 2-for-3. Both remain CAUTION per approved overrides. Whiting's earlier HR inconsistency is unresolved. Sakamoto and Petruzziello warrant caution; Alexander Smith has only four PA (LIMITED).
+3. Hodgson (2.40 ERA, 1.31 WHIP, 1.74 BB/9) and Mabee (3.00 ERA, 18.00 K/9) are pitching threats. Hodgson threw 53 pitches Tuesday; Mabee and Kanahara did not pitch. Do not infer Saturday's starter.
+4. Kanahara (6.92 BB/9) and Marshall (8.49 BB/9) offer walk opportunities. Work competitive counts against weaker command; attack hittable strikes against Hodgson or Mabee.
+5. Blackburn has 20 documented steals. Melbourne is 3-4-1 away (31 RF, 57 RA); prioritize baserunner control, efficient outs and productive PA. Melbourne's last two wins total 21 RF and 2 RA.
+6. Melbourne's December 8 pitching: Saggers brothers, White, Smith and Fitzmaurice combined for seven innings and two unearned runs. Perrett did not pitch; assess rest and availability before assigning roles.
+
+HIGHER-LEVEL PLAYING EXPERIENCE | VERIFIED SOURCES
+No player handedness or higher-level experience assigned without verification. Fixture source: https://mccbaseball.org.au/calendar/fixtures-list/ .
+
+DATA QUALITY & REQUIRED NEXT UPDATE
+All 13 completed Blackburn player boxes through December 8 supplied; both clubs' latest results already included in official standings. Melbourne has 15/15 boxes.
+Blackburn batting runs 65 reconcile to official RF65; pitching runs 53 exceed official RA49 by four, an inherited source mismatch. Whiting's historical hit-component conflict remains. New 7-2 box reconciles. The latest box reports PA component mismatches for Jacob Tayler, Mitchell Whiting and Mabee; preserve reported values. Historical data caveats remain. FINAL denotes complete supplied game coverage, not official certification. Confirm player availability before game day.

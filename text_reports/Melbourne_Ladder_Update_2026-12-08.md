@@ -1,6 +1,6 @@
 # December 8 official ladder update
 
-Official December 8 ladder: Melbourne eighth, 7–7–1, 91 RF, 101 RA, −10 RD, after 8–2 home win over Williamstown. Blackburn seventh, 6–5–2, 65 RF, 49 RA, +16 RD; its 7–2 win already included. Both new player boxes pending. Sandringham is level on .500 in ninth; official displayed order retained.
+Official December 8 ladder: Melbourne eighth, 7–7–1, 91 RF, 101 RA, −10 RD, after 8–2 home win over Williamstown. Blackburn seventh, 6–5–2, 65 RF, 49 RA, +16 RD; its 7–2 win already included. Both new player boxes subsequently imported December 9; ladder unchanged. Sandringham is level on .500 in ninth; official displayed order retained.
 
 | POS | Team | GP | W | L | T | PCT | RS | RA | DIFF |
 |---:|---|---:|---:|---:|---:|---:|---:|---:|---:|

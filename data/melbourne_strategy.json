@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-08",
+  "asOf": "2026-12-09",
   "fixtureSource": "https://mccbaseball.org.au/calendar/fixtures-list/",
   "resultSource": "User-supplied official December 6 ladder and Melbourne game boxes; historical fixture dates retained.",
   "officialLadderSource": "data/official_ladder_20261208.json",
@@ -183,8 +183,11 @@
       "rf": 8,
       "ra": 2,
       "day": "Tuesday",
-      "playerBox": false,
-      "dateStatus": "User confirmed result; home fixture from December 8 advance report"
+      "playerBox": true,
+      "dateStatus": "User confirmed result; home fixture from December 8 advance report",
+      "pitchCount": 103,
+      "pitchOuts": 21,
+      "pitchSource": "data/melbourne_williamstown_game15_20261208.json"
     }
   ],
   "opponentPitchSamples": [
@@ -230,18 +233,18 @@
     },
     {
       "team": "Blackburn",
-      "pitches": 1461,
-      "outs": 259,
-      "games": 12,
-      "note": "12 supplied pre-Dec 8 batches; runs allowed discrepancy +4 versus previous official ladder",
+      "pitches": 1550,
+      "outs": 280,
+      "games": 13,
+      "note": "13 supplied boxes; historical +4 runs discrepancy",
       "source": "data/blackburn_game_batches_dec12_2026.json"
     }
   ],
   "benchmarkPolicy": "Selected opponent pitching samples only; no full-league pitch-count average. Normalize by recorded outs; separate unverified duplicate-sensitive raw Malvern comparison. Do not combine opposing batting PA from the same team's own offensive box with its pitch count.",
   "strategyReview": {
-    "asOf": "2026-12-06",
-    "playerGames": 14,
-    "status": "Updated recommendations included in Game 14 Player Tendencies PDF; partial historical appearance coverage retained",
+    "asOf": "2026-12-09",
+    "playerGames": 15,
+    "status": "Game 15 coaching review refreshed; earlier usage sample incomplete",
     "notesPath": "docs/melbourne_weekly_strategy_recommendations.md"
   }
 }
