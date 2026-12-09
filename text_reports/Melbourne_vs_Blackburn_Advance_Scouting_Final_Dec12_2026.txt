@@ -14,9 +14,9 @@ BATTING | 13 SUPPLIED GAME BATCHES / 13 OFFICIAL / OPS - HIGH TO LOW
 Player | Bats | PA | AB | R | H | 1B | 2B | 3B | HR | RBI | BB | HBP | SO | SB | AVG | OBP | SLG | OPS | ISO | BB% | Scouting Read
 Yo Kanahara |  | 55 | 48 | 11 | 22 | 12 | 2 | 3 | 5 | 14 | 5 | 1 | 7 | 8 | .458 | .509 | .938 | 1.447 | .479 | 9.1% | THREAT
 Robert Oliver Mabee |  | 35 | 27 | 5 | 9 | 3 | 3 | 1 | 2 | 10 | 5 | 2 | 10 | 2 | .333 | .457 | .741 | 1.198 | .407 | 14.3% | THREAT
-Mitchell Whiting |  | 47 | 37 | 9 | 10 | 8 | 1 | 1 | 2 | 9 | 7 | 1 | 13 | 1 | .270 | .400 | .514 | .914 | .243 | 14.9% | CAUTION
+Mitchell Whiting |  | 47 | 37 | 9 | 10 | 8 | 1 | 1 | 2 | 9 | 7 | 1 | 13 | 1 | .270 | .400 | .514 | .914 | .243 | 14.9% | THREAT
 Tevin Kuruwita |  | 39 | 34 | 5 | 14 | 13 | 1 | 0 | 0 | 3 | 3 | 1 | 6 | 0 | .412 | .462 | .441 | .903 | .029 | 7.7% | THREAT
-Declan Tayler |  | 39 | 36 | 5 | 12 | 9 | 2 | 0 | 1 | 6 | 3 | 0 | 10 | 0 | .333 | .385 | .472 | .857 | .139 | 7.7% | CAUTION
+Declan Tayler |  | 39 | 36 | 5 | 12 | 9 | 2 | 0 | 1 | 6 | 3 | 0 | 10 | 0 | .333 | .385 | .472 | .857 | .139 | 7.7% | THREAT
 Koetsu Sakamoto |  | 47 | 40 | 7 | 12 | 11 | 0 | 1 | 0 | 3 | 2 | 3 | 13 | 3 | .300 | .378 | .350 | .728 | .050 | 4.3% | CAUTION
 Jacob Tayler |  | 28 | 22 | 2 | 6 | 5 | 1 | 0 | 0 | 1 | 4 | 1 | 5 | 0 | .273 | .407 | .318 | .726 | .045 | 14.3% | CAUTION
 Alessio Petruzziello |  | 23 | 16 | 5 | 3 | 3 | 0 | 0 | 0 | 0 | 5 | 2 | 5 | 1 | .188 | .435 | .188 | .622 | .000 | 21.7% | ATTACK
@@ -50,7 +50,7 @@ TEAM TOTAL |  | 93.1 | 92 | 53 | 40 | 39 | 8 | 110 | 3.86 | 1.40 | 10.61 | 3.76 
 
 STRATEGY, LINEUP & COACHING USAGE
 1. Kanahara (1.447 OPS, 5 HR, 8 SB) and Mabee (1.198 OPS) remain primary threats. Kuruwita (.412 AVG, .903 OPS) supplies contact. Avoid free bases ahead of them.
-2. Declan Tayler went 3-for-4 with a HR and two RBI; Mitchell Whiting 2-for-3. Both remain CAUTION per approved overrides. Whiting's earlier HR inconsistency is unresolved. Sakamoto and Jacob Tayler warrant caution; Petruzziello is ATTACK. Alexander Smith has only four PA (LIMITED).
+2. Declan Tayler went 3-for-4 with a HR and two RBI; Mitchell Whiting 2-for-3. Both are THREAT per approved overrides. Whiting's earlier HR inconsistency is unresolved. Sakamoto and Jacob Tayler warrant caution; Petruzziello is ATTACK. Alexander Smith has only four PA (LIMITED).
 3. Hodgson (2.40 ERA, 1.31 WHIP, 1.74 BB/9) and Mabee (3.00 ERA, 18.00 K/9) are pitching threats. Hodgson threw 53 pitches Tuesday; Mabee and Kanahara did not pitch. Do not infer Saturday's starter.
 4. Kanahara (6.92 BB/9) and Marshall (8.49 BB/9) offer walk opportunities. Work competitive counts against weaker command; attack hittable strikes against Hodgson or Mabee.
 5. Blackburn has 20 documented steals. Melbourne is 3-4-1 away (31 RF, 57 RA); prioritize baserunner control, efficient outs and productive PA. Melbourne's last two wins total 21 RF and 2 RA.

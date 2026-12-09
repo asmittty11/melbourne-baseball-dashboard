@@ -738,8 +738,8 @@
       },
       "scoutingReadOverrides": {
         "batting": {
-          "Declan Tayler": "CAUTION",
-          "Mitchell Whiting": "CAUTION"
+          "Declan Tayler": "THREAT",
+          "Mitchell Whiting": "THREAT"
         },
         "pitchingTeam": "STRONG"
       }
@@ -778,8 +778,8 @@
       },
       "scoutingReadOverrides": {
         "batting": {
-          "Declan Tayler": "CAUTION",
-          "Mitchell Whiting": "CAUTION"
+          "Declan Tayler": "THREAT",
+          "Mitchell Whiting": "THREAT"
         },
         "pitchingTeam": "STRONG"
       }
@@ -7295,7 +7295,7 @@
         "OPS": ".914",
         "ISO": ".243",
         "BB%": "14.9%",
-        "Scouting Read": "CAUTION",
+        "Scouting Read": "THREAT",
         "Team Total": false,
         "Source": "13 supplied Blackburn games through Dec 8; historical run and hit-component discrepancies retained."
       },
@@ -7359,7 +7359,7 @@
         "OPS": ".857",
         "ISO": ".139",
         "BB%": "7.7%",
-        "Scouting Read": "CAUTION",
+        "Scouting Read": "THREAT",
         "Team Total": false,
         "Source": "13 supplied Blackburn games through Dec 8; historical run and hit-component discrepancies retained."
       },
