@@ -145,7 +145,7 @@
         "RA": 49,
         "RD": 16,
         "CurrentLadderAsOf": "2026-12-08",
-        "Source": "reports/Melbourne_vs_Blackburn_Advance_Scouting_Final_Dec12_2026.pdf",
+        "Source": "reports/Melbourne_vs_Blackburn_Advance_Scouting_Final_Dec12_2026_Rev2.pdf",
         "Notes": "All 13 player boxes supplied through Dec 8. Blackburn batting runs 65 reconcile to official RF65; pitching runs 53 exceed official RA49 by four, an inherited source mismatch. Whiting's historical hit-component conflict remains. New 7-2 box reconciles."
       }
     ],
@@ -9551,7 +9551,7 @@
   "reports": [
     {
       "title": "Blackburn Advance Scouting — Final (Dec 12)",
-      "file": "reports/Melbourne_vs_Blackburn_Advance_Scouting_Final_Dec12_2026.pdf",
+      "file": "reports/Melbourne_vs_Blackburn_Advance_Scouting_Final_Dec12_2026_Rev2.pdf",
       "text": "text_reports/Melbourne_vs_Blackburn_Advance_Scouting_Final_Dec12_2026.txt",
       "category": "Opponent"
     },
