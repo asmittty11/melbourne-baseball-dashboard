@@ -1,8 +1,8 @@
 {
-  "asOf": "2026-12-09",
+  "asOf": "2026-12-12",
   "fixtureSource": "https://mccbaseball.org.au/calendar/fixtures-list/",
-  "resultSource": "User-supplied official December 6 ladder and Melbourne game boxes; historical fixture dates retained.",
-  "officialLadderSource": "data/official_ladder_20261208.json",
+  "resultSource": "User-supplied official December 12 ladder and Melbourne game boxes; December 12 individual box pending.",
+  "officialLadderSource": "data/official_ladder_20261212.json",
   "gamePolicy": "Append one unique completed Melbourne game per fixture; update existing game when its player box arrives, never add another result. Rainouts excluded. Null or absent pitch counts are not zeros. Matched opponent pitches faced require opponent pitching totals from that exact game and opposing batter PA from Melbourne's same game. Pitchers' Pitches/TP(P) is total pitches; do not infer strike percentages from ambiguous fields. Day and venue come from club fixtures; no causal inference.",
   "games": [
     {
@@ -188,6 +188,19 @@
       "pitchCount": 103,
       "pitchOuts": 21,
       "pitchSource": "data/melbourne_williamstown_game15_20261208.json"
+    },
+    {
+      "date": "2026-12-12",
+      "opponent": "Blackburn",
+      "side": "Away",
+      "venue": "Billabong Park",
+      "rf": 14,
+      "ra": 2,
+      "day": "Saturday",
+      "playerBox": false,
+      "dateStatus": "User confirmed result; away venue from December 12 advance report",
+      "pitchCount": null,
+      "pitchOuts": null
     }
   ],
   "opponentPitchSamples": [

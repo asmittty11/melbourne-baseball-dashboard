@@ -9,11 +9,11 @@ A public-facing dashboard for exploring player performance, team tendencies, opp
 
 ## The Project at a Glance
 
-| Season snapshot | December 8, 2026 (official full-league ladder) |
+| Season snapshot | December 12, 2026 (official full-league ladder) |
 | :--- | :--- |
-| **Melbourne official record** | **7–7–1**, **8th place**, 91 runs for / 101 against (-10); 8-2 win vs Williamstown included |
-| **Completed Melbourne games** | 15 |
-| **Melbourne player-stat batches** | 15 (all completed games) |
+| **Melbourne official record** | **8–7–1**, **8th place**, 105 runs for / 103 against (+2); 14-2 win vs Blackburn included |
+| **Completed Melbourne games** | 16 |
+| **Melbourne player-stat batches** | 15 (of 16 completed games; December 12 Blackburn box pending) |
 | **Official ladder coverage** | 16 teams, dated snapshot with top-eight playoff cutoff |
 | **Regular-season schedule** | Approximately 30 Melbourne games |
 | **Publishing approach** | Manual, source-checked game uploads and GitHub-hosted reports |
@@ -44,7 +44,7 @@ All interactive data remains on the site; the README is an orientation page, not
 
 Game-level player statistics are compiled from supplied GameDay scoring records; official league standings are maintained as separately dated snapshots. The central structured source is **[`data/league_stats.json`](data/league_stats.json)**, with report PDFs in [`reports/`](reports/) and text versions in [`text_reports/`](text_reports/).
 
-Official December 8 ladder: Melbourne eighth, 7–7–1, 91 RF, 101 RA, −10 RD, after 8–2 home win over Williamstown. Blackburn seventh, 6–5–2, 65 RF, 49 RA, +16 RD; its 7–2 win already included. Both new player boxes imported once. Sandringham is level on .500 in ninth; official displayed order retained. [December 8 ladder update](text_reports/Melbourne_Ladder_Update_2026-12-08.md).
+December 12 official ladder: Melbourne eighth, 8–7–1, 105 RF, 103 RA, +2 RD after 14–2 away win over Blackburn. Blackburn ninth, 6–6–2, 67 RF, 63 RA, +4 RD. Both December 12 player boxes pending; results already counted. Melbourne 15 of 16 and Blackburn 13 of 14 player boxes available. Official displayed order retained. [December 12 ladder update](text_reports/Melbourne_Ladder_Update_2026-12-12.md).
 
 The dashboard is **not** a live GameDay synchronization or an authoritative replacement for the VSBL's official records. Player-level game coverage often trails the official ladder until the game's box scores are published. Missing or unverified statistics remain blank or explicitly flagged, rather than treated as zero.
 
@@ -80,7 +80,8 @@ The normal sequence is:
 
 - [Dashboard website](index.html)
 - [Structured season/scouting data](data/league_stats.json)
-- [Current December 8 league ladder snapshot](data/official_ladder_20261208.json)
+- [Current December 12 league ladder snapshot](data/official_ladder_20261212.json)
+- [Archived December 8 league ladder snapshot](data/official_ladder_20261208.json)
 - [Archived November 29 league ladder snapshot](data/official_ladder_20261129.json)
 - [Archived November 24 league ladder snapshot](data/official_ladder_20261124.json)
 - [November 24 Melbourne–Malvern player scorebook](data/melbourne_malvern_game12_20261124.json)
@@ -88,7 +89,7 @@ The normal sequence is:
 - [December 1 Melbourne–Fitzroy player scorebook](data/melbourne_fitzroy_game13_20261201.json)
 - [Archived 13-game Melbourne season report](reports/Melbourne_Season_Stats_Through_Game13_Fitzroy_Updated.pdf)
 - [December 5 Melbourne–Cheltenham player scorebook](data/melbourne_cheltenham_game14_20261205.json)
-- [Latest 14-game Melbourne season report](reports/Melbourne_Season_Stats_Through_Game15_Williamstown_Updated.pdf)
+- [Latest 15-game Melbourne season report](reports/Melbourne_Season_Stats_Through_Game15_Williamstown_Updated.pdf)
 - [Latest weekly tendencies report](text_reports/Melbourne_Season_Stats_Through_Game15_Williamstown_Updated.txt)
 - [Published PDFs](reports/) and [report-generation scripts](scripts/)
 - [Historical project and methodology notes](docs/Project_Methodology_Archive_2026-11-18.md)
@@ -99,7 +100,7 @@ Melbourne Baseball Club receives recurring performance and opponent analysis fro
 
 **[Open the Dashboard](https://asmittty11.github.io/melbourne-baseball-dashboard/)** · **[See More SQL & Analytics Projects](https://github.com/asmittty11/baseball-analytics-portfolio)**
 
-<sub>Last README refresh: December 8, 2026. The published dashboard and latest dated source files should be consulted for newer results as the season progresses.</sub>
+<sub>Last README refresh: December 12, 2026. The published dashboard and latest dated source files should be consulted for newer results as the season progresses.</sub>
 
 Williamstown December 8 final scouting: [PDF](reports/Melbourne_vs_Williamstown_Advance_Scouting_Final_Dec08_2026.pdf), [searchable text](text_reports/Melbourne_vs_Williamstown_Advance_Scouting_Final_Dec08_2026.txt), [game batches](data/williamstown_game_batches_dec08_2026.json). All 14 completed Williamstown games now have supplied player batches. October 27 Sunshine corrected box replaces malformed batch E; embedded duplicate L counted once. November 28 Waverley rainout excluded. December 5 Sunshine 1-8 loss included once in player totals and already reflected in standings. Player totals reconcile exactly to the official December 6 ladder: 52 batting runs and 96 pitching runs allowed. Historical PA-component inconsistencies remain documented; undated historical batches are not assigned invented dates.
 

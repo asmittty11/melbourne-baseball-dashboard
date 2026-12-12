@@ -1,0 +1,203 @@
+{
+  "metadata": {
+    "asOf": "2026-12-12",
+    "source": "User-supplied official full-league ladder screenshots",
+    "snapshotType": "official dated standings",
+    "playoffCutoff": 8,
+    "notes": "December 12 official ladder: Melbourne eighth, 8–7–1, 105 RF, 103 RA, +2 RD after 14–2 away win over Blackburn. Blackburn ninth, 6–6–2, 67 RF, 63 RA, +4 RD. Both December 12 player boxes pending; results already counted. Melbourne 15 of 16 and Blackburn 13 of 14 player boxes available. Official displayed order retained."
+  },
+  "teams": [
+    {
+      "Team": "Waverley",
+      "Position": 1,
+      "P": 13,
+      "W": 13,
+      "L": 0,
+      "D": 0,
+      "For": 114,
+      "Against": 18,
+      "RD": 96,
+      "WinPercent": 100
+    },
+    {
+      "Team": "Geelong",
+      "Position": 2,
+      "P": 16,
+      "W": 13,
+      "L": 2,
+      "D": 1,
+      "For": 124,
+      "Against": 39,
+      "RD": 85,
+      "WinPercent": 84.38
+    },
+    {
+      "Team": "Malvern",
+      "Position": 3,
+      "P": 16,
+      "W": 12,
+      "L": 4,
+      "D": 0,
+      "For": 121,
+      "Against": 68,
+      "RD": 53,
+      "WinPercent": 75
+    },
+    {
+      "Team": "Sunshine",
+      "Position": 4,
+      "P": 15,
+      "W": 11,
+      "L": 4,
+      "D": 0,
+      "For": 109,
+      "Against": 42,
+      "RD": 67,
+      "WinPercent": 73.33
+    },
+    {
+      "Team": "Moorabbin",
+      "Position": 5,
+      "P": 15,
+      "W": 10,
+      "L": 4,
+      "D": 1,
+      "For": 98,
+      "Against": 53,
+      "RD": 45,
+      "WinPercent": 70
+    },
+    {
+      "Team": "Essendon",
+      "Position": 6,
+      "P": 15,
+      "W": 9,
+      "L": 6,
+      "D": 0,
+      "For": 91,
+      "Against": 70,
+      "RD": 21,
+      "WinPercent": 60
+    },
+    {
+      "Team": "Sandringham",
+      "Position": 7,
+      "P": 15,
+      "W": 8,
+      "L": 7,
+      "D": 0,
+      "For": 92,
+      "Against": 94,
+      "RD": -2,
+      "WinPercent": 53.33
+    },
+    {
+      "Team": "Melbourne",
+      "Position": 8,
+      "P": 16,
+      "W": 8,
+      "L": 7,
+      "D": 1,
+      "For": 105,
+      "Against": 103,
+      "RD": 2,
+      "WinPercent": 53.12
+    },
+    {
+      "Team": "Blackburn",
+      "Position": 9,
+      "P": 14,
+      "W": 6,
+      "L": 6,
+      "D": 2,
+      "For": 67,
+      "Against": 63,
+      "RD": 4,
+      "WinPercent": 50
+    },
+    {
+      "Team": "Cheltenham",
+      "Position": 10,
+      "P": 16,
+      "W": 6,
+      "L": 9,
+      "D": 1,
+      "For": 76,
+      "Against": 101,
+      "RD": -25,
+      "WinPercent": 40.62
+    },
+    {
+      "Team": "Newport Premier 1 First Nine",
+      "Position": 11,
+      "P": 16,
+      "W": 6,
+      "L": 9,
+      "D": 1,
+      "For": 61,
+      "Against": 79,
+      "RD": -18,
+      "WinPercent": 40.62
+    },
+    {
+      "Team": "Fitzroy",
+      "Position": 12,
+      "P": 15,
+      "W": 6,
+      "L": 9,
+      "D": 0,
+      "For": 85,
+      "Against": 83,
+      "RD": 2,
+      "WinPercent": 40
+    },
+    {
+      "Team": "Doncaster",
+      "Position": 13,
+      "P": 17,
+      "W": 6,
+      "L": 10,
+      "D": 1,
+      "For": 90,
+      "Against": 117,
+      "RD": -27,
+      "WinPercent": 38.24
+    },
+    {
+      "Team": "Williamstown",
+      "Position": 14,
+      "P": 16,
+      "W": 3,
+      "L": 13,
+      "D": 0,
+      "For": 63,
+      "Against": 114,
+      "RD": -51,
+      "WinPercent": 18.75
+    },
+    {
+      "Team": "Werribee",
+      "Position": 15,
+      "P": 15,
+      "W": 1,
+      "L": 14,
+      "D": 0,
+      "For": 54,
+      "Against": 160,
+      "RD": -106,
+      "WinPercent": 6.67
+    },
+    {
+      "Team": "Upwey FTG",
+      "Position": 16,
+      "P": 14,
+      "W": 0,
+      "L": 14,
+      "D": 0,
+      "For": 21,
+      "Against": 167,
+      "RD": -146,
+      "WinPercent": 0
+    }
+  ]
+}
