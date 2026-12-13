@@ -13,7 +13,7 @@ A public-facing dashboard for exploring player performance, team tendencies, opp
 | :--- | :--- |
 | **Melbourne official record** | **8–7–1**, **8th place**, 105 runs for / 103 against (+2); 14-2 win vs Blackburn included |
 | **Completed Melbourne games** | 16 |
-| **Melbourne player-stat batches** | 15 (of 16 completed games; December 12 Blackburn box pending) |
+| **Melbourne player-stat batches** | 16 (of 16 completed games; December 12 Melbourne box imported) |
 | **Official ladder coverage** | 16 teams, dated snapshot with top-eight playoff cutoff |
 | **Regular-season schedule** | Approximately 30 Melbourne games |
 | **Publishing approach** | Manual, source-checked game uploads and GitHub-hosted reports |
@@ -44,7 +44,7 @@ All interactive data remains on the site; the README is an orientation page, not
 
 Game-level player statistics are compiled from supplied GameDay scoring records; official league standings are maintained as separately dated snapshots. The central structured source is **[`data/league_stats.json`](data/league_stats.json)**, with report PDFs in [`reports/`](reports/) and text versions in [`text_reports/`](text_reports/).
 
-December 12 official ladder: Melbourne eighth, 8–7–1, 105 RF, 103 RA, +2 RD after 14–2 away win over Blackburn. Blackburn ninth, 6–6–2, 67 RF, 63 RA, +4 RD. Both December 12 player boxes pending; results already counted. Melbourne 15 of 16 and Blackburn 13 of 14 player boxes available. Official displayed order retained. [December 12 ladder update](text_reports/Melbourne_Ladder_Update_2026-12-12.md).
+December 12 official ladder: Melbourne eighth, 8–7–1, 105 RF, 103 RA, +2 RD after 14–2 away win over Blackburn. Blackburn ninth, 6–6–2, 67 RF, 63 RA, +4 RD. December 12 Melbourne player box imported; Blackburn player box pending. Results already counted. Melbourne 16 of 16 and Blackburn 13 of 14 player boxes available. Official displayed order retained. [December 12 ladder update](text_reports/Melbourne_Ladder_Update_2026-12-12.md).
 
 The dashboard is **not** a live GameDay synchronization or an authoritative replacement for the VSBL's official records. Player-level game coverage often trails the official ladder until the game's box scores are published. Missing or unverified statistics remain blank or explicitly flagged, rather than treated as zero.
 
