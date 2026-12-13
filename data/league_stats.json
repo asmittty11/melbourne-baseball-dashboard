@@ -855,6 +855,12 @@
     "melbourneGame16Source": "data/melbourne_blackburn_game16_20261212.json",
     "melbourneRBICoverage": {
       "gamesIncluded": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
         7,
         8,
         9,
@@ -866,20 +872,16 @@
         15,
         16
       ],
-      "missingGames": [
-        1,
-        2,
-        3,
-        4,
-        5,
-        6
-      ],
+      "missingGames": [],
       "provisionalGames": [
         8
       ],
-      "recordedTotal": 72,
-      "note": "RBI is a documented subtotal for Games 7-16 (November 7-December 12), not a complete season total. Games 1-6 lacked RBI in the cumulative source; Game 8 RBI mapping remains provisional. A zero means no RBI recorded in the covered games, not necessarily zero for the season.",
-      "source": "data/melbourne_rbi_coverage_game16.json"
+      "recordedTotal": 92,
+      "note": "RBI: 92 documented across all 16 games. October 27 Cheltenham (Game 5) is partial: Chinn 4, Hendricks 1 recovered from the October 28 Round 5 report; other RBI unknown (at most 2 team RBI outstanding). Game 8 mapping remains provisional. The repeated November 7 Upwey box was excluded. No other statistics were re-imported.",
+      "source": "data/melbourne_rbi_coverage_game16.json",
+      "partialGames": [
+        5
+      ]
     }
   },
   "melbourne": {
@@ -905,7 +907,7 @@
         "Team": "Melbourne",
         "Source": "16 supplied Melbourne games through Dec 12; historical OBP/OPS and Game 8 caveats retained",
         "Team Total": false,
-        "RBI": "14"
+        "RBI": "17"
       },
       {
         "PA": "30",
@@ -951,7 +953,7 @@
         "Team": "Melbourne",
         "Source": "16 supplied Melbourne games through Dec 12; historical OBP/OPS and Game 8 caveats retained",
         "Team Total": false,
-        "RBI": "10"
+        "RBI": "13"
       },
       {
         "PA": "41",
@@ -997,7 +999,7 @@
         "Team": "Melbourne",
         "Source": "16 supplied Melbourne games through Dec 12; historical OBP/OPS and Game 8 caveats retained",
         "Team Total": false,
-        "RBI": "5"
+        "RBI": "8"
       },
       {
         "PA": "33",
@@ -1020,7 +1022,7 @@
         "Team": "Melbourne",
         "Source": "16 supplied Melbourne games through Dec 12; historical OBP/OPS and Game 8 caveats retained",
         "Team Total": false,
-        "RBI": "2"
+        "RBI": "3"
       },
       {
         "PA": "56",
@@ -1043,7 +1045,7 @@
         "Team": "Melbourne",
         "Source": "16 supplied Melbourne games through Dec 12; historical OBP/OPS and Game 8 caveats retained",
         "Team Total": false,
-        "RBI": "12"
+        "RBI": "16"
       },
       {
         "PA": "3",
@@ -1089,7 +1091,7 @@
         "Team": "Melbourne",
         "Source": "16 supplied Melbourne games through Dec 12; historical OBP/OPS and Game 8 caveats retained",
         "Team Total": false,
-        "RBI": "8"
+        "RBI": "10"
       },
       {
         "PA": "34",
@@ -1112,7 +1114,7 @@
         "Team": "Melbourne",
         "Source": "16 supplied Melbourne games through Dec 12; historical OBP/OPS and Game 8 caveats retained",
         "Team Total": false,
-        "RBI": "6"
+        "RBI": "7"
       },
       {
         "PA": "57",
@@ -1135,7 +1137,7 @@
         "Team": "Melbourne",
         "Source": "16 supplied Melbourne games through Dec 12; historical OBP/OPS and Game 8 caveats retained",
         "Team Total": false,
-        "RBI": "2"
+        "RBI": "4"
       },
       {
         "PA": "51",
@@ -1158,7 +1160,7 @@
         "Team": "Melbourne",
         "Source": "16 supplied Melbourne games through Dec 12; historical OBP/OPS and Game 8 caveats retained",
         "Team Total": false,
-        "RBI": "2"
+        "RBI": "3"
       },
       {
         "PA": "1",
@@ -1272,7 +1274,7 @@
         "SB": "10",
         "Source": "16 supplied Melbourne games through Dec 12; historical OBP/OPS and Game 8 caveats retained",
         "R": "105",
-        "RBI": "72"
+        "RBI": "92"
       }
     ],
     "pitching": [
