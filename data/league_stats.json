@@ -852,7 +852,35 @@
       },
       "exizianPitchingNote": "CAUTION only: 3.31 ERA contrasts with 2.08 WHIP and 8.82 BB/9; favorable sequencing or luck may be suppressing ERA, but not proven. Make him earn outs."
     },
-    "melbourneGame16Source": "data/melbourne_blackburn_game16_20261212.json"
+    "melbourneGame16Source": "data/melbourne_blackburn_game16_20261212.json",
+    "melbourneRBICoverage": {
+      "gamesIncluded": [
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16
+      ],
+      "missingGames": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "provisionalGames": [
+        8
+      ],
+      "recordedTotal": 72,
+      "note": "RBI is a documented subtotal for Games 7-16 (November 7-December 12), not a complete season total. Games 1-6 lacked RBI in the cumulative source; Game 8 RBI mapping remains provisional. A zero means no RBI recorded in the covered games, not necessarily zero for the season.",
+      "source": "data/melbourne_rbi_coverage_game16.json"
+    }
   },
   "melbourne": {
     "batting": [
@@ -876,7 +904,8 @@
         "Bats": "R",
         "Team": "Melbourne",
         "Source": "16 supplied Melbourne games through Dec 12; historical OBP/OPS and Game 8 caveats retained",
-        "Team Total": false
+        "Team Total": false,
+        "RBI": "14"
       },
       {
         "PA": "30",
@@ -898,7 +927,8 @@
         "Bats": "",
         "Team": "Melbourne",
         "Source": "16 supplied Melbourne games through Dec 12; historical OBP/OPS and Game 8 caveats retained",
-        "Team Total": false
+        "Team Total": false,
+        "RBI": "8"
       },
       {
         "PA": "68",
@@ -920,7 +950,8 @@
         "Bats": "",
         "Team": "Melbourne",
         "Source": "16 supplied Melbourne games through Dec 12; historical OBP/OPS and Game 8 caveats retained",
-        "Team Total": false
+        "Team Total": false,
+        "RBI": "10"
       },
       {
         "PA": "41",
@@ -942,7 +973,8 @@
         "Bats": "",
         "Team": "Melbourne",
         "Source": "16 supplied Melbourne games through Dec 12; historical OBP/OPS and Game 8 caveats retained",
-        "Team Total": false
+        "Team Total": false,
+        "RBI": "3"
       },
       {
         "PA": "58",
@@ -964,7 +996,8 @@
         "Bats": "",
         "Team": "Melbourne",
         "Source": "16 supplied Melbourne games through Dec 12; historical OBP/OPS and Game 8 caveats retained",
-        "Team Total": false
+        "Team Total": false,
+        "RBI": "5"
       },
       {
         "PA": "33",
@@ -986,7 +1019,8 @@
         "Bats": "L",
         "Team": "Melbourne",
         "Source": "16 supplied Melbourne games through Dec 12; historical OBP/OPS and Game 8 caveats retained",
-        "Team Total": false
+        "Team Total": false,
+        "RBI": "2"
       },
       {
         "PA": "56",
@@ -1008,7 +1042,8 @@
         "Bats": "",
         "Team": "Melbourne",
         "Source": "16 supplied Melbourne games through Dec 12; historical OBP/OPS and Game 8 caveats retained",
-        "Team Total": false
+        "Team Total": false,
+        "RBI": "12"
       },
       {
         "PA": "3",
@@ -1030,7 +1065,8 @@
         "Bats": "R",
         "Team": "Melbourne",
         "Source": "16 supplied Melbourne games through Dec 12; historical OBP/OPS and Game 8 caveats retained",
-        "Team Total": false
+        "Team Total": false,
+        "RBI": "0"
       },
       {
         "PA": "57",
@@ -1052,7 +1088,8 @@
         "Bats": "",
         "Team": "Melbourne",
         "Source": "16 supplied Melbourne games through Dec 12; historical OBP/OPS and Game 8 caveats retained",
-        "Team Total": false
+        "Team Total": false,
+        "RBI": "8"
       },
       {
         "PA": "34",
@@ -1074,7 +1111,8 @@
         "Bats": "",
         "Team": "Melbourne",
         "Source": "16 supplied Melbourne games through Dec 12; historical OBP/OPS and Game 8 caveats retained",
-        "Team Total": false
+        "Team Total": false,
+        "RBI": "6"
       },
       {
         "PA": "57",
@@ -1096,7 +1134,8 @@
         "Bats": "",
         "Team": "Melbourne",
         "Source": "16 supplied Melbourne games through Dec 12; historical OBP/OPS and Game 8 caveats retained",
-        "Team Total": false
+        "Team Total": false,
+        "RBI": "2"
       },
       {
         "PA": "51",
@@ -1118,7 +1157,8 @@
         "Bats": "",
         "Team": "Melbourne",
         "Source": "16 supplied Melbourne games through Dec 12; historical OBP/OPS and Game 8 caveats retained",
-        "Team Total": false
+        "Team Total": false,
+        "RBI": "2"
       },
       {
         "PA": "1",
@@ -1140,7 +1180,8 @@
         "Bats": "",
         "Team": "Melbourne",
         "Source": "16 supplied Melbourne games through Dec 12; historical OBP/OPS and Game 8 caveats retained",
-        "Team Total": false
+        "Team Total": false,
+        "RBI": "0"
       },
       {
         "PA": "2",
@@ -1162,7 +1203,8 @@
         "Bats": "R",
         "Team": "Melbourne",
         "Source": "16 supplied Melbourne games through Dec 12; historical OBP/OPS and Game 8 caveats retained",
-        "Team Total": false
+        "Team Total": false,
+        "RBI": "0"
       },
       {
         "Player": "Zachary Dawes",
@@ -1184,7 +1226,8 @@
         "OBP": ".000",
         "OPS": ".000",
         "ISO": ".000",
-        "BB%": "0.0%"
+        "BB%": "0.0%",
+        "RBI": "0"
       },
       {
         "Player": "Finn Welte",
@@ -1205,7 +1248,8 @@
         "OPS": ".000",
         "ISO": ".000",
         "BB%": "0.0%",
-        "Source": "16 supplied Melbourne games through Dec 12; historical OBP/OPS and Game 8 caveats retained"
+        "Source": "16 supplied Melbourne games through Dec 12; historical OBP/OPS and Game 8 caveats retained",
+        "RBI": "0"
       },
       {
         "Player": "TEAM TOTAL",
@@ -1227,7 +1271,8 @@
         "BB%": "13.7%",
         "SB": "10",
         "Source": "16 supplied Melbourne games through Dec 12; historical OBP/OPS and Game 8 caveats retained",
-        "R": "105"
+        "R": "105",
+        "RBI": "72"
       }
     ],
     "pitching": [
