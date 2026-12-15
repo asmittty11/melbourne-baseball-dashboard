@@ -44,7 +44,7 @@ All interactive data remains on the site; the README is an orientation page, not
 
 Game-level player statistics are compiled from supplied GameDay scoring records; official league standings are maintained as separately dated snapshots. The central structured source is **[`data/league_stats.json`](data/league_stats.json)**, with report PDFs in [`reports/`](reports/) and text versions in [`text_reports/`](text_reports/).
 
-December 15 official ladder: Melbourne eighth, 8-7-2, 107 RF, 105 RA, +2 RD (52.94%) after a 2-2 home draw with Doncaster. Blackburn ninth, 6-6-2, 0.5 GB of the final playoff spot. Melbourne 16 of 17 player boxes; Doncaster 16 of 18, with December 12 Malvern and December 15 Melbourne boxes pending. Official displayed order retained. [December 15 ladder update](text_reports/Melbourne_Ladder_Update_2026-12-15.md).
+December 15 official ladder: Melbourne eighth, 8-7-2, 107 RF, 105 RA, +2 RD (52.94%) after a 2-2 home draw with Doncaster. Blackburn ninth, 6-6-2, 0.5 GB of the final playoff spot. Melbourne 16 of 17 player boxes; Doncaster 17 of 18, with December 15 Melbourne box pending. Official displayed order retained. [December 15 ladder update](text_reports/Melbourne_Ladder_Update_2026-12-15.md).
 
 The dashboard is **not** a live GameDay synchronization or an authoritative replacement for the VSBL's official records. Player-level game coverage often trails the official ladder until the game's box scores are published. Missing or unverified statistics remain blank or explicitly flagged, rather than treated as zero.
 
