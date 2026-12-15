@@ -1,8 +1,8 @@
 {
-  "asOf": "2026-12-13",
+  "asOf": "2026-12-15",
   "fixtureSource": "https://mccbaseball.org.au/calendar/fixtures-list/",
-  "resultSource": "User-supplied official December 12 ladder and Melbourne game boxes; Melbourne individual boxes through December 12.",
-  "officialLadderSource": "data/official_ladder_20261212.json",
+  "resultSource": "User-supplied official December 15 ladder and confirmed Melbourne result; Melbourne individual boxes through December 12.",
+  "officialLadderSource": "data/official_ladder_20261215.json",
   "gamePolicy": "Append one unique completed Melbourne game per fixture; update existing game when its player box arrives, never add another result. Rainouts excluded. Null or absent pitch counts are not zeros. Matched opponent pitches faced require opponent pitching totals from that exact game and opposing batter PA from Melbourne's same game. Pitchers' Pitches/TP(P) is total pitches; do not infer strike percentages from ambiguous fields. Day and venue come from club fixtures; no causal inference.",
   "games": [
     {
@@ -202,6 +202,19 @@
       "pitchCount": 118,
       "pitchOuts": 21,
       "pitchSource": "data/melbourne_blackburn_game16_20261212.json"
+    },
+    {
+      "date": "2026-12-15",
+      "opponent": "Doncaster",
+      "side": "Home",
+      "venue": "Surrey Park Arthur Field",
+      "rf": 2,
+      "ra": 2,
+      "day": "Tuesday",
+      "playerBox": false,
+      "dateStatus": "User confirmed result; home venue from December 15 advance report",
+      "pitchCount": null,
+      "pitchOuts": null
     }
   ],
   "opponentPitchSamples": [
