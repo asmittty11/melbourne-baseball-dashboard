@@ -1,6 +1,6 @@
 # Melbourne Ladder Update - December 15, 2026
 
-December 15 official ladder: Melbourne eighth, 8-7-2, 107 RF, 105 RA, +2 RD (52.94%) after a 2-2 home draw with Doncaster. Blackburn ninth, 6-6-2, 0.5 GB of the final playoff spot. Melbourne 16 of 17 player boxes; Doncaster 16 of 18, with December 12 Malvern and December 15 Melbourne boxes pending. Official displayed order retained.
+December 15 official ladder: Melbourne eighth, 8-7-2, 107 RF, 105 RA, +2 RD (52.94%) after a 2-2 home draw with Doncaster. Blackburn ninth, 6-6-2, 0.5 GB of the final playoff spot. Melbourne 16 of 17 player boxes; Doncaster 17 of 18, with December 15 Melbourne box pending. Official displayed order retained.
 
 | Pos | Team | P | W | L | D | RF | RA | RD | Win % |
 |---:|---|---:|---:|---:|---:|---:|---:|---:|---:|
