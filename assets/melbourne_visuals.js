@@ -196,7 +196,7 @@
       teams.map(t => '<option value="' + text(t) + '">' + text(t) + '</option>').join('') +
       '</select></label><label><input type="checkbox" id="visScoutingSmall"> Include Small Samples</label></div>' +
       '<p class="muted" id="visScoutingCoverage"></p></div><div class="vis-grid" id="visScoutingCharts"></div>';
-    root.appendChild(wrap);
+    root.insertBefore(wrap, root.firstChild);
     const teamSelect = wrap.querySelector('#visScoutingTeam');
     const small = wrap.querySelector('#visScoutingSmall');
     const charts = wrap.querySelector('#visScoutingCharts');
@@ -290,7 +290,7 @@
       '</tbody></table></div><p class="muted">Qualitative patterns documented in the Melbourne Player Tendencies report after the Fitzroy game (December 1). These are not appearance counts, a confirmed rotation or current availability. Unestablished cells are not zero appearances. Update this coaching assessment when usage patterns change.</p>';
     const heatWrap=document.createElement('div');heatWrap.className='vis-full';
     heatWrap.innerHTML=card('Melbourne Pitching Usage Heatmap','Observed Tuesday/Saturday Usage Tendencies',heat,true);
-    root.appendChild(heatWrap);
+    root.insertBefore(heatWrap, wrap.nextSibling);
   }
 
   function renderMelbourneVisuals(d) {
