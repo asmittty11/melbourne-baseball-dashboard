@@ -294,7 +294,7 @@
       "Source": "Six-game archived Sandringham cumulative plus nine supplied Games 7-15 boxes; all 15 official games. OBP/OPS estimated with H, BB, AB for comparable historical coverage. Individual R and HBP are recorded Games 7-15 only; team R/RA use official 92/94. PA and RBI source conflicts retained.",
       "Games in source": "15",
       "Team Total": false,
-      "Bats": "",
+      "Bats": "L",
       "R": "6",
       "HBP": "0",
       "SF": "1",
@@ -606,12 +606,12 @@
       "WHIP": "1.36",
       "K/9": "6.11",
       "BB/9": "2.57",
-      "Scouting Read": "CAUTION",
+      "Scouting Read": "STRONG",
       "Team": "Sandringham",
       "Source": "Six-game archived Sandringham cumulative plus nine supplied Games 7-15 boxes; all 15 official games. OBP/OPS estimated with H, BB, AB for comparable historical coverage. Individual R and HBP are recorded Games 7-15 only; team R/RA use official 92/94. PA and RBI source conflicts retained.",
       "Games in source": "15",
       "Team Total": false,
-      "Throws": "",
+      "Throws": "L",
       "R": "10",
       "HBP": "2",
       "K/BB": "2.38"
@@ -807,5 +807,14 @@
   "source": "Six-game archived Sandringham cumulative plus nine supplied Games 7-15 boxes; all 15 official games. OBP/OPS estimated with H, BB, AB for comparable historical coverage. Individual R and HBP are recorded Games 7-15 only; team R/RA use official 92/94. PA and RBI source conflicts retained.",
   "pendingResult": "December 15 Sandringham result and player box pending; last official snapshot retained.",
   "battingQualificationPA": 15,
-  "pitchingTeamScoutingRead": "Average"
+  "pitchingTeamScoutingRead": "Average",
+  "verifiedPlayerProfiles": {
+    "Matthew Wilson": "https://www.baseball-reference.com/register/player.fcgi?id=wilson003mat"
+  },
+  "scoutingReadOverrides": {
+    "pitching": {
+      "Hunter Richardson": "STRONG",
+      "Matthew Wilson": "STRONG"
+    }
+  }
 }
