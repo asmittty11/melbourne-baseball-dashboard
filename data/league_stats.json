@@ -935,7 +935,11 @@
           "Hunter Richardson": "STRONG",
           "Matthew Wilson": "STRONG"
         },
-        "teamPitching": "Average"
+        "teamPitching": "Average",
+        "batting": {
+          "Matthew Wilson": "CAUTION",
+          "Declan Ferguson": "CAUTION"
+        }
       },
       "verifiedPlayerProfiles": {
         "Matthew Wilson": "https://www.baseball-reference.com/register/player.fcgi?id=wilson003mat"
@@ -2804,7 +2808,7 @@
         "ISO": ".209",
         "BB%": "13.0%",
         "SB": "4",
-        "Scouting Read": "THREAT",
+        "Scouting Read": "CAUTION",
         "Team": "Sandringham",
         "Source": "Archived six-game Sandringham cumulative plus ten supplied boxes (Games 7-16); 16 official games. Estimated OBP/OPS; individual R/HBP subtotals Games 7-16; team R/RA official.",
         "Games in source": "16",
@@ -2834,7 +2838,7 @@
         "ISO": ".042",
         "BB%": "10.5%",
         "SB": "2",
-        "Scouting Read": "THREAT",
+        "Scouting Read": "CAUTION",
         "Team": "Sandringham",
         "Source": "Archived six-game Sandringham cumulative plus ten supplied boxes (Games 7-16); 16 official games. Estimated OBP/OPS; individual R/HBP subtotals Games 7-16; team R/RA official.",
         "Games in source": "16",
