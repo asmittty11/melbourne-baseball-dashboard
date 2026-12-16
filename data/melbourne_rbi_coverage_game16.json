@@ -1,5 +1,5 @@
 {
-  "note": "RBI: 92 documented across all 16 games. October 27 Cheltenham (Game 5) is partial: Chinn 4, Hendricks 1 recovered from the October 28 Round 5 report; other RBI unknown (at most 2 team RBI outstanding). Game 8 mapping remains provisional. The repeated November 7 Upwey box was excluded. No other statistics were re-imported.",
+  "note": "RBI: 94 documented across 17 games; October 27 Cheltenham Game 5 partial, up to 2 additional RBI unknown; Game 8 provisional.",
   "byGame": {
     "1": {
       "Ben Aslett": 0,
@@ -218,6 +218,17 @@
       "Wade Mcconnon": 1,
       "William Kent": 0,
       "Zak Skinner": 2
+    },
+    "17": {
+      "Blake Mitchell": 0,
+      "Harvey Chinn": 0,
+      "Joshua Hendricks": 0,
+      "Lachlan Brennan": 0,
+      "Lennard Pietersz": 0,
+      "Lochlann O'Connor": 1,
+      "Oscar Hargreaves": 0,
+      "Wade Mcconnon": 0,
+      "Zak Skinner": 1
     }
   },
   "totals": {
@@ -228,12 +239,12 @@
     "Henry Mcintyre": 0,
     "Joey White": 0,
     "Joshua Hendricks": 17,
-    "Lochlann O'Connor": 10,
+    "Lochlann O'Connor": 11,
     "Oscar Hargreaves": 8,
     "Taylor Perrett": 0,
     "Wade Mcconnon": 4,
     "William Kent": 3,
-    "Zak Skinner": 8,
+    "Zak Skinner": 9,
     "Angus Saggers": 0,
     "Lachlan Brennan": 7,
     "Christian Caminiti": 0,
@@ -246,7 +257,7 @@
     "Kurtis Smith": 0,
     "Finn Welte": 0
   },
-  "teamTotal": 92,
+  "teamTotal": 94,
   "sources": {
     "1": "User-supplied October 3 Newport box (RBI only)",
     "2": "User-supplied October 10 Essendon box (RBI only)",
@@ -263,7 +274,8 @@
     "13": "Archived Game 13 box",
     "14": "Archived Game 14 box",
     "15": "Archived Game 15 box",
-    "16": "Archived Game 16 box"
+    "16": "Archived Game 16 box",
+    "17": "data/melbourne_doncaster_game17_20261215.json"
   },
   "partialGames": [
     5
