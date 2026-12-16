@@ -9,11 +9,11 @@ A public-facing dashboard for exploring player performance, team tendencies, opp
 
 ## The Project at a Glance
 
-| Season snapshot | December 15, 2026 (official full-league ladder) |
+| Season snapshot | December 16, 2026 (official full-league ladder) |
 | :--- | :--- |
 | **Melbourne official record** | **8–7–1**, **8th place**, 105 runs for / 103 against (+2); 14-2 win vs Blackburn included |
 | **Completed Melbourne games** | 17 |
-| **Melbourne player-stat batches** | 16 (of 17 completed games; December 15 Doncaster box pending) |
+| **Melbourne player-stat batches** | 17 (of 17 completed games; December 15 Doncaster box included) |
 | **Official ladder coverage** | 16 teams, dated snapshot with top-eight playoff cutoff |
 | **Regular-season schedule** | Approximately 30 Melbourne games |
 | **Publishing approach** | Manual, source-checked game uploads and GitHub-hosted reports |
@@ -44,7 +44,7 @@ All interactive data remains on the site; the README is an orientation page, not
 
 Game-level player statistics are compiled from supplied GameDay scoring records; official league standings are maintained as separately dated snapshots. The central structured source is **[`data/league_stats.json`](data/league_stats.json)**, with report PDFs in [`reports/`](reports/) and text versions in [`text_reports/`](text_reports/).
 
-December 15 official ladder: Melbourne eighth, 8-7-2, 107 RF, 105 RA, +2 RD (52.94%) after a 2-2 home draw with Doncaster. Blackburn ninth, 6-6-2, 0.5 GB of the final playoff spot. Melbourne 16 of 17 player boxes; Doncaster 17 of 18, with December 15 Melbourne box pending. Official displayed order retained. [December 15 ladder update](text_reports/Melbourne_Ladder_Update_2026-12-15.md).
+December 16 official ladder: Melbourne eighth, 8-7-2, 107 RF/105 RA; Sandringham seventh, 9-7-0, 99 RF/97 RA. Melbourne 17 of 17 and Sandringham 16 of 16 player boxes represented; Doncaster 17 of 18 and Blackburn 13 of 15.
 
 The dashboard is **not** a live GameDay synchronization or an authoritative replacement for the VSBL's official records. Player-level game coverage often trails the official ladder until the game's box scores are published. Missing or unverified statistics remain blank or explicitly flagged, rather than treated as zero.
 
