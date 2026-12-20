@@ -3,17 +3,17 @@
 
 A public-facing dashboard for exploring player performance, team tendencies, opponent scouting and coaching reports in Australia's Victorian Summer Baseball League (VSBL) Premier Division 1.
 
-**[Explore the Live Website ↗](https://asmittty11.github.io/melbourne-baseball-dashboard/)** &nbsp; | &nbsp; **[View the Latest Season PDF](reports/Melbourne_Season_Stats_Through_Game15_Williamstown_Updated.pdf)** &nbsp; | &nbsp; **[Read Weekly Tendencies](text_reports/Melbourne_Season_Stats_Through_Game15_Williamstown_Updated.txt)**
+**[Explore the Live Website ↗](https://asmittty11.github.io/melbourne-baseball-dashboard/)** &nbsp; | &nbsp; **[View the Latest Season PDF](reports/Melbourne_Season_Stats_Through_Game18_Sandringham_Updated.pdf)** &nbsp; | &nbsp; **[Read Weekly Tendencies](text_reports/Melbourne_Season_Stats_Through_Game18_Sandringham_Updated.txt)**
 
 ---
 
 ## The Project at a Glance
 
-| Season snapshot | December 16, 2026 (official full-league ladder) |
+| Season snapshot | December 19, 2026 (official full-league ladder) |
 | :--- | :--- |
-| **Melbourne official record** | **8–7–1**, **8th place**, 105 runs for / 103 against (+2); 14-2 win vs Blackburn included |
-| **Completed Melbourne games** | 17 |
-| **Melbourne player-stat batches** | 17 (of 17 completed games; December 15 Doncaster box included) |
+| **Melbourne official record** | **9–7–2**, **7th place**, 113 runs for / 110 against (+3); 6-5 win vs Sandringham included |
+| **Completed Melbourne games** | 18 |
+| **Melbourne player-stat batches** | 18 (of 18 completed games; December 19 Sandringham box included) |
 | **Official ladder coverage** | 16 teams, dated snapshot with top-eight playoff cutoff |
 | **Regular-season schedule** | Approximately 30 Melbourne games |
 | **Publishing approach** | Manual, source-checked game uploads and GitHub-hosted reports |
@@ -44,7 +44,7 @@ All interactive data remains on the site; the README is an orientation page, not
 
 Game-level player statistics are compiled from supplied GameDay scoring records; official league standings are maintained as separately dated snapshots. The central structured source is **[`data/league_stats.json`](data/league_stats.json)**, with report PDFs in [`reports/`](reports/) and text versions in [`text_reports/`](text_reports/).
 
-December 16 official ladder: Melbourne eighth, 8-7-2, 107 RF/105 RA; Sandringham seventh, 9-7-0, 99 RF/97 RA. Melbourne 17 of 17 and Sandringham 16 of 16 player boxes represented; Doncaster 17 of 18 and Blackburn 13 of 15.
+December 19 official ladder: Melbourne seventh, 9-7-2, 113 RF/110 RA (+3), .556; Sandringham eighth, 9-8-0, 104 RF/103 RA. Melbourne 18 of 18 and Sandringham 16 of 17 player boxes represented; Doncaster 17 of 19 and Blackburn 13 of 16. Melbourne's 6-5 win is counted once. The December 19 Melbourne box includes 10 hits, one HR, five RBI, 9.0 IP and 139 pitches; the opponent box remains pending.
 
 The dashboard is **not** a live GameDay synchronization or an authoritative replacement for the VSBL's official records. Player-level game coverage often trails the official ladder until the game's box scores are published. Missing or unverified statistics remain blank or explicitly flagged, rather than treated as zero.
 
@@ -52,7 +52,7 @@ The dashboard is **not** a live GameDay synchronization or an authoritative repl
 
 - **Batting:** AVG, estimated OBP, SLG, OPS, ISO and BB%. Historical HBP/SF/CI may be incomplete; OBP and OPS are labeled estimates. Known stolen bases are retained; unknown values stay blank.
 - **Pitching:** Baseball innings notation (`0.1` = one out, `0.2` = two outs), ERA, WHIP, K/9, BB/9 and K/BB.
-- **Melbourne season report qualification (effective December 16, 2026):** AVG requires at least one PA per supplied team game (including equality); for the current 17 supplied games, 17 PA qualifies. ERA remains one out per supplied team game, with existing pitching qualification unchanged. Qualification asterisks appear only on AVG and ERA. Apply this batting rule to all future Melbourne reports. The dashboard's existing Melbourne qualification is unchanged by this report-only revision.
+- **Melbourne season report qualification (effective December 16, 2026):** AVG requires at least one PA per supplied team game (including equality); for the current 18 supplied games, 18 PA qualifies. ERA remains one out per supplied team game, with existing pitching qualification unchanged. Qualification asterisks appear only on AVG and ERA. Apply this batting rule to all future Melbourne reports. The existing separate dashboard batting qualification is 2 PA per supplied game (36 PA currently); ERA qualification is 18 outs (6.0 IP) in both.
 - **Opponent batting qualification (effective December 15, 2026):** Minimum PA equals the number of supplied team game boxes represented in that team's cumulative sample (one PA per supplied game, including equality). Below that cutoff, LIMITED; AVG alone carries the qualification asterisk. Applies to dashboard and new or revised advance reports; archived PDFs unchanged. Melbourne qualification is separate.
 - **Opponent batting PDF order:** Qualified batters in **descending OPS**, followed by LIMITED batters in **descending OPS**, with TEAM TOTAL last.
 - **Opponent Pitching dashboard qualification (effective November 24, 2026):** pitchers with at least **3.0 IP (nine recorded outs)** are shown with regular STRONG, CAUTION, or ATTACK classifications. Those below 3.0 IP are **LIMITED**, sorted last, and their ERA alone carries the qualification asterisk. This dashboard-only display rule does not change League Comparison, source pitching data, or advance scouting PDF qualification rules.
@@ -73,6 +73,7 @@ The normal sequence is:
 2. Add the game **once** to the player-stat dataset; update the official ladder separately when supplied.
 3. Regenerate cumulative season reporting and, for upcoming opponents, the advance scouting reports.
 4. Publish PDFs, update the dashboard and retain a dated explanation of missing or provisional data.
+5. With every Melbourne stats or standings update, refresh this README's official record, ladder position, RF/RA/RD, completed games, supplied player-game coverage, latest result, report links and refresh date; retain historical links and source caveats.
 
 **Advance report venue policy:** Melbourne home games list **Surrey Park Arthur Field**. For away games, reports omit the venue and start time rather than inserting unknown placeholders.
 
@@ -80,7 +81,8 @@ The normal sequence is:
 
 - [Dashboard website](index.html)
 - [Structured season/scouting data](data/league_stats.json)
-- [Current December 15 league ladder snapshot](data/official_ladder_20261215.json)
+- [Current December 19 league ladder snapshot](data/official_ladder_20261219.json)
+- [Archived December 15 league ladder snapshot](data/official_ladder_20261215.json)
 - [Archived December 8 league ladder snapshot](data/official_ladder_20261208.json)
 - [Archived November 29 league ladder snapshot](data/official_ladder_20261129.json)
 - [Archived November 24 league ladder snapshot](data/official_ladder_20261124.json)
@@ -89,8 +91,9 @@ The normal sequence is:
 - [December 1 Melbourne–Fitzroy player scorebook](data/melbourne_fitzroy_game13_20261201.json)
 - [Archived 13-game Melbourne season report](reports/Melbourne_Season_Stats_Through_Game13_Fitzroy_Updated.pdf)
 - [December 5 Melbourne–Cheltenham player scorebook](data/melbourne_cheltenham_game14_20261205.json)
-- [Latest 15-game Melbourne season report](reports/Melbourne_Season_Stats_Through_Game15_Williamstown_Updated.pdf)
-- [Latest weekly tendencies report](text_reports/Melbourne_Season_Stats_Through_Game15_Williamstown_Updated.txt)
+- [December 19 Melbourne–Sandringham player scorebook](data/melbourne_sandringham_game18_20261219.json)
+- [Latest 18-game Melbourne season report](reports/Melbourne_Season_Stats_Through_Game18_Sandringham_Updated.pdf)
+- [Latest weekly tendencies report](text_reports/Melbourne_Season_Stats_Through_Game18_Sandringham_Updated.txt)
 - [Published PDFs](reports/) and [report-generation scripts](scripts/)
 - [Historical project and methodology notes](docs/Project_Methodology_Archive_2026-11-18.md)
 
@@ -100,7 +103,7 @@ Melbourne Baseball Club receives recurring performance and opponent analysis fro
 
 **[Open the Dashboard](https://asmittty11.github.io/melbourne-baseball-dashboard/)** · **[See More SQL & Analytics Projects](https://github.com/asmittty11/baseball-analytics-portfolio)**
 
-<sub>Last README refresh: December 15, 2026. The published dashboard and latest dated source files should be consulted for newer results as the season progresses.</sub>
+<sub>Last README refresh: December 20, 2026. The published dashboard and latest dated source files should be consulted for newer results as the season progresses.</sub>
 
 Williamstown December 8 final scouting: [PDF](reports/Melbourne_vs_Williamstown_Advance_Scouting_Final_Dec08_2026.pdf), [searchable text](text_reports/Melbourne_vs_Williamstown_Advance_Scouting_Final_Dec08_2026.txt), [game batches](data/williamstown_game_batches_dec08_2026.json). All 14 completed Williamstown games now have supplied player batches. October 27 Sunshine corrected box replaces malformed batch E; embedded duplicate L counted once. November 28 Waverley rainout excluded. December 5 Sunshine 1-8 loss included once in player totals and already reflected in standings. Player totals reconcile exactly to the official December 6 ladder: 52 batting runs and 96 pitching runs allowed. Historical PA-component inconsistencies remain documented; undated historical batches are not assigned invented dates.
 

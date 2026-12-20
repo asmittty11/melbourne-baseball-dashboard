@@ -1,7 +1,7 @@
 {
-  "asOf": "2026-12-19",
+  "asOf": "2026-12-20",
   "fixtureSource": "https://mccbaseball.org.au/calendar/fixtures-list/",
-  "resultSource": "User-supplied December 19 ladder and confirmed Melbourne 6-5 Sandringham result; player boxes through December 15.",
+  "resultSource": "User-supplied December 19 official ladder; Melbourne player boxes through December 19.",
   "officialLadderSource": "data/official_ladder_20261219.json",
   "gamePolicy": "Append one unique completed Melbourne game per fixture; update existing game when its player box arrives, never add another result. Rainouts excluded. Null or absent pitch counts are not zeros. Matched opponent pitches faced require opponent pitching totals from that exact game and opposing batter PA from Melbourne's same game. Pitchers' Pitches/TP(P) is total pitches; do not infer strike percentages from ambiguous fields. Day and venue come from club fixtures; no causal inference.",
   "games": [
@@ -252,12 +252,40 @@
       "rf": 6,
       "ra": 5,
       "day": "Saturday",
-      "playerBox": false,
+      "playerBox": true,
       "dateStatus": "User confirmed result; home venue from supplied December 19 fixture",
-      "pitchCount": null,
-      "pitchOuts": null,
+      "pitchCount": 139,
+      "pitchOuts": 27,
       "opponentPitchCount": null,
-      "melbournePA": null
+      "melbournePA": 39,
+      "pitchSource": "data/melbourne_sandringham_game18_20261219.json",
+      "pitchers": [
+        {
+          "Player": "Angus Saggers",
+          "outs": 3,
+          "pitches": 12
+        },
+        {
+          "Player": "Joey White",
+          "outs": 3,
+          "pitches": 19
+        },
+        {
+          "Player": "Kurtis Smith",
+          "outs": 3,
+          "pitches": 22
+        },
+        {
+          "Player": "Simon Fitzmaurice",
+          "outs": 3,
+          "pitches": 16
+        },
+        {
+          "Player": "Taylor Perrett",
+          "outs": 15,
+          "pitches": 70
+        }
+      ]
     }
   ],
   "opponentPitchSamples": [
